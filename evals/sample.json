@@ -1,0 +1,17 @@
+{
+  "about": "A spread of cases for scripts/eval_skills.py --sample: onboarding, a pipeline gate, regulated businesses, non-English requests, pushback on bad requests, maths, and scripts. Each is a full agent run.",
+  "cases": [
+    "om#2",
+    "om#1",
+    "business-profile#2",
+    "content-brief#3",
+    "multilingual-content#1",
+    "meta-ads#3",
+    "ab-testing#1",
+    "schema-markup#3",
+    "programmatic-seo#2",
+    "sms-whatsapp#2",
+    "referrals#3",
+    "keyword-research#3"
+  ]
+}

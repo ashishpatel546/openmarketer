@@ -1,0 +1,6 @@
+keyword,intent,language,volume,difficulty,cluster,target_url,status
+dentist in kothrud,local,en,unknown,unknown,dentist-kothrud,https://sharmadental.example/,live
+kothrud mein best dentist,local,hi-Latn+en,unknown,unknown,dentist-kothrud,,planned
+root canal treatment kothrud,local,en,unknown,unknown,root-canal,,planned
+दात दुखी उपाय,informational,mr,unknown,unknown,tooth-pain,,planned
+braces cost in pune,commercial,en,unknown,unknown,braces,,idea

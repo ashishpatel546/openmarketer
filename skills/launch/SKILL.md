@@ -1,6 +1,6 @@
 ---
 name: launch
-description: "Plan a launch of a product, feature, app, website, shop, clinic, branch or service: readiness check, phased plan, owned, rented and borrowed channels, launch-day checklist, local press and festival timing. Use for 'we're launching', 'grand opening', 'Product Hunt', 'announce this'."
+description: "Plan a launch of a product, feature, app, website, shop, clinic, branch or service: readiness check, phased plan, owned, rented and borrowed channels, launch-day checklist, local press and festival timing. Use for 'we're launching', 'grand opening', 'Product Hunt', 'announce this'. For the step-by-step launch pipeline with approvals, use om."
 license: MIT
 user-invocable: true
 argument-hint: "[what you're launching] [date]"

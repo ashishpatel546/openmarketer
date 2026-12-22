@@ -1,6 +1,6 @@
 ---
 name: public-relations
-description: "Earn press, radio, podcast and newsletter coverage: find the story, build a local or industry media list, write pitches and releases, newsjack, prep interviews, handle a crisis. Use for 'get us in the news', 'press release', 'pitch a journalist'. For launch plans, use launch."
+description: "Earn press, radio, podcast and newsletter coverage: find the story, build a local or industry media list, write pitches and releases, newsjack, prep interviews, handle a crisis. Use for 'get us in the news', 'get people talking about us', 'press release', 'pitch a journalist'. For launch plans, use launch."
 license: MIT
 user-invocable: true
 argument-hint: "[story | outlet | crisis]"

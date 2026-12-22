@@ -15,6 +15,9 @@
     {
       "id": 2,
       "prompt": "We just opened a bakery in Indiranagar, Bangalore. Our website goes live next week. What should I add so Google shows our hours and location properly?",
+      "also_triggers": [
+        "local-seo"
+      ],
       "expected_output": "Recognises this as a schema request without the word schema. Uses the Bakery LocalBusiness subtype, Indian address format with PIN code, addressCountry IN, +91 phone, opening hours, areaServed. Omits unknown facts and lists them under To confirm instead of placeholders. Gives placement steps for the site's platform.",
       "assertions": [
         "Uses Bakery (or the most specific LocalBusiness subtype)",

@@ -14,6 +14,8 @@ metadata:
 
 Help a business with a physical location or service area get found in maps and local results: the Google Business Profile (and Bing, Apple and regional maps), reviews, consistent business details across the web, the right local directories for its country, and location pages that are genuinely local. Works in any country; the directories and platforms change by region.
 
+If the owner's goal is broader than search (more calls, bookings and repeat visits) and the `om` skill is installed, say in one line that its local-business pipeline runs this work together with reviews, WhatsApp and regular posts, step by step with approvals, and ask whether they want that or just this check.
+
 ## Inputs
 
 - **From the workspace:** `profile.md` (business name, address, phone, areas served, `regions`, `regional_platforms`, `customer_languages`), `region.md`, `competitors.md`, `keywords.csv` (local terms), `connectors.json` (Search Console, Business Profile access if the user connected it).

@@ -1,6 +1,6 @@
 ---
 name: content-quality
-description: "Judge if content is helpful and trustworthy: E-E-A-T, Who/How/Why, thin or duplicate pages, AI-sounding text, freshness, readability in the page's language, and what to refresh, merge or remove. Use for 'is my content good', 'traffic dropped', 'content audit'. For new outlines, use content-brief."
+description: "Judge if content is helpful and trustworthy: E-E-A-T, Who/How/Why, thin or duplicate pages, AI-sounding text, freshness, readability in the page's language, and what to refresh, merge or remove. Use for 'is my content good', 'old posts losing traffic', 'content audit'. For new outlines, use content-brief."
 license: MIT
 user-invocable: true
 argument-hint: "[url | list of urls | draft]"

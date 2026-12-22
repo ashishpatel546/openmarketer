@@ -74,7 +74,7 @@ A stage writes its main result to the `outputs` paths listed for it. The skill's
    {"pipeline":"content-engine","run":"20261222-1040-content-engine","started":"2026-12-22T10:40:00+05:30",
     "input":"diabetes diet for Indian vegetarians","stage":"research","done":[],"skipped":[],"notes":{}}
    ```
-2. **For each stage:** tell the user which stage this is ("Stage 2 of 4: brief"), run the skill with the stage goal and the workspace context, and write the outputs.
+2. **For each stage:** first tell the user which stage this is, in one line before any work on it ("Stage 2 of 10: brief", where 10 is the number of stages in the pipeline file, optional ones included), then run the skill with the stage goal and the workspace context, and write the outputs.
 3. **At an `approve` gate:** first save `"waiting": "<stage id>"` in `state.json` (the stage's outputs are written; only the user's answer is missing), then show a short summary (what was produced, the 3–5 key decisions, file paths) and offer: **approve** (continue), **change** (redo with feedback), **skip** (record it in `skipped`) or **stop** (save and end; it can be resumed later). Don't continue without an answer.
 4. **After each stage,** update `state.json` (`done`, the next `stage`, and any `notes` later stages need), so `/om resume` can pick up even in a new session.
 5. **At the end:** write `runs/<run-id>/summary.md`, append to `history.jsonl`, add any new findings and actions, and tell the user what to do next.

@@ -1,6 +1,6 @@
 ---
 name: short-video-script
-description: "5–20 short vertical video scripts to film on a phone (Reels, Shorts, Moj, TikTok): hooks, shot lists, captions, no-face options and a shoot-day plan. Use for '10 reels', 'video ideas', 'I'm camera-shy'. Video strategy or one long script: video-content; ads: ad-creative."
+description: "5–20 short vertical video scripts to film on a phone (Reels, Shorts, Moj, TikTok): hooks, shot lists, captions, no-face options and a shoot-day plan. Use for '10 reels', 'video ideas', 'I'm camera-shy'. Strategy or a single script: video-content; ads: ad-creative."
 license: MIT
 user-invocable: true
 argument-hint: "[number of videos] [topic | source to repurpose]"

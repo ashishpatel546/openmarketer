@@ -1,6 +1,6 @@
 ---
 name: video-content
-description: "Video strategy and scripts for YouTube, Reels, Shorts and regional short-video apps: hooks, script beats, captions, low-cost production and metrics. Use for 'video script', 'YouTube plan', 'what Reels should we make'. For a batch of Reels to film, use short-video-script; text posts, social-media; video ads, ad-creative."
+description: "Video strategy and scripts (including one Reel, and how-tos that cut support calls) for YouTube, Reels, Shorts and regional apps: hooks, script beats, captions, low-cost production and metrics. Use for 'video script', 'YouTube plan', 'what Reels should we make'. For a batch of Reels to film, use short-video-script; text posts, social-media; video ads, ad-creative."
 license: MIT
 user-invocable: true
 argument-hint: "[video idea | platform | goal]"

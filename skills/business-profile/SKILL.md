@@ -1,6 +1,6 @@
 ---
 name: business-profile
-description: "Create or update the shared business workspace: who the business is, where its customers are, which languages they use, goals, budget and channels. Runs as /om start and whenever another skill finds the profile missing."
+description: "Create or update the shared business workspace: who the business is, where its customers are, which languages they use, goals, budget and channels. Runs as /om start and whenever another skill finds the profile missing. To switch clients or see status, use om."
 license: MIT
 user-invocable: true
 argument-hint: "[website URL or business name]"

@@ -192,7 +192,7 @@ Week-by-week breakdown of the ships in the first quarter.
 Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 
 ### Skills + tools
-- **Skills:** list relevant marketing-skills repo skills (`seo-audit`, `ai-seo`, `ads`, `social`, `competitors`, etc.)
+- **Skills:** list the relevant OpenMarketer skills (`seo-audit`, `ai-search`, `ads-strategy`, `social-media`, `competitors`, etc.)
 - **MCPs / APIs:** list connections (Ahrefs API, GA4 MCP, Typefully MCP, Stripe MCP for LTV math, etc.)
 
 ---
@@ -213,7 +213,7 @@ Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 - Paywall + pricing review (often Activation × Revenue)
 
 ### Skills + tools
-`onboarding`, `signup`, `paywalls`, `copywriting`, `marketing-website-design`, `ab-testing`, etc.
+`cro`, `retention` (onboarding and activation), `pricing` (upgrade screens), `copywriting`, `ab-testing`, etc.
 
 ---
 
@@ -233,7 +233,7 @@ Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 - Annual plan default tests (cross-references to Revenue)
 
 ### Skills + tools
-`emails`, `churn-prevention`, `copywriting`, `paywalls`, etc.
+`email-marketing`, `retention`, `copywriting`, `pricing`, etc.
 
 ---
 
@@ -253,7 +253,7 @@ Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 - Gifting flows (for consumer / hardware)
 
 ### Skills + tools
-`referrals`, `social`, `emails` (for ambassador lifecycle), `copywriting`, etc.
+`referrals`, `social-media`, `email-marketing` (for ambassador lifecycle), `copywriting`, etc.
 
 ---
 
@@ -287,7 +287,7 @@ Required table:
 These feed the budget math in Section 10. If any of these are unknown, flag in Section 13 as top open decision.
 
 ### Skills + tools
-`pricing`, `paywalls`, `sales-enablement`, `revops`, `ab-testing`, etc.
+`pricing`, `ab-testing`, and from the optional sales pack `sales-enablement` and `revops`, etc.
 
 ---
 

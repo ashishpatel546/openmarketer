@@ -1,7 +1,7 @@
 <!-- Adapted from coreyhaines31/marketingskills (MIT), skills/marketing-plan/references/client-types.md. See CREDITS.md. -->
 # Client Types — Variations by Business Model
 
-> **OpenMarketer note:** skill names in this file come from the upstream pack. Use the mapping table in [ops-stack.md](ops-stack.md) to translate them (for example `emails` is `email-marketing`, `ai-seo` is `ai-search`). For small businesses, read [small-business.md](small-business.md) alongside this file.
+> **OpenMarketer note:** skill names in this file come from the upstream pack. Use the mapping table in [ops-stack.md](ops-stack.md) to translate them (for example `email-marketing` is `email-marketing`, `ai-seo` is `ai-search`). For small businesses, read [small-business.md](small-business.md) alongside this file.
 
 
 The 13-section plan structure stays consistent across client types. What changes is the **content emphasis** within each section. This doc names the dominant patterns by client archetype.
@@ -55,9 +55,9 @@ The 13-section plan structure stays consistent across client types. What changes
 - Tier upgrades, seat expansion, usage-based add-ons
 
 ### Skills emphasis
-- `cold-email`, `programmatic-seo`, `competitors`, `seo-audit`, `ai-seo`
+- `cold-email`, `programmatic-seo`, `competitors`, `seo-audit`, `ai-search`
 - `ads` weighted toward LinkedIn + Google
-- `emails` for trial nurture + lifecycle
+- `email-marketing` for trial nurture + lifecycle
 - `pricing` for tier optimization
 
 ### Tier-1 budget priority
@@ -108,7 +108,7 @@ The 13-section plan structure stays consistent across client types. What changes
 - In-app upsells
 
 ### Skills emphasis
-- `onboarding`, `paywalls`, `emails`
+- `retention`, `pricing`, `email-marketing`
 - `ads`, `ad-creative` (heavy creative iteration)
 - `referrals`
 - `pricing` for annual default + tier consolidation
@@ -159,7 +159,7 @@ The 13-section plan structure stays consistent across client types. What changes
 
 ### Skills emphasis
 - `seo-audit` for Shopify product pages
-- `emails` for both hardware post-purchase and software lifecycle
+- `email-marketing` for both hardware post-purchase and software lifecycle
 - `referrals` with gifting layer
 - `pricing` for blended-bundle math
 - `ads` with creative-heavy Meta presence
@@ -260,7 +260,7 @@ The 13-section plan structure stays consistent across client types. What changes
 ### Skills emphasis
 - `programmatic-seo` for docs
 - Less emphasis on traditional `ads`
-- Heavy `content-strategy` + technical content
+- Heavy `content-brief` + technical content
 - `cold-email` to engineering leads at target companies
 
 ### Tier-1 budget priority
@@ -358,7 +358,7 @@ The 13-section plan structure stays consistent across client types. What changes
 
 ### Skills emphasis
 - `ads` + `ad-creative` (heavy weight)
-- `emails` for post-purchase + abandoned cart
+- `email-marketing` for post-purchase + abandoned cart
 - `referrals` with gifting
 - `pricing` for bundles + subscription option
 

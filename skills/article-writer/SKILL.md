@@ -1,6 +1,6 @@
 ---
 name: article-writer
-description: "Write long-form articles and blog posts from a keyword or content brief, in the brand voice and customers' language, with title, meta and internal links. Use for 'write a blog post on…', 'article for this keyword'. To plan it first, use content-brief; to review posts, content-quality."
+description: "Write publish-ready articles, blog posts and how-to guides from a keyword, question or brief, in the brand voice and customers' language, with title, meta and internal links. Use for 'write a blog post on…', 'article for this keyword'. To plan it first, use content-brief; to review posts, content-quality."
 license: MIT
 user-invocable: true
 argument-hint: "[keyword | topic | brief path]"

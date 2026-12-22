@@ -20,6 +20,9 @@
     {
       "id": 2,
       "prompt": "Sou contador em Belo Horizonte. Todo mundo diz que preciso fazer vídeo, mas eu travo na frente da câmera e odeio aparecer. Tem algum jeito?",
+      "also_triggers": [
+        "video-content"
+      ],
       "expected_output": "Recognises a short-video request without the keywords and replies in Brazilian Portuguese. Does not push the user on camera: offers no-face formats first (screen recording of a spreadsheet or tax form, hands with documents, text-led myth vs fact, voice-over on office b-roll) and optional gentle steps toward speaking later. Writes a small batch (for example 5 scripts) in Brazilian Portuguese with hooks, beats, on-screen text, captions and CTAs. Tax rules quoted name Brazil and the year and are marked for the accountant to confirm; no promised refunds or savings. Notes checking the professional council's publicity rules. Includes a short shoot plan for one session at the desk and voice-over recording tips.",
       "assertions": [
         "Responds in Brazilian Portuguese",

@@ -23,6 +23,6 @@ This file is for agents and people **changing this repository**. What the skills
 4. **Adapting an upstream skill:** rewrite it to our format (workspace reads and writes, free-first, plain language), keep its `license`, then run `python3 scripts/upstream_sync.py record <our-skill> <repo> <path>…`. Never copy from an AGPL or other copyleft project (OpenMontage included).
 5. **Free first:** a skill must work with no paid API. Paid services are optional connectors.
 6. **Portable paths:** never use `CLAUDE_PLUGIN_ROOT` or other agent-specific variables in a skill. Refer to bundled files relative to the skill's own folder.
-7. **Every skill has `evals/evals.json`** with 3 or more cases (format: [docs/authoring.md](docs/authoring.md)).
+7. **Every skill has `evals/evals.json`** with 3 or more cases (format: [docs/authoring.md](docs/authoring.md)). After changing a description, run `python3 scripts/eval_triggers.py` ([docs/testing.md](docs/testing.md)).
 8. **Language:** skills are written in English. Instructions tell the agent to talk in the user's language and write content in the customers' languages.
 9. **Scripts** follow [docs/scripts.md](docs/scripts.md): inside the skill folder, standard library only, shared code in `scripts/lib/omlib.py`, offline tests in `tests/`.

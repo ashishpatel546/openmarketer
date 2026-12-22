@@ -145,7 +145,7 @@ Newsjacking decays fast. Approximate windows:
 
 ## Sources & Tooling
 
-Reuses tooling from the `social` skill's listening workflow. Same install: `brew install jq`.
+Reuses tooling from the `social-media` skill's listening workflow (its references/listening.md). Same install: `brew install jq`.
 
 ### Google News RSS (no auth)
 

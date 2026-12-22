@@ -4,6 +4,9 @@
     {
       "id": 1,
       "prompt": "Write Google search ads for our accounting software for freelancers.",
+      "also_triggers": [
+        "google-ads"
+      ],
       "expected_output": "Reads profile.md and brand.md, sets 3 to 5 angles, writes headlines within 30 characters and descriptions within 90 with counts, uses the exact product name and approved CTA, avoids invented stats, follows the RSA output spec and outputs a Google Ads Editor CSV.",
       "assertions": [
         "Defines distinct angles before writing lines",

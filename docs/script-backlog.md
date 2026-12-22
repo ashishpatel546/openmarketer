@@ -49,3 +49,4 @@ Upstream scripts considered in Phase 6 but not built yet. Each needs a standard-
 ## Also deferred
 - JavaScript rendering checks (claude-seo render_page.py, agent_ux_check.py, lighthouse_agentic.py): need a headless browser; skills say "not measured" instead.
 - Common Crawl link graph and Bing Webmaster API (claude-seo commoncrawl_graph.py, bing_webmaster.py): large downloads or an account; backlinks keeps the manual steps.
+- Marketplace autocomplete (Mercado Libre, Amazon, Flipkart) in keyword-research's autocomplete.py: the skill tells the agent to check the marketplace customers shop on, but the script covers only Google, YouTube and Bing, so headless runs skipped it (Phase 7 eval keyword-research#3). The endpoints are unofficial; add them with the same "may break" note as Google's.

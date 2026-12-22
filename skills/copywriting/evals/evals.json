@@ -17,6 +17,9 @@
     {
       "id": 2,
       "prompt": "People land on our clinic's page from Google and then just leave. The page says 'We are a leading multi-speciality healthcare provider committed to excellence.' What should it say instead?",
+      "also_triggers": [
+        "cro"
+      ],
       "expected_output": "Treats this as a copy problem without the word copywriting. Diagnoses A (generic company-speak). Rewrites the hero around what a patient searching on Google needs (which treatments, where, how to book) using audience.md wording. Removes 'leading' and 'excellence' unless proof exists, and explains why. Flags healthcare claims for the owner's compliance check and adds no ratings or outcome claims. Suggests cro if the page structure is also a problem.",
       "assertions": [
         "Identifies the original line as generic and fails the swap test",

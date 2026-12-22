@@ -16,6 +16,9 @@
     {
       "id": 2,
       "prompt": "Lots of people buy once from our online tea shop and never come back. We have their emails. What should we do?",
+      "also_triggers": [
+        "retention"
+      ],
       "expected_output": "Recognises a lifecycle email problem without being told. Checks consent for those customers (transactional vs marketing permission, by region) before proposing sends. Proposes a post-purchase and win-back sequence with timing based on the tea's usage cycle, writes the first emails, and suggests measuring repeat-purchase rate. Records missing flows as findings or actions.",
       "assertions": [
         "Checks whether buyers gave marketing consent before planning sends",

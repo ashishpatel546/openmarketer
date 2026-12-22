@@ -18,7 +18,7 @@
       "prompt": "Half the patients who book at our physiotherapy clinic don't turn up. How can we remind them on their phones?",
       "expected_output": "Recognises an SMS/WhatsApp reminder flow without the keywords. Reads profile.md for the region and recommends the channel customers use there. Designs a confirmation plus reminder flow (for example 24 hours and 2 hours before) as utility or transactional messages with a reschedule option, keeps health details out of the message text, checks consent rules for the region, and measures the no-show rate.",
       "assertions": [
-        "Picks the channel based on the client's region",
+        "Picks the channel from the client's region, or, with no region known, asks for the country and gives a default for the likely case",
         "Designs booking confirmation and reminder messages with timing",
         "Keeps sensitive health details out of message text",
         "Defines no-show rate as the success metric"

@@ -13,7 +13,8 @@
         "Writes a side-by-side report with Source | Adapted | Back-translation | Notes",
         "Gives the Marathi page a unique title and meta description and mentions seo-international for hreflang",
         "Saves glossary or register decisions to brand.md"
-      ]
+      ],
+      "workspace": "sharma-dental"
     },
     {
       "id": 2,

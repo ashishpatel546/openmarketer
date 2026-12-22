@@ -37,9 +37,9 @@ Several medium changes that share a theme ("five improvements to reporting") can
 
 ## Watch for marketing that just became wrong
 
-Every shipped change can also make an existing claim false: a new limit, a renamed plan, a removed integration, a price change. Check the site, docs, comparison pages, and ads for statements the change contradicts. On a schedule, this is the claim-drift loop in `marketing-loops`.
+Every shipped change can also make an existing claim false: a new limit, a renamed plan, a removed integration, a price change. Check the site, docs, comparison pages, and ads for statements the change contradicts. On a schedule, run this check monthly (the `om` monthly-loop pipeline is a good place for it).
 
-New capabilities also open new search demand. A new integration can deserve its own page ("[Product] + [Tool] integration"), and a new feature can answer queries or comparisons the product couldn't win before. Add those to the content backlog (see `content-strategy` and `competitors`).
+New capabilities also open new search demand. A new integration can deserve its own page ("[Product] + [Tool] integration"), and a new feature can answer queries or comparisons the product couldn't win before. Add those to the content backlog (see `content-brief` and `competitors`).
 
 ## Weekly digest format
 
@@ -79,7 +79,7 @@ Use Keep a Changelog headings (Added, Changed, Deprecated, Removed, Fixed, Secur
 
 - **Changelog:** one line per change, written for a customer and in past or present tense. Link docs for anything non-obvious.
 - **Blog post (major only):** the problem the customer had, what changed, how to use it (with screenshots), and who it's for. The `copywriting` skill covers structure; its AI-tell rules apply.
-- **Email:** lead with the change for that segment; one call to action that takes them to the feature. See `emails`.
-- **Social:** one concrete detail per post, with a screenshot or 10-second clip of the feature doing it. See `social`.
+- **Email:** lead with the change for that segment; one call to action that takes them to the feature. See `email-marketing`.
+- **Social:** one concrete detail per post, with a screenshot or 10-second clip of the feature doing it. See `social-media` (and `social-batch` for the dated posts).
 
 Drafts are staged for a human to review and send. Nothing in this workflow publishes on its own.

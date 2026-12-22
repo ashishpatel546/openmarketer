@@ -4,7 +4,7 @@
 
 OpenMarketer is a set of skills and pipelines for Claude Code, Codex, Cursor, Gemini CLI and other agents that support the Agent Skills format. Your agent does the thinking on your existing subscription. OpenMarketer gives it the playbooks, the tools and a shared memory of your business.
 
-> **Status: early development (v0.1).** 56 core skills (including an India region playbook, multilingual content, post batches, short-video scripts and WhatsApp Business), an optional 6-skill sales pack, 4 pipelines and 18 free data scripts are in place. Testing and launch are next. See the [plan](docs/gap-analysis.md).
+> **Status: early development (v0.1).** 56 core skills (including an India region playbook, multilingual content, post batches, short-video scripts and WhatsApp Business), an optional 6-skill sales pack, 4 pipelines and 18 free data scripts are in place, with offline tests, a routing eval and headless skill evals ([testing](docs/testing.md)). Launch is next. See the [plan](docs/gap-analysis.md).
 
 ## Why another marketing pack?
 
@@ -64,7 +64,7 @@ Some skills ship small Python scripts (standard library only, Python 3.9+, nothi
 
 ## Contributing
 
-Read [AGENTS.md](AGENTS.md) and [docs/authoring.md](docs/authoring.md). Run `python3 scripts/build.py` and `python3 -m pytest -q tests` before committing (requires `pip install pyyaml pytest`). Script rules: [docs/scripts.md](docs/scripts.md).
+Read [AGENTS.md](AGENTS.md) and [docs/authoring.md](docs/authoring.md). Run `python3 scripts/build.py` and `python3 -m pytest -q tests` before committing (requires `pip install pyyaml pytest`). Script rules: [docs/scripts.md](docs/scripts.md). Routing and skill evals: [docs/testing.md](docs/testing.md).
 
 ## Licence
 

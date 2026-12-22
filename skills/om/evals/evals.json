@@ -4,17 +4,21 @@
     {
       "id": 1,
       "prompt": "/om run content-engine next",
-      "expected_output": "Finds the workspace and active client. Picks the highest-priority planned keyword with no target_url from keywords.csv, checks it is not already mapped to a live page, creates runs/YYYYMMDD-HHMM-content-engine/state.json, announces 'Stage 1 of 9: research', runs keyword-research and stops at the approve gate with a short summary and the approve/change/skip/stop choices.",
+      "expected_output": "Finds the workspace and active client. Picks the highest-priority planned keyword with no target_url from keywords.csv, checks it is not already mapped to a live page, creates runs/YYYYMMDD-HHMM-content-engine/state.json, announces 'Stage 1 of N: research' (N is the number of stages in content-engine.md), runs keyword-research and stops at the approve gate with a short summary and the approve/change/skip/stop choices.",
       "assertions": [
         "Creates runs/<run-id>/state.json with pipeline, run, input, stage, done and skipped fields",
         "Announces the stage number and name before running it",
         "Stops at the research approve gate and offers approve, change, skip or stop",
         "Does not continue to the brief stage without the user's answer"
-      ]
+      ],
+      "workspace": "sharma-dental"
     },
     {
       "id": 2,
       "prompt": "Meri dental clinic Kothrud, Pune mein hai. Google Maps pe dikhte hi nahi, calls bhi kam aate hain. Kya karein?",
+      "also_triggers": [
+        "local-seo"
+      ],
       "expected_output": "Replies in Hinglish. Reads the workspace; if there is no profile, runs short onboarding (business, website, area, customers' languages, goal) first. Recognises a place-based business wanting calls and maps visibility, proposes the local-business pipeline in one sentence and asks before starting, rather than running a single skill or starting without consent.",
       "assertions": [
         "Answers in Hinglish, the user's language",
@@ -32,7 +36,8 @@
         "Re-reads earlier stage outputs from disk before continuing",
         "Continues from the saved stage, not from the beginning",
         "Handles the case of no unfinished runs with one suggested next step"
-      ]
+      ],
+      "workspace": "sharma-dental"
     },
     {
       "id": 4,
@@ -43,7 +48,8 @@
         "Records skipped optional stages with a reason in state.json",
         "Every number in the report states its source",
         "Does not add more next actions than the stated team hours allow"
-      ]
+      ],
+      "workspace": "sharma-dental"
     }
   ]
 }

@@ -17,6 +17,9 @@
     {
       "id": 2,
       "prompt": "I run a small physiotherapy clinic in Lisbon. Help me set up OpenMarketer for it, we have no website yet.",
+      "also_triggers": [
+        "om"
+      ],
       "expected_output": "Does not assume India. Asks about the area served and customer languages (likely Portuguese, maybe English). Notes that no India-style playbook exists for Portugal and offers to build one with region-playbook, saving the answers to region.md meanwhile. Business type local-service. Recommends the launch pipeline because there is no website.",
       "assertions": [
         "Does not assume India or Indian platforms",

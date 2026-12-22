@@ -35,7 +35,8 @@
         "Excludes Practo and JustDial as non-competitors",
         "Uses the location page template with local details",
         "Saves the brief and sets status briefed"
-      ]
+      ],
+      "workspace": "sharma-dental"
     }
   ]
 }

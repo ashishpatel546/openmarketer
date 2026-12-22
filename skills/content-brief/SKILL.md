@@ -1,6 +1,6 @@
 ---
 name: content-brief
-description: "Write a brief for one page or post: intent, competitor gaps, outline with word counts, questions to answer, keyword placement, meta tags, E-E-A-T needs and internal links, in the customers' language. Use for 'brief for', 'outline for', 'what should this page say'. For topics, use keyword-research."
+description: "Write a brief for one page or post: intent, competitor gaps, outline with word counts, questions to answer, keyword placement, meta tags, E-E-A-T needs and internal links, in the customers' language. Use for 'brief for', 'outline for', 'what should this article cover'. For topics, use keyword-research."
 license: MIT
 user-invocable: true
 argument-hint: "[keyword | url] [page type]"
@@ -44,6 +44,8 @@ Rank gaps by `impact × advantage ÷ effort`. Also record what the results page 
 
 ### 4. Settle intent and audience
 State the intent (informational, commercial, transactional, navigational), the format that wins, and the reader's knowledge level, in 3-4 lines.
+
+Choose the page type from this intent, not from what is easiest to write. A local keyword (an area or city name, "near me", or `intent` = `local` in `keywords.csv`) gets the **location** or **service** page template, with the keyword's own words in the H1, even when the regional advertising rules stop you using a word from it such as "best": keep the page aimed at the query and leave only the forbidden claim out. Write a "how to choose" guide only when the results page is full of guides.
 
 ### 5. Language
 Use the `language` tag from `keywords.csv` ([references/multilingual-keywords.md](references/multilingual-keywords.md)):

@@ -4,6 +4,9 @@
     {
       "id": 1,
       "prompt": "Write a 30-second Instagram Reel script showing how our meal-prep service works.",
+      "also_triggers": [
+        "short-video-script"
+      ],
       "expected_output": "Reads profile.md, brand.md and audience.md. Writes a script as a beat table with a hook in the first 1–3 seconds (visual, spoken and on-screen text), one message, and a clear CTA. Adds caption guidance, a free production approach (phone and natural light) and what to measure. No invented customer numbers. Saves to reports/.",
       "assertions": [
         "Hook lands in the first 3 seconds with on-screen text",

@@ -70,6 +70,13 @@ Keep `SKILL.md` under about 300 lines. Move tables, checklists and long examples
 
 Include at least: one direct request, one indirect request (the problem described without keywords), and one with a non-default region or language.
 
+Two optional fields:
+
+- `"also_triggers": ["other-skill"]` when another skill is an equally right first choice for this request (both cover it and point to each other). The routing test accepts either. Don't use it to hide a description that needs fixing.
+- `"workspace": "sharma-dental"` to run the case in a sample workspace from `evals/workspaces/` instead of the empty one.
+
+How the evals are run: [testing.md](testing.md).
+
 ## Adapting from upstream
 
 1. Read the upstream skill and its references in `upstream/<repo>/`.

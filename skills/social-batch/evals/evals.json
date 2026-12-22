@@ -25,6 +25,9 @@
     {
       "id": 2,
       "prompt": "Tengo una panadería en Guadalajara y nunca sé qué publicar en Instagram y Facebook. Siempre lo dejo para después y paso semanas sin subir nada. ¿Me ayudas?",
+      "also_triggers": [
+        "social-media"
+      ],
       "expected_output": "Recognises a batch request without the keywords and replies in Spanish. Asks only for what is missing (hours a week, start date, what they already have) after reading the workspace, or runs the short onboarding if there is no profile. Proposes a small, sustainable batch (for example two weeks to start) with bakery pillars (what's fresh today, how it's made, the people, regulars, seasonal specials). Uses Mexican dates from region.md or checked sources, such as Día de Reyes and Rosca de Reyes in early January or Día de Muertos and pan de muerto in season, with respectful tone. Writes captions in Mexican Spanish, a visual brief per post that the owner can shoot on a phone in the bakery, and a batch-day plan. Exports the CSV and explains that Meta Business Suite CSV import could not be verified, so the CSV doubles as a checklist.",
       "assertions": [
         "Responds in Spanish and writes captions in Mexican Spanish",

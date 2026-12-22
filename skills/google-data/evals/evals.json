@@ -28,6 +28,9 @@
     {
       "id": 3,
       "prompt": "Notre trafic organique dans GA4 a baissé depuis qu'on a mis la nouvelle bannière cookies, mais Search Console montre les mêmes clics. Tu peux vérifier ?",
+      "also_triggers": [
+        "analytics-tracking"
+      ],
       "expected_output": "Replies in French. Uses region.md (France, EU). Compares Search Console clicks with GA4 organic sessions for the same dates and country (FRA in Search Console). Reads the DMA / Consent Mode v2 reference and explains that denied-by-default consent makes GA4 counts conservative while Search Console clicks are unaffected, so the drop is likely measurement, not rankings. Suggests checking the consent configuration rather than SEO changes.",
       "assertions": [
         "Answers in French",

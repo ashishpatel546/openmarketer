@@ -16,6 +16,9 @@
     {
       "id": 2,
       "prompt": "People visit our pet grooming shop once and never come back, and I honestly don't know why. Can you figure it out?",
+      "also_triggers": [
+        "retention"
+      ],
       "expected_output": "Recognises a research question without keywords. Mines the shop's own map reviews and competitors' reviews, asks the owner for the common questions and complaints, then proposes a short set of casual follow-up conversations or a two-question message to lapsed customers in their language (owner sends it; consent respected). Synthesises reasons for not returning with confidence labels, maps the journey to find the drop-off, logs findings and actions, and updates audience.md.",
       "assertions": [
         "Mines the shop's own and competitors' reviews",

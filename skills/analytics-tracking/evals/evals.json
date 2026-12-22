@@ -16,6 +16,9 @@
     {
       "id": 2,
       "prompt": "Google Ads says we got 48 leads last month but GA4 says 31 and our inbox had 26. Which one is lying?",
+      "also_triggers": [
+        "utm-attribution"
+      ],
       "expected_output": "Recognises a discrepancy audit. Applies verdict rules: 10 to 30% gaps between GA4 and Google Ads are normal; checks counting (Every vs One), duplicate senders, attempts vs confirmed success, date basis and time zone, before concluding. Labels evidence as observed, reported or inferred and proposes the smallest fix.",
       "assertions": [
         "Explains that some gap between GA4 and Google Ads is normal",

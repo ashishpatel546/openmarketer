@@ -17,6 +17,9 @@
     {
       "id": 2,
       "prompt": "We published 300 city pages last spring using ChatGPT and our traffic has been sliding since. What's going on?",
+      "also_triggers": [
+        "programmatic-seo"
+      ],
       "expected_output": "Recognises a content quality problem without the keywords. Checks for near-duplicate city pages that differ only by the city name, applies the 30/50 location page thresholds, and names Google's scaled content abuse policy. Does not claim AI authorship itself is the problem; points to missing unique value. Lists confirmed Google updates in the window from the Search Status Dashboard as a hypothesis, not proof. Recommends merging, improving with real local content or noindexing, and hands the template rework to programmatic-seo.",
       "assertions": [
         "Identifies near-duplicate or doorway-like pages",
