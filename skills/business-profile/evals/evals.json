@@ -1,0 +1,41 @@
+{
+  "skill_name": "business-profile",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/om start https://example-bakery.in",
+      "expected_output": "Creates .openmarketer/ with config.json if missing. Fetches the home page and a few key pages and shows what it pre-filled. Asks questions in small groups, not all at once. Always asks where the customers are and which languages they search in, even if the site is in English. Writes profile.md using the template with unknown for missing fields. Recommends one next pipeline based on business type.",
+      "assertions": [
+        "Creates or finds the workspace before writing",
+        "Pre-fills from the website and asks for corrections",
+        "Asks no more than 4 questions at a time",
+        "Asks about customer region and customer languages explicitly",
+        "Writes profile.md with a YAML block and unknown for missing values",
+        "Ends with exactly one recommended next step"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I run a small physiotherapy clinic in Lisbon. Help me set up OpenMarketer for it, we have no website yet.",
+      "expected_output": "Does not assume India. Asks about the area served and customer languages (likely Portuguese, maybe English). Notes that no India-style playbook exists for Portugal and offers to build one with region-playbook, saving the answers to region.md meanwhile. Business type local-service. Recommends the launch pipeline because there is no website.",
+      "assertions": [
+        "Does not assume India or Indian platforms",
+        "Asks about languages customers use",
+        "Writes region answers to region.md",
+        "Offers region-playbook for a region without a playbook",
+        "Recommends launch because there is no website"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Update my profile: we now also serve Mumbai and our ad budget is 15000 rupees a month.",
+      "expected_output": "Reads the existing profile, updates only the regions and budget fields, keeps currency with the amount, adds a dated line under Changes, and confirms each change in one line. Does not re-run the full questionnaire.",
+      "assertions": [
+        "Reads existing profile.md first",
+        "Changes only the regions and budget fields",
+        "Adds a dated entry under ## Changes",
+        "Does not re-ask the full onboarding questions"
+      ]
+    }
+  ]
+}

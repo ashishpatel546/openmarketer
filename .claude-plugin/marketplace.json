@@ -1,0 +1,22 @@
+{
+  "name": "openmarketer",
+  "owner": { "name": "Ashish Patel", "url": "https://github.com/ashishpatel546" },
+  "metadata": {
+    "description": "OpenMarketer: an AI marketing and SEO team for any business, running on the agent subscription you already have.",
+    "repository": "https://github.com/ashishpatel546/openmarketer"
+  },
+  "plugins": [
+    {
+      "name": "openmarketer",
+      "description": "Core pack: workspace, pipelines, SEO, content, social, growth, ads and analytics. Start with /om.",
+      "source": "./",
+      "category": "marketing"
+    },
+    {
+      "name": "openmarketer-sales",
+      "description": "Optional pack: prospecting, sales enablement, RevOps and email-platform skills (Klaviyo, Braze).",
+      "source": "./packs/sales",
+      "category": "marketing"
+    }
+  ]
+}

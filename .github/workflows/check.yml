@@ -1,0 +1,22 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.3
+      - run: python3 scripts/build.py --check
+      - name: Validate JSON
+        run: |
+          for f in .claude-plugin/*.json .codex-plugin/*.json .agents/plugins/*.json packs/*/.*-plugin/*.json upstream.lock.json $(find skills packs -name '*.json'); do
+            python3 -m json.tool "$f" > /dev/null || { echo "bad JSON: $f"; exit 1; }
+          done

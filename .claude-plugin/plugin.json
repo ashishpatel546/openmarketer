@@ -1,0 +1,11 @@
+{
+  "name": "openmarketer",
+  "version": "0.1.0",
+  "description": "AI marketing and SEO team for any business, inside your own coding agent: shared business memory, pipelines with approval gates, free-first data, any region and language. Start with /om.",
+  "author": { "name": "Ashish Patel", "url": "https://github.com/ashishpatel546" },
+  "homepage": "https://github.com/ashishpatel546/openmarketer",
+  "repository": "https://github.com/ashishpatel546/openmarketer",
+  "license": "MIT",
+  "keywords": ["marketing", "seo", "local-seo", "ai-search", "content", "social-media", "ads", "analytics", "multilingual", "india", "agency"],
+  "skills": "./skills"
+}

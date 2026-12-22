@@ -1,0 +1,21 @@
+{
+  "about": "Where each adapted skill came from. Written by scripts/upstream_sync.py record/accept; read by scripts/build.py to generate CREDITS.md.",
+  "repos": {
+    "claude-seo": {
+      "url": "https://github.com/AgriciDaniel/claude-seo.git",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 agricidaniel"
+    },
+    "marketingskills": {
+      "url": "https://github.com/coreyhaines31/marketingskills.git",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2025 Corey Haines"
+    },
+    "claude-marketing": {
+      "url": "https://github.com/thatrebeccarae/claude-marketing.git",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Rebecca Rae Barton"
+    }
+  },
+  "sources": {}
+}

@@ -1,0 +1,10 @@
+{
+  "name": "openmarketer-sales",
+  "version": "0.1.0",
+  "description": "Optional OpenMarketer pack: prospecting, sales enablement, RevOps, Klaviyo and Braze. Works best with the core openmarketer plugin installed.",
+  "author": { "name": "Ashish Patel", "url": "https://github.com/ashishpatel546" },
+  "homepage": "https://github.com/ashishpatel546/openmarketer",
+  "repository": "https://github.com/ashishpatel546/openmarketer",
+  "license": "MIT",
+  "skills": "./skills"
+}
