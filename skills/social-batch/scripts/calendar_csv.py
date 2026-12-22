@@ -74,6 +74,9 @@ TITLE_LIMITS = {"youtube": (100, True), "pinterest": (100, True), "gbp": (58, Fa
 
 BUFFER_CHANNELS = {"instagram", "facebook", "linkedin", "x", "pinterest", "threads", "gbp"}
 BUFFER_FORMATS = {"image", "text", "link", "story", "gbp-update", "gbp-offer", "gbp-event", "poll", "document"}
+# Buffer's CSV carries text and one image only: these go in as plain posts and lose their extra parts.
+BUFFER_DOWNGRADED = {"poll": "the poll options", "document": "the PDF", "gbp-offer": "the offer fields",
+                     "gbp-event": "the event fields", "story": "the story format"}
 PUBLER_COLUMNS = ["Date", "Text", "Link", "Media URL(s)", "Title", "Label(s)", "Alt text(s)", "Comment(s)",
                   "Pin board / FB album / Google category", "Post subtype", "CTA", "Reminder"]
 PUBLER_SUBTYPE = {"reel": "Reel", "story": "Story", "short": "Short", "document": "PDF", "gbp-update": "Photo",
@@ -297,6 +300,9 @@ def convert_buffer(rows, out_dir: pathlib.Path, board: str, per_file: int, notes
                 notes.append(f"line {line} {r.get('post_id')}: {fmt} skipped (Buffer CSV takes text and "
                              f"single-image posts only)")
                 continue
+            if fmt in BUFFER_DOWNGRADED:
+                notes.append(f"line {line} {r.get('post_id')}: {fmt} goes to Buffer as a plain post without "
+                             f"{BUFFER_DOWNGRADED[fmt]}; add them in Buffer after import")
             media = r.get("media_file", "").strip()
             if media and not URL_FILE_RE.match(media):
                 notes.append(f"line {line} {r.get('post_id')}: Image URL must be a public direct link ending in "
@@ -330,6 +336,24 @@ def convert_buffer(rows, out_dir: pathlib.Path, board: str, per_file: int, notes
     return files
 
 
+# Publer's CTA column: Google Business posts take our values as they are; Facebook link posts use
+# Facebook's own button names; other networks have no CTA column value.
+PUBLER_FB_CTA = {"SHOP": "SHOP_NOW", "ORDER": "ORDER_NOW", "LEARN_MORE": "LEARN_MORE", "SIGN_UP": "SIGN_UP"}
+
+
+def publer_cta(ch: str, cta: str) -> tuple[str, str]:
+    """Return (value for Publer's CTA column, note or '')."""
+    if not cta:
+        return "", ""
+    if ch == "gbp":
+        return cta, ""
+    if ch == "facebook":
+        if cta in PUBLER_FB_CTA:
+            return PUBLER_FB_CTA[cta], ""
+        return "", f"Facebook has no {cta} button in Publer; left blank (for calls, put the phone number in the post)"
+    return "", f"{ch} posts take no CTA button in Publer; left blank"
+
+
 def convert_publer(rows, out_dir: pathlib.Path, board: str, notes: list[str]) -> list[str]:
     files = []
     for ch, items in sorted(_rows_for(rows).items()):
@@ -337,7 +361,9 @@ def convert_publer(rows, out_dir: pathlib.Path, board: str, notes: list[str]) ->
         for line, r in items:
             g = lambda k: (r.get(k) or "").strip()  # noqa: E731
             when = f"{g('date').replace('-', '/')} {g('time')}".strip() if g("date") else ""
-            cta = g("cta_button")
+            cta, why = publer_cta(ch, g("cta_button"))
+            if why:
+                notes.append(f"line {line} {g('post_id')}: {why}")
             if cta and cta != "CALL" and not g("link"):
                 notes.append(f"line {line} {g('post_id')}: Publer CTA {cta} needs a link")
             alt = "||".join(a.strip() for a in g("alt_text").split("||")) if g("alt_text") else ""

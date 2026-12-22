@@ -1,9 +1,12 @@
 {
   "name": "openmarketer",
-  "owner": { "name": "Ashish Patel", "url": "https://github.com/ashishpatel546" },
+  "owner": {
+    "name": "Ashish Patel",
+    "url": "https://github.com/ashishpatel546"
+  },
   "metadata": {
     "description": "OpenMarketer: an AI marketing and SEO team for any business, running on the agent subscription you already have.",
-    "repository": "https://github.com/ashishpatel546/openmarketer"
+    "version": "0.1.0"
   },
   "plugins": [
     {

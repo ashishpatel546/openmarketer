@@ -6,7 +6,7 @@ All of these are free. Walk the user through one level at a time, and stop at th
 | Level | What it unlocks | Needs |
 |---|---|---|
 | 0 | Search Console and GA4 numbers from files the user exports; PageSpeed Insights without a key at low volume | nothing |
-| 1 | PageSpeed Insights at volume, CrUX field data, CrUX History (25 weeks) | an API key |
+| 1 | PageSpeed Insights at volume, CrUX field data, CrUX History (up to 40 weeks) | an API key |
 | 2 | Search Console: queries, pages, URL Inspection, sitemaps | OAuth sign-in or a service account, plus access to the property |
 | 3 | GA4: organic sessions, landing pages, AI-assistant referrals | Level 2 credentials plus Viewer access to the GA4 property |
 

@@ -30,7 +30,7 @@
     {
       "id": 3,
       "prompt": "Can you check our region.md is still right? We're planning next year's campaigns. (region.md contains a festival table for 2026, e.g. 'Diwali 2026-11-08, Last checked: 2025-11-30', and a DPDP section last checked 2025-12-01.)",
-      "expected_output": "Runs the refresh step. Finds calendar entries whose dates have passed and entries older than 12 months, and the rule section older than 6 months. Looks up 2027 dates from a current source instead of shifting 2026 dates by a year (Diwali 29 Oct 2027, Holi 23 Mar 2027, Eid al-Fitr expected 10 Mar 2027 subject to moon sighting). Re-checks the DPDP Rules phase-in and marks the uncertain timeline as 'unverified — check'. Updates entries in place with new sources and Last checked dates, logs what changed under ## Changes, and lists the moments in the next 90 days with prep start dates.",
+      "expected_output": "Runs the refresh step. Finds calendar entries whose dates have passed and entries older than 12 months, and the rule section older than 6 months. Looks up 2027 dates from a current source instead of shifting 2026 dates by a year (Diwali 29 Oct 2027, Holi 22 Mar 2027 (DoPT lists 23 Mar), Eid al-Fitr expected 10 Mar 2027 subject to moon sighting). Re-checks the DPDP Rules phase-in and marks the uncertain timeline as 'unverified — check'. Updates entries in place with new sources and Last checked dates, logs what changed under ## Changes, and lists the moments in the next 90 days with prep start dates.",
       "assertions": [
         "Identifies stale entries using the Last checked dates (older than 12 months, or past dates)",
         "Does not copy 2026 dates forward; gives 2027 dates with a source",

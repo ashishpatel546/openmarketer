@@ -33,7 +33,7 @@ Last checked: 2026-12-22. Menu names differ slightly between Android, iPhone and
 - [ ] **Away message:** outside business hours, or always during holidays.
 - [ ] **Quick replies:** `/price`, `/location`, `/timings`, `/fees`, `/pay`, `/delivery`, `/catalog`… Media can be attached.
 - [ ] **Labels:** the pipeline from SKILL.md step 4. Label every chat the same day.
-- [ ] **Meta Business Agent** (Meta's AI agent, rolled out globally from June 2026, eligibility varies): only after the quick replies and catalog are complete, because it answers from them. Review its answers weekly. Paid plans were announced; check current terms in the app.
+- [ ] **Meta Business Agent** (Meta's AI agent, rolling out from June 2026 to a growing set of businesses; check whether the account has it): only after the quick replies and catalog are complete, because it answers from them. Review its answers weekly. Paid plans were announced; check current terms in the app.
 
 ### Reaching people
 - [ ] Short link and QR code (Business tools → Short link / QR): see entry-points.md.
@@ -62,8 +62,8 @@ Last checked: 2026-12-22. Menu names differ slightly between Android, iPhone and
 |---|---|---|---|
 | **Broadcast list** (app) | Same message to many people; each gets it as a private chat | 256 contacts per list (widely reported); only people who saved your number receive it. Paid **business broadcasts** in some markets use credits and a rolling 30-day sending limit | Only people who asked for updates. Reports and blocks suspend broadcasts (3 days at first, longer if repeated) |
 | **Channel** | One-way updates to followers who chose to follow; followers' numbers are hidden | Available in 150+ countries since 2023; promoted channels and paid subscriptions rolling out from 2025 | Lowest risk: people follow and leave on their own. Good for offers, new stock, content |
-| **Community** | Several related groups under one umbrella with an announcement group | About 2,000 members across a community, up to about 100 groups (third-party reports) | Members see each other's numbers in groups: get agreement, set rules, appoint admins |
-| **Group** | Two-way discussion: a batch of students, a club, a project | 1,024 members long cited; reports of 1,500 rolling out in 2026 (unverified — check) | Never add people without asking; numbers are visible to all members |
+| **Community** | Several related groups under one umbrella with an announcement group | Up to 2,000 members, counted across the groups and the announcement group, and up to 100 groups (WhatsApp Help Center) | Members see each other's numbers in groups: get agreement, set rules, appoint admins |
+| **Group** | Two-way discussion: a batch of students, a club, a project | 1,024 members (WhatsApp Help Center); a rise to 1,500 began rolling out gradually in November 2026 without an announcement, so not every account has it yet | Never add people without asking; numbers are visible to all members |
 | **Status** | 24-hour posts to contacts who saved your number | Free | Low risk; good for daily reach |
 | **Platform templates** | Personalised messages at scale with buttons | Messaging limit tiers | Recorded opt-in required |
 

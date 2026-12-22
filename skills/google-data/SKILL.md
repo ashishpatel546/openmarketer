@@ -33,7 +33,7 @@ Follow [references/setup.md](references/setup.md), one level at a time. Never as
 |---|---|---|
 | `pagespeed <url>` | PageSpeed Insights v5: Lighthouse lab + CrUX field, mobile and desktop | [references/pagespeed-crux-api.md](references/pagespeed-crux-api.md) |
 | `crux <url\|origin>` | CrUX API: p75 field data, phone first | [references/pagespeed-crux-api.md](references/pagespeed-crux-api.md) |
-| `crux-history <url\|origin>` | 25 weekly periods: improving or getting worse | [references/crux-history-api.md](references/crux-history-api.md) |
+| `crux-history <url\|origin>` | Up to 40 weekly periods (25 by default): improving or getting worse | [references/crux-history-api.md](references/crux-history-api.md) |
 | `gsc` | Search Analytics: clicks, impressions, CTR, position by query and page | [references/search-console-api.md](references/search-console-api.md) |
 | `inspect <url>` | URL Inspection: indexed or not, Google's chosen canonical, last crawl, rich results | [references/search-console-api.md](references/search-console-api.md) |
 | `sitemaps` | submitted sitemaps, errors, warnings | [references/search-console-api.md](references/search-console-api.md) |
@@ -66,7 +66,7 @@ curl -s -X POST -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/
 With Level 0 files, read the export instead and say the data came from a manual export on its date. The Indexing API isn't scripted: it is only for JobPosting and livestream pages (see `index` above).
 
 ### 4. Read the numbers correctly
-- **Region:** filter Search Console by the countries in `region.md` (the API uses ISO 3166-1 **alpha-3** codes: `IND`, `BRA`, `DEU`, `FRA`), and GA4 by `country`. Show the client's markets first, not the global total.
+- **Region:** filter Search Console by the countries in `region.md` (the API uses ISO 3166-1 **alpha-3** codes such as `ind`, `bra`, `deu`; results come back in lowercase), and GA4 by `country`. Show the client's markets first, not the global total.
 - **Search Console:** data lags 2–3 days and covers about 16 months. Site totals come from a query **without** query/page dimensions (query rows leave out anonymised low-volume searches; never sum them). If the period overlaps **2025-05-13 to 2026-04-27**, impressions, CTR and position were affected by a Google logging error (clicks were not; no backfill): compare clicks across that window.
 - **AI search in Search Console:** AI Mode clicks and impressions are already inside the normal Web totals, so classic and AI traffic can't be split from totals. The Generative AI performance report (all sites since 2026-08-31) shows impressions only for AI Overviews and AI Mode, in the Search Console interface. The multimodal search type (Lens, Circle to Search) is a UI filter; no API value for it is verified, so don't invent one.
 - **CrUX:** p75 values; CLS arrives as a string; a 404 means too little traffic. Use `formFactor: PHONE` for the mobile picture (the all-devices view can hide a mobile failure). Thresholds: LCP ≤ 2,500 ms, INP ≤ 200 ms, CLS ≤ 0.1, FCP ≤ 1,800 ms, TTFB ≤ 800 ms. INP replaced FID on 2024-03-12; never mention FID. PageSpeed lab results are lab data: label them.

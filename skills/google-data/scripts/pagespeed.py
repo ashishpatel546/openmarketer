@@ -63,7 +63,7 @@ def parse_field(exp: dict[str, Any] | None) -> dict[str, Any]:
             continue
         p75 = m["percentile"]
         if name == "CLS":
-            p75 = round(p75 / 100, 3)  # PSI reports CLS x 100 as an integer (CrUX API sends "0.05")
+            p75 = round(p75 / 100, 3)  # PSI reports CLS x 100 as an integer (CrUX API sends "0.05"); undocumented, seen in real responses
         out["metrics"][name] = {"p75": p75, "category": m.get("category"), "rating": rating(name, p75)}
     return out
 

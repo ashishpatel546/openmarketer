@@ -62,7 +62,8 @@ post_id,date,time,timezone,channel,format,pillar,language,hook,caption,hashtags,
 - **Columns:** `Text`, `Image URL`, `Tags`, `Posting Time`; Pinterest also `Board Name` (required), and optional `Title`, `Alt Text`, `Link`. Header names are case-sensitive.
 - **Posting Time:** `YYYY-MM-DD HH:mm`, 24-hour, zero-padded. Blank means "next free queue slot".
 - **One CSV per channel.** Text and single-image posts only: no video, Reels or carousels by CSV. YouTube is not supported. Instagram rows need an image; Stories can be switched in the queue afterwards. No first comments.
-- **Limits:** paid plans up to 100 posts per channel per upload; free plan up to 10, within remaining queue slots. Extra rows are skipped without an error. Tags must already exist in Buffer (they are Buffer labels, not hashtags).
+- **Limits:** paid plans up to 100 posts per channel per upload; free plan up to 10, within remaining queue slots. Extra rows are skipped without an error. Tags must already exist in Buffer (they are Buffer labels, not hashtags). Images over 5 MB may fail.
+- **Channels:** Buffer's page names Instagram, Facebook, LinkedIn and Pinterest. The script also writes files for X, Threads and Google Business Profile, which Buffer schedules but its CSV page doesn't mention: try one row first. Polls, documents, offers and events go in as plain posts; the script notes which rows lose what.
 
 | Buffer | From our columns |
 |---|---|
@@ -77,7 +78,8 @@ post_id,date,time,timezone,channel,format,pillar,language,hook,caption,hashtags,
 - **Columns, in template order:** Date, Text, Link, Media URL(s), Title, Label(s), Alt text(s), Comment(s), Pin board / FB album / Google category, Post subtype, CTA, Reminder. The help page says 11 columns and lists 12; take the header row from the downloaded template, and keep every column even when empty.
 - **Date:** preferred `YYYY/MM/DD HH:MM`, 24-hour. Blank date = Publer auto-schedules.
 - **Post subtype:** `Short` (YouTube Shorts), `Reel` or `Story` (Meta), `PDF` (LinkedIn document), `Photo`, `Event`, `Offer` (Google Business).
-- **CTA (Google Business and Facebook links):** `BOOK`, `ORDER`, `SHOP`, `LEARN_MORE`, `SIGN_UP`, `CALL`; all except `CALL` need a link.
+- **CTA, Google Business posts:** `BOOK`, `ORDER`, `SHOP`, `LEARN_MORE`, `SIGN_UP`, `CALL`; all except `CALL` need a link.
+- **CTA, Facebook link posts:** Facebook's own names, such as `SHOP_NOW`, `ORDER_NOW`, `LEARN_MORE`, `SIGN_UP`, `CONTACT_US`, `MESSAGE_PAGE`, `GET_QUOTE` or `BOOK_TRAVEL`. There is no plain `BOOK` or `CALL`; for calls, put the phone number in the post. The script maps ours (`SHOP` → `SHOP_NOW`, `ORDER` → `ORDER_NOW`) and leaves the rest blank with a note. Other networks take no CTA value.
 - Multiple media URLs comma-separated, not mixed types; alt texts and comments separated by `||`, one alt text per media URL. A Link value takes precedence over Media URL. Publer recommends a separate CSV per network.
 
 | Publer | From our columns |
@@ -107,7 +109,7 @@ Hootsuite's own education page (now redirecting elsewhere; read from its indexed
 
 ### Meta Business Suite: not verified
 
-We found no Meta help page documenting a CSV import for ordinary Facebook or Instagram posts, and third-party guides contradict each other (one says posts are created one by one in Planner; another describes bulk upload for Reels to one Page). Use our CSV as the checklist and schedule in Planner by hand, or use a scheduler above. Check the Planner screen in the client's account before promising anything.
+We found no Meta help page documenting a CSV import for Facebook or Instagram posts. Business Suite does have a bulk upload for Reels and videos (under More), which takes the video files themselves, not a CSV, and posts to one Facebook Page, not Instagram. Use our CSV as the checklist and schedule in Planner by hand, or use a scheduler above. Check the Planner screen in the client's account before promising anything.
 
 ### Later: not verified
 

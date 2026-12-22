@@ -3,7 +3,7 @@
 
 Adapted from a contribution by @Inflimity (PR #516).
 
-> Platform facts below are **as of 2026-10** and sourced from Meta's developer docs (links in [Sources](#sources)). Meta changes pricing and limits often. Check the pricing page before quoting costs to a client.
+> Platform facts below were **last checked 2026-12-22** and sourced from Meta's developer docs (links in [Sources](#sources)). Meta changes pricing and limits often. Check the pricing page before quoting costs to a client.
 
 ---
 
@@ -114,7 +114,7 @@ The messaging limit is how many **unique users** you can reach with template mes
 | Next levels | 10,000 → 100,000 → Unlimited |
 
 - **250 to 2,000**: complete business verification, or deliver 2,000 high-quality template messages to unique users within 30 days
-- **Above 2,000**: automatic when you've used at least half your current limit in the last 7 days with high-quality messages across all numbers and templates. Upgrades land within about 6 hours.
+- **Above 2,000**: Meta may raise the limit automatically, based on message quality and how much of the current limit you use. The requirements vary by business portfolio: check WhatsApp Manager > Account tools > Messaging limits.
 - Replies inside a service window don't count toward the limit
 
 ### Per-user marketing limits
@@ -246,7 +246,7 @@ Pass the cart or order context to the agent so the customer doesn't repeat thems
 
 ## Sources
 
-All accessed 2026-10.
+All last checked 2026-12-22.
 
 - Pricing: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
 - Pricing updates for service and utility messages (Oct 2026): https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages

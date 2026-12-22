@@ -162,7 +162,7 @@ def test_publer(tmp_path, capsys):
     run(capsys, ["convert", write(tmp_path, rows), "--to", "publer", "--out-dir", str(out)])
     ig = list(csv.DictReader((out / "publer-instagram.csv").open(encoding="utf-8")))
     assert list(ig[0].keys()) == cal.PUBLER_COLUMNS and len(cal.PUBLER_COLUMNS) == 12
-    assert ig[0]["Date"] == "2027/01/14 19:30" and ig[0]["Post subtype"] == "Reel" and ig[0]["CTA"] == "BOOK"
+    assert ig[0]["Date"] == "2027/01/14 19:30" and ig[0]["Post subtype"] == "Reel" and ig[0]["CTA"] == ""
     assert ig[0]["Label(s)"] == "myth-vs-fact" and ig[0]["Link"] == LINK
     gbp = list(csv.DictReader((out / "publer-gbp.csv").open(encoding="utf-8")))
     assert gbp[0]["Post subtype"] == "Offer" and gbp[0]["Title"] == "Sankranti week"
@@ -183,3 +183,12 @@ def test_hootsuite(tmp_path, capsys):
     assert fb[0][0] == "01/14/2027 09:00"
     assert any("emoji removed" in n for n in r["notes"])
     assert cal._hootsuite_time("2027-01-14", "23:58", "dmy") == "15/01/2027 00:00"
+
+
+def test_publer_cta_by_network():
+    assert cal.publer_cta("gbp", "BOOK") == ("BOOK", "")
+    assert cal.publer_cta("facebook", "SHOP") == ("SHOP_NOW", "")
+    assert cal.publer_cta("facebook", "ORDER") == ("ORDER_NOW", "")
+    assert cal.publer_cta("facebook", "BOOK")[0] == "" and "no BOOK" in cal.publer_cta("facebook", "BOOK")[1]
+    assert cal.publer_cta("instagram", "BOOK")[0] == ""
+    assert cal.publer_cta("linkedin", "") == ("", "")

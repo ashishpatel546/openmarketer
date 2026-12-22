@@ -148,16 +148,16 @@ Last checked: 2026-12-22
 
 | Date (2027) | Festival or moment | Where / who | Suggested prep start | Source |
 |---|---|---|---|---|
-| 13 Jan (Wed) | Lohri | Punjab, Haryana, Delhi, Punjabi communities | 3 weeks before | Drik Panchang Sankranti calendar and Prokerala (source 3); not on the DoPT list |
-| 14 Jan (Thu) | Makar Sankranti; Magh Bihu | Most of India (kites in Gujarat and Rajasthan; Uttarayan); Assam (Bihu) | 3–4 weeks | DoPT RH (source 1) |
+| 13 Jan (Wed; some calendars 14 Jan) | Lohri | Punjab, Haryana, Delhi, Punjabi communities | 3 weeks before | Drik Panchang Sankranti calendar and Prokerala (source 3); not on the DoPT list |
+| 14 Jan (Thu; Drik Panchang 15 Jan, varies by region) | Makar Sankranti; Magh Bihu | Most of India (kites in Gujarat and Rajasthan; Uttarayan); Assam (Bihu) | 3–4 weeks | DoPT RH (source 1) |
 | 15 Jan (Fri) | Pongal (Thai Pongal) | Tamil Nadu and Tamil communities (four days around this date) | 3–4 weeks | DoPT RH (source 1) |
 | 26 Jan (Tue) | Republic Day; sale weekend | All India | 4 weeks for sales | DoPT (source 1) |
 | 11 Feb (Thu) | Vasant Panchami / Saraswati Puja | North and East India (Saraswati Puja is big in Bengal); students | 2 weeks | DoPT RH (source 1) |
 | ~8–9 Feb to 9 Mar | Ramadan (Ramzan) | Muslim communities; evening (iftar) food and shopping | 3 weeks | Start date expected, subject to moon sighting (source 4); unverified — check |
 | 6 Mar (Sat) | Maha Shivratri | Across India | 2 weeks | DoPT RH (source 1) |
 | 10 Mar (Wed) | Eid al-Fitr (Id-ul-Fitr) | Muslim communities, all India | 4 weeks | DoPT (source 1); subject to moon sighting, may be 9 or 11 Mar (source 4) |
-| 22 Mar (Mon) | Holika Dahan; Dol Yatra (Bengal, Odisha) | North, West and East India | | DoPT RH (source 1) |
-| 23 Mar (Tue) | Holi | North and West India especially; colours, sweets, travel | 3–4 weeks | DoPT (source 1) |
+| 21–22 Mar | Holika Dahan; Dol Yatra (Bengal, Odisha) | North, West and East India | | Drik Panchang gives 21 Mar, DoPT RH 22 Mar: check the state list |
+| 22–23 Mar | Holi | North and West India especially; colours, sweets, travel | 3–4 weeks | Drik Panchang and timeanddate give 22 Mar, DoPT 23 Mar (some regions play colours on the 23rd): check the state list |
 | 26 Mar (Fri) | Good Friday | Christian communities (big in Kerala, Goa, North-East) | | DoPT (source 1) |
 | 7 Apr (Wed) | Gudi Padwa (Maharashtra), Ugadi (Karnataka, Andhra Pradesh, Telangana), Cheti Chand (Sindhi), Chaitra Navratri begins | Regional new year: auspicious for purchases (vehicles, gold, homes) and starting things | 4 weeks | DoPT RH (source 1) |
 | 14 Apr (Wed) | Vaisakhi (Punjab), Vishu (Kerala), Puthandu / Tamil New Year | Regional new year and harvest | 3 weeks | DoPT RH (source 1) |
@@ -167,14 +167,14 @@ Last checked: 2026-12-22
 | 15 Aug (Sun) | Independence Day; sale weekend | All India | 4 weeks for sales | DoPT (source 1) |
 | 17 Aug (Tue) | Raksha Bandhan | North and West India; gifting between siblings (sweets, gifts, shipping deadlines) | 4 weeks | DoPT RH (source 1) |
 | 25 Aug (Wed) | Janmashtami | Across India (Dahi Handi in Maharashtra) | 2 weeks | DoPT (source 1) |
-| 4 Sep (Sat) | Ganesh Chaturthi (10-day festival; immersion on Anant Chaturdashi, about 10 days later: unverified — check) | Maharashtra, Goa, Karnataka, Telangana, Andhra Pradesh especially | 4–6 weeks | DoPT RH (source 1) |
+| 4 Sep (Sat) | Ganesh Chaturthi (10-day festival; immersion on Anant Chaturdashi, 14 Sep) | Maharashtra, Goa, Karnataka, Telangana, Andhra Pradesh especially | 4–6 weeks | DoPT RH (source 1) |
 | 12 Sep (Sun) | Onam (Thiruvonam) | Kerala and Malayali communities; the main shopping season in Kerala (season runs about 10 days before) | 4–6 weeks | DoPT RH (source 1) |
 | 30 Sep (Thu) – 8 Oct | Sharad Navratri (Garba and Dandiya in Gujarat; many people fast and eat vegetarian) | North and West India, Gujarat | 4–6 weeks | Start date per panchang sites (source 5), consistent with DoPT Dussehra date; unverified for regional variation |
 | 6–8 Oct (Wed–Fri) | Durga Puja: Maha Saptami, Ashtami, Navami | West Bengal, Assam, Odisha, Tripura, Bihar, Jharkhand; Bengali communities everywhere | 6 weeks | DoPT RH (source 1); Bengal panchang dates can differ by a day (source 6), check |
 | 9 Oct (Sat) | Dussehra / Vijaya Dashami | All India; auspicious for vehicle and home purchases | 6 weeks | DoPT (source 1) |
 | Early Oct | Big online festive sales (section 9) | All India | | |
 | 18 Oct (Mon) | Karwa Chauth | North India, married women; jewellery, apparel, beauty | 3 weeks | DoPT RH (source 1) |
-| ~27 Oct | Dhanteras: the main day for buying gold, silver, utensils, appliances and vehicles | All India | 6 weeks | Two days before Diwali by the usual sequence; unverified — check panchang |
+| 27 Oct (Wed) | Dhanteras: the main day for buying gold, silver, utensils, appliances and vehicles | All India | 6 weeks | Drik Panchang |
 | 28 Oct (Thu) | Naraka Chaturdashi (Choti Diwali; main Deepavali day in much of South India) | | | DoPT RH (source 1) |
 | 29 Oct (Fri) | Diwali (Deepavali), Lakshmi Puja | All India; the biggest shopping and gifting period, and the start of a new business year for many traders | 6–8 weeks | DoPT (source 1) |
 | 30 Oct (Sat) | Govardhan Puja; Gujarati New Year (Bestu Varas) falls around here: check | | | DoPT RH (source 1); Gujarati New Year date unverified — check |
@@ -189,7 +189,7 @@ Other dated holidays in the DoPT 2027 lists: Muharram (16 June), Milad-un-Nabi (
 
 | Season | Usual window | What it means | Source |
 |---|---|---|---|
-| Wedding season (Hindu) | Roughly mid-Oct/Nov to mid-Dec, mid-Jan to early Mar, and Apr to early Jul, between periods many families treat as inauspicious (around mid-Dec to mid-Jan, and the monsoon months) | Jewellery, apparel, salons and bridal makeup, photographers, venues, caterers, gifting, travel. Exact auspicious dates (muhurat) change every year and by community | General pattern; unverified — check a panchang for 2027 muhurat dates |
+| Wedding season (Hindu) | Roughly mid-Nov to mid-Dec (in North India weddings resume after Dev Uthani Ekadashi, about 10 Nov 2027), mid-Jan to early Mar, and mid-Apr to early Jul, between periods many families treat as inauspicious (Kharmas, about mid-Dec to mid-Jan and mid-Mar to mid-Apr; Chaturmas, about mid-Jul to early Nov) | Jewellery, apparel, salons and bridal makeup, photographers, venues, caterers, gifting, travel. Exact auspicious dates (muhurat) change every year and by community | General pattern; unverified — check a panchang for 2027 muhurat dates |
 | Board exams | Class 10 and 12 board exams roughly mid-Feb to early Apr; results around May. CBSE has introduced a second Class 10 board exam (unverified — check its 2027 schedule) | Coaching, stationery, tutors: high demand before; quiet household spending during exams | cbse.gov.in and state boards; check each year |
 | Entrance exams | JEE Main (Jan and Apr sessions), NEET-UG (usually early May), CUET-UG (May–June) | Coaching admissions peak after results and before the next cycle | nta.ac.in notices; check each year |
 | Admissions | Schools: Apr (CBSE year starts in April) or June (many state boards); colleges: May–Aug | Schools, colleges, coaching, uniforms, books, laptops | Check the board and state |
@@ -216,13 +216,13 @@ General guidance, not legal advice. These are pointers: check the source, and as
 
 ### 10.1 Personal data: DPDP Act 2023 and DPDP Rules 2025
 - The **Digital Personal Data Protection Act, 2023** needs a clear notice and consent that is free, specific, informed, unconditional and unambiguous before using personal data for marketing; withdrawal must be as easy as giving consent; notices available in English or any Eighth Schedule language on request.
-- The **DPDP Rules, 2025** were notified in November 2025 (gazette dated 13 Nov, in force from 14 Nov 2025) with a phased start: the Data Protection Board provisions at once; consent-manager provisions about 12 months later (November 2026); most business obligations (notice, consent, security, breach reporting, retention; Rules 3, 5–16, 22–23) about 18 months later, around **13 May 2027**. (Sources 10, 11)
-- In 2026 MeitY consulted on shortening the 18-month window, and a 2026 Removal of Difficulties Order was reported with a 13 March 2027 date for some sections. **Whether the timeline changed is unverified — check MeitY's notifications** before relying on May 2027. (Sources 12, 13)
+- The **DPDP Rules, 2025** were notified on 13–14 November 2025 (gazette dated 13 Nov) with a phased start: the Data Protection Board provisions at once; consent-manager provisions (Rule 4) in force since 13 November 2026; most business obligations (notice, consent, security, breach reporting, retention; Rules 3, 5–16, 22–23) about 18 months later, around **13 May 2027**. (Sources 10, 11)
+- In January 2026 MeitY proposed shortening the 18-month window, but no change was notified. The DPDP (Removal of Difficulties) Order, 2026 (dated 5 October 2026) only fixes wording in sections 9(1) and 10(2)(c)(ii) of the Act and changes no dates, so the main obligations still start on **13 May 2027** (checked December 2026). (Sources 12, 13)
 - Practical: collect consent with a clear tick (not pre-ticked), say what you'll send and how often, record when and how consent was given, and give an easy opt-out.
 
 ### 10.2 Calls and SMS: TRAI TCCCPR 2018 and DLT
 - Commercial SMS need registration on a **DLT** platform (business, sender headers, message templates, consent templates). Promotional messages go only to non-DND numbers or people with recorded consent, between 10:00 and 21:00. Links in SMS templates must be whitelisted.
-- The **2025 amendment** (notified 12 February 2025) bars ordinary 10-digit numbers for telemarketing: promotional calls use the **140** series, service and transactional calls the **1600** series, with phased adoption by sector; TRAI amended the regulations again in 2026. (Sources 17, 18)
+- The **2025 amendment** (notified 12 February 2025) bars ordinary 10-digit numbers for telemarketing: promotional calls from any sector use the **140** series; the **1600** series is only for service and transactional calls from RBI, SEBI, IRDAI and PFRDA-regulated entities (banks, insurers, brokers) and government. A **1601** series for other sectors' service and transactional calls started on 10 August 2026, beginning with utilities, courier and logistics. The **TCCCPR (Third Amendment) Regulations, 2026** (18 September 2026) also require A2P calls to be declared in advance and add AI-based spam flagging, which does not flag 140, 1600 or 1601 numbers. (Sources 17, 18)
 - Detail and checklist: the sms-whatsapp skill. WhatsApp follows Meta's own opt-in rules on top.
 
 ### 10.3 Consumer protection: misleading ads and dark patterns
@@ -250,12 +250,13 @@ General guidance, not legal advice. These are pointers: check the source, and as
 ### 10.8 Doctors, dentists, lawyers and CAs: professional advertising limits
 These are stricter than general ad law and are enforced by the profession's council, which can suspend registration. **Important for clinics.**
 
-- **Doctors and hospitals (NMC).** The Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 apply (the 2023 replacement was put in abeyance in August 2023); clause 6.1 treats soliciting patients, directly or indirectly, as unethical. NMC's **Guidelines on Ethical Advertising and Public Communication** (public notice of 6 October 2026, effective immediately, as reported) say, in summary:
+- **Doctors and hospitals (NMC).** The Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 apply (the 2023 replacement was put in abeyance in August 2023); clause 6.1 treats soliciting patients, directly or indirectly, as unethical. NMC's **Guidelines on Ethical Advertising and Public Communication** (Public Notice R-13014/01/2024-Ethics, 6 October 2026, in force immediately; a final notice, not a draft) say, in summary:
   - Allowed: factual, verifiable information (name, qualifications, registration, location, timings, facilities, charges as permitted); formal announcements of starting practice, change of address or absence; public health education that doesn't solicit patients.
-  - Not allowed: patient testimonials or reviews used for promotion (even with consent), before/after photos, "best", "No. 1", "guaranteed cure", "100% success", fake or bought likes, followers, ratings or reviews, discounts, limited-time offers, free procedures and referral rewards, commissions or pay-per-patient lead fees, paid ranking on platforms, celebrity or influencer endorsements, AI-generated promotional campaigns (permitted AI content must be labelled), fear-based messaging, and a doctor's photograph used for self-advertisement.
-  - Penalties are graded, from warning to suspension and removal from the register.
-  - **Check the official NMC notice** before acting; the summary above is from press reports of the notice. (Sources 29, 30, 31)
-- **Dentists.** The Revised Dentists (Code of Ethics) Regulations, 2014 restrict advertising and soliciting patients, signboard content and the use of titles; the National Dental Commission has issued an advisory against unethical social-media promotion, citing clauses 8.1–8.3. Treat the same practices as for doctors as off-limits (testimonials, offers, superlatives, before/after). (Sources 32, 33)
+  - Not allowed: patient testimonials or reviews used for promotion (even with consent), before/after photos used for promotion (allowed only for scientific or educational purposes, with the patient's anonymised consent), "best", "No. 1", "guaranteed cure", "100% success", fake or bought likes, followers, ratings or reviews, discounts, limited-time offers and free procedures offered in a way likely to encourage unnecessary treatment or solicit patients (stating charges transparently is allowed), referral rewards, commissions or pay-per-patient lead fees, paid ranking on platforms, celebrity or influencer endorsements, AI-generated promotional campaigns (permitted AI content must be labelled), fear-based messaging, and a doctor's photograph used for self-advertisement.
+  - Rankings and awards may be mentioned only if independently verifiable, with the method disclosed.
+  - Penalties are graded: warning and ethics training, then censure and a fine, suspension for 3–6 months, and removal from the register for 1–3 years.
+  - Summary checked against the text of the signed notice (December 2026). (Sources 29, 30, 31)
+- **Dentists.** The Revised Dentists (Code of Ethics) Regulations, 2014 restrict advertising and soliciting patients, signboard content and the use of titles; the National Dental Commission has issued an advisory against unethical social-media promotion, citing clauses 8.1–8.3. The code allows advertising that keeps "decorum" but bars soliciting patients, boasting of cases or cures, claiming to be the best, first or superior, and inducements; the National Dental Commission's advisory of 14 October 2026 adds testimonials and before/after photos. Discounts, paid ranking and influencer endorsements are not named in the dental code, but treat them with the same caution as for doctors. (Sources 32, 33)
 - **Lawyers.** Bar Council of India Rules, Rule 36 prohibits advocates advertising or soliciting work; a website may carry only the permitted particulars (name, contact, enrolment details, areas of practice) with a disclaimer. The BCI has warned against social-media and influencer promotion. Don't run ads or SEO "lead generation" for advocates. (Source 34)
 - **Chartered Accountants.** ICAI restricts advertising and solicitation under the CA Act; websites and social media must follow ICAI's Advertisement and Website Guidelines, which were amended in December 2025. Check ICAI's current guidelines. (Source 35)
 - Others (physiotherapists, psychologists, architects, company secretaries) have their own councils: check before advertising.
@@ -330,7 +331,7 @@ All checked 2026-12-22. Secondary sources are marked; prefer the official docume
 15. Government says no unblocking order, Feb 2026: https://www.patrika.com/en/national-news/tiktok-ban-in-india-not-lifted-says-modi-government-19886142
 16. Koo shuts down, July 2024: https://techcrunch.com/2024/07/02/indian-social-network-koo-to-shut-down
 17. TRAI press release on TCCCPR amendment, Feb 2025: https://cms.trai.gov.in/sites/default/files/2025-02/PR_No.11of2025.pdf
-18. TRAI press release, July 2026 (140 and 1600 series): https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf
+18. TRAI press releases, 2026: 1600 series clarification (July): https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf ; 1601 series (August): https://trai.gov.in/sites/default/files/2026-08/PR_No113of2026_1.pdf ; TCCCPR Third Amendment (September): https://trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf
 19. CCPA guidelines and advisories (dark patterns 2023, self-audit advisory June 2025): https://doca.gov.in/ccpa/guidelins.php ; https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813
 20. ASCI influencer guidelines: https://www.ascionline.in/social/wp-content/uploads/2025/04/ASCI-Influencer-Guidelines.pdf
 21. ASCI health and finance influencer update, Aug 2023: https://www.ascionline.in/wp-content/uploads/2023/08/Health-and-Finance-Guidelines-Update-Press-Release.pdf

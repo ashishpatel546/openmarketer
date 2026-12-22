@@ -1,0 +1,13 @@
+<!-- Source of .claude-plugin/icon.png. Render at 1024x1024 to PNG; the plugin directory does not accept SVG. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E3B43"/><stop offset="1" stop-color="#061820"/></linearGradient>
+<linearGradient id="ring" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2FB7A6"/><stop offset="1" stop-color="#7EE0C9"/></linearGradient>
+<linearGradient id="arw" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFB547"/><stop offset="1" stop-color="#FF6B4A"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+<path d="M734.9 454.5 A250 250 0 1 1 585.5 305.1" fill="none" stroke="url(#ring)" stroke-width="92" stroke-linecap="round"/>
+<path d="M500 540 L770 270" stroke="url(#arw)" stroke-width="80" stroke-linecap="round"/>
+<path d="M650 236 L812 228 L804 390 Z" fill="#FF6B4A" stroke="#FF6B4A" stroke-width="36" stroke-linejoin="round"/>
+<circle cx="500" cy="540" r="62" fill="#FFB547"/>
+</svg>

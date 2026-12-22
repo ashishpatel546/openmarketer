@@ -38,7 +38,7 @@ Every message the business sends is charged (or not) by its category and the rec
 - **Service messages:** the first **1,000 per business phone number per month are free** (no rollover). From **1 October 2026** service messages beyond that are charged. Accounts without a payment method may have service messages stop delivering.
 - **Utility inside an open customer service window:** free from 1 July 2025, **charged from 1 October 2026**.
 - **Meta Business Agent:** USD 2.00 per million tokens (input and output), roughly 4–5 US cents per typical message by Meta's own estimate; no free tier or volume tiers.
-- **AI providers** (general-purpose assistants allowed only where law requires it): separate service-message rates in some countries (see automation-and-bots.md).
+- **AI providers** (general-purpose assistants allowed only where law requires it): separate rates in Brazil and the UK at last check (see automation-and-bots.md).
 - Government and non-profit exemption for service messages beyond the free tier through 31 December 2027 (eligible organisations only).
 - Business-initiated calls are priced separately (Calling API).
 
@@ -70,7 +70,7 @@ Worked shape (fill the rates yourself from the rate card, dated): "20,000 messag
   - 2,000 after a scaling path: business verification (yourself or through the partner), or 2,000 delivered high-quality templates to unique users outside windows within 30 days; Meta then reviews quality and approves or denies.
   - 10,000 → 100,000 → unlimited by automatic scaling, based on quality and how much of the current limit is used.
   - Check it in WhatsApp Manager → Account tools → Messaging limits.
-- **Per-user marketing limits:** Meta caps how many marketing templates one person receives from all businesses; blocked sends fail with an error and should not be retried for 24 hours. Meta has not been delivering marketing templates to US (+1) numbers (recorded 2026-10; unverified on this date — check the per-user limits page).
+- **Per-user marketing limits:** Meta caps how many marketing templates one person receives from all businesses; blocked sends fail with an error and should not be retried for 24 hours. Meta does not deliver marketing templates to US (+1) numbers (checked 2026-12-22 on the per-user limits page).
 
 ## Opt-in (Meta's minimum)
 

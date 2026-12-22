@@ -131,10 +131,14 @@ Up to 4 date ranges per request (for period-over-period comparison).
 
 | Quota | Limit | Scope |
 |-------|-------|-------|
-| Daily tokens | 25,000 | Per property per project |
-| Hourly tokens | 5,000 | Per property per project |
-| Concurrent requests | 10 | Per property per project |
-| Hourly tokens (project-wide) | 1,250 | Per project per property per hour |
+| Tokens per day | 200,000 | Per property |
+| Tokens per hour | 40,000 | Per property |
+| Tokens per hour, per project | 14,000 | Per project per property |
+| Concurrent requests | 10 | Per property |
+| Server errors per hour | 10 | Per project per property |
+| Potentially thresholded requests per hour | 120 | Per property |
+
+Standard properties; Analytics 360 properties get 10 times the token limits (2,000,000 a day) and 50 concurrent requests. Source: [Data API quotas](https://developers.google.com/analytics/devguides/reporting/data/v1/quotas).
 
 Set `returnPropertyQuota: true` to monitor consumption. Simple reports cost ~1-10 tokens; complex ones up to ~100.
 
