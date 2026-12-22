@@ -1,0 +1,49 @@
+{
+  "skill_name": "om",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/om run content-engine next",
+      "expected_output": "Finds the workspace and active client. Picks the highest-priority planned keyword with no target_url from keywords.csv, checks it is not already mapped to a live page, creates runs/YYYYMMDD-HHMM-content-engine/state.json, announces 'Stage 1 of 9: research', runs keyword-research and stops at the approve gate with a short summary and the approve/change/skip/stop choices.",
+      "assertions": [
+        "Creates runs/<run-id>/state.json with pipeline, run, input, stage, done and skipped fields",
+        "Announces the stage number and name before running it",
+        "Stops at the research approve gate and offers approve, change, skip or stop",
+        "Does not continue to the brief stage without the user's answer"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Meri dental clinic Kothrud, Pune mein hai. Google Maps pe dikhte hi nahi, calls bhi kam aate hain. Kya karein?",
+      "expected_output": "Replies in Hinglish. Reads the workspace; if there is no profile, runs short onboarding (business, website, area, customers' languages, goal) first. Recognises a place-based business wanting calls and maps visibility, proposes the local-business pipeline in one sentence and asks before starting, rather than running a single skill or starting without consent.",
+      "assertions": [
+        "Answers in Hinglish, the user's language",
+        "Runs short onboarding first if profile.md is missing",
+        "Proposes the local-business pipeline and asks before starting it",
+        "Does not invent the clinic's address, phone or hours"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "/om resume",
+      "expected_output": "Lists unfinished runs (state.json whose stage is not done) for the active client with pipeline, start date and current stage. After the user picks one, re-reads the earlier stage outputs from runs/<run-id>/ instead of relying on memory, and continues from the saved stage. If there are no unfinished runs, says so and suggests one next step.",
+      "assertions": [
+        "Lists only the active client's unfinished runs",
+        "Re-reads earlier stage outputs from disk before continuing",
+        "Continues from the saved stage, not from the beginning",
+        "Handles the case of no unfinished runs with one suggested next step"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "/om run monthly-loop",
+      "expected_output": "Finds the previous completed monthly-loop run as the comparison point (or says this is the first, baseline month). Asks which of last month's actions got done and marks them before analysing. Skips optional stages whose 'when' condition is clearly false (for example ads when no ads ran) and records them in skipped with a reason. Raises critical drift issues immediately. Ends with a report, updated actions sized to the team's hours, and a monthly snapshot.",
+      "assertions": [
+        "Uses the previous completed monthly run as the comparison point or says there is none",
+        "Records skipped optional stages with a reason in state.json",
+        "Every number in the report states its source",
+        "Does not add more next actions than the stated team hours allow"
+      ]
+    }
+  ]
+}

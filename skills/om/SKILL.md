@@ -36,14 +36,24 @@ Read [references/workspace.md](references/workspace.md) before your first action
 When the user describes a goal instead of a command ("I need more customers for my clinic"):
 
 1. Read the workspace. If there is no profile, do onboarding first, in its short form (business, website, where customers are, their languages, goal).
-2. If the goal needs more than one skill in sequence (launching, a full content piece, a monthly review, local visibility), propose the matching pipeline in one sentence and ask before starting.
+2. If the goal needs more than one skill in sequence, propose the matching pipeline in one sentence and ask before starting:
+   - a blog post, guide or page that should rank → `content-engine`
+   - something new going public (product, app, site, shop, clinic, branch) → `launch`
+   - "more calls", "Google Maps", "near me", reviews for a place-based business → `local-business`
+   - "how did we do", monthly report, "what next" → `monthly-loop`
+   For a narrow request (only a press release, only a launch checklist), run the single skill instead. `/om launch` runs the `launch` skill; `/om run launch` runs the pipeline.
 3. If one skill covers the goal, run it directly.
 4. If nothing in the catalog fits, say so plainly and help as a generalist. Don't force a skill.
 
 ## Pipelines
 
 <!-- om:pipelines:start -->
-_No pipelines yet._
+| Pipeline | Stages | What it does |
+|---|---|---|
+| `content-engine` | 9 | Turn a topic or keyword into a publish-ready article with meta tags, schema, social posts and an optional video script and newsletter blurb. |
+| `launch` | 11 | Plan and prepare a launch of a product, feature, app, website, shop, clinic, branch or service, from offer and launch page to tracking, announcements and launch-day checks. |
+| `local-business` | 9 | Get a shop, clinic, school or service business found on maps and search, turn visits into calls and WhatsApp messages, and win reviews and repeat customers. |
+| `monthly-loop` | 8 | Once a month, pull free data, catch what changed or broke, check content, ads and channels, write a plain report and set next month's top actions. |
 <!-- om:pipelines:end -->
 
 ## Skill catalog

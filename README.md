@@ -4,7 +4,7 @@
 
 OpenMarketer is a set of skills and pipelines for Claude Code, Codex, Cursor, Gemini CLI and other agents that support the Agent Skills format. Your agent does the thinking on your existing subscription. OpenMarketer gives it the playbooks, the tools and a shared memory of your business.
 
-> **Status: early development (v0.1).** The foundation is in place; the skills and pipelines are being built. See the [plan](docs/gap-analysis.md).
+> **Status: early development (v0.1).** 51 core skills, an optional 6-skill sales pack and 4 pipelines are in place. Region playbooks, more gap skills and free data scripts are next. See the [plan](docs/gap-analysis.md).
 
 ## Why another marketing pack?
 
@@ -46,6 +46,17 @@ npx skills add ashishpatel546/openmarketer
 /om client new            add a client (agencies)
 ```
 `/openmarketer` works as the full-name alias of `/om`.
+
+### Pipelines
+
+| Pipeline | What you get |
+|---|---|
+| `/om run content-engine <topic>` | Keyword research, brief, article, edit and quality check, schema, social posts, optional video script and newsletter text |
+| `/om run launch` | Launch offer, dated plan, launch page copy, tracking and tagged links, emails, posts, optional press pitch |
+| `/om run local-business` | Maps listing fixes, local keywords, contact-page fixes, LocalBusiness schema, review and reminder messages, call and WhatsApp tracking |
+| `/om run monthly-loop` | Search Console and GA4 data, what changed or broke, content and ads checks, a plain monthly report, next month's actions |
+
+Each pipeline stops for your approval at the key steps and saves its progress, so you can stop and `/om resume` later, even in a new session.
 
 ## Contributing
 

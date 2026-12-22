@@ -28,8 +28,6 @@ Set up or update the OpenMarketer workspace for one business, so every other ski
    - Has a site and wants more traffic or leads: `/om run content-engine`, or `seo-audit` first if the site was never checked
    - Already running marketing and wants a review: `/om run monthly-loop`
 
-   If a recommended pipeline isn't installed yet, name the skill that covers the first step instead.
-
 ## Updating later
 
 If a profile exists, show a short summary and ask what changed. Update only those fields, and add a dated line under `## Changes` at the bottom of `profile.md`.
