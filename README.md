@@ -102,6 +102,24 @@ Most small businesses skip it because an agency costs a monthly retainer and the
 
 Be realistic: SEO usually takes 3 to 6 months to show results, and no one can promise a #1 ranking. What OpenMarketer does is make sure the basics are right, the effort goes where it pays, and progress is measured with your own data.
 
+### OpenMarketer or an SEO agency?
+
+| | OpenMarketer | A typical SEO agency |
+|---|---|---|
+| Cost | Your existing agent subscription; free data sources | A monthly retainer, often with a minimum term |
+| Audits, technical fixes, keyword plans | Yes, from a live crawl and your own Search Console | Yes |
+| Content: briefs, articles, refreshing old posts | Yes, in your languages and brand voice | Yes, often an extra fee per article |
+| Google Business Profile and local SEO | Yes | Yes |
+| Visibility in AI answers | Yes | Some agencies |
+| Monthly report | Yes, from your Search Console and GA4, in plain words | Yes |
+| Paid tool data (backlink indexes, search volumes, daily rank tracking) | No: free sources and estimates; plug in your own tool exports if you have them | Yes, usually Ahrefs or Semrush |
+| Link-building outreach | Finds targets and writes the emails; a person sends them and follows up | Done for you |
+| Making the changes on your site | Writes the code and copy; you or your developer put it live (or the agent does, if it works in your site's code) | Often done for you |
+| Who is accountable | You approve and act each week | The agency |
+| Your data and know-how | Stays in your workspace and keeps building | Often leaves with the agency |
+
+In short: for a small or mid-size business it covers what a basic monthly SEO package delivers, if someone spends a few hours a week acting on it. Freelancers and agencies can use it to do the research, planning and writing for more clients in less time.
+
 ### Pipelines
 
 | Pipeline | What you get |
