@@ -70,8 +70,6 @@ TikTok is unavailable in India: adapt TikTok-style briefs for Instagram Reels, Y
 2. **`reports/YYYY-MM-DD-ad-creative-<platform>.md`:** all copy by angle and format, static concepts (template, headline, visual direction, source cited), video briefs (hook, beats, captions, CTA), and the iteration log or roadmap. Plus **`reports/YYYY-MM-DD-ad-creative-<platform>.csv`** in an upload-friendly layout (Google Ads Editor columns for RSAs; one row per ad for Meta, LinkedIn and TikTok).
 3. **Workspace:** findings to `findings.md` (claims that need substantiation or policy risk `high`; creative fatigue or missing formats `medium`), actions to `actions.md` (owner: `designer`, `creator` or `client`), and new customer phrases saved to `audience.md`.
 
-<!-- phase6: script candidate: marketingskills/skills/ad-creative/assets/creative-review-template.html (client approval page) -->
-
 <!-- om:workspace:start -->
 ## Workspace (shared memory)
 

@@ -75,7 +75,7 @@ Write an editorial review in the format in [references/review-formats.md](refere
 2. **`reports/YYYY-MM-DD-article-<slug>.md`:** the full article in Markdown with a front block (primary and secondary keywords, language, intent, title, meta, slug, internal links to add in both directions, image ideas with alt text, sources list), then the distribution pack.
 3. **Workspace:** update the keyword's row in `keywords.csv` (`status` → `drafted`, `target_url` if decided). Add actions to `actions.md` (publish, add internal links from listed pages, supply `[NEED]` items, expert review if regulated). Save new voice or audience facts. Append the run to `history.jsonl`. No findings: this skill writes content, not audits.
 
-<!-- phase6: script candidate: claude-marketing/skills/content-creator/scripts/seo_optimizer.py -->
+Optional check (if Python runs and `content-quality` is installed): its `scripts/content_stats.py article.md --lang <code> --keyword "<primary keyword>"` confirms the keyword is in the title, H1 and first 100 words, the heading outline, readability (English) and AI-tell phrase hints. Otherwise check those by reading.
 
 <!-- om:workspace:start -->
 ## Workspace (shared memory)

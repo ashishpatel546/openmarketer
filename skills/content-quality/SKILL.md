@@ -69,10 +69,10 @@ For "clean up this draft" or "humanise this", edit the user's own text:
 - Replace stock AI phrasing ("delve into", "in today's fast-paced world", "it's important to note") with plain words, one-for-one. Don't add claims.
 - Say honestly that statistical watermarks live in word choice and no tool reliably detects or removes them.
 - Decline to strip provenance from content the user doesn't own.
-<!-- phase6: script candidate: claude-seo/scripts/content_humanize.py -->
 
 Also check for **hidden text**: content hidden by inline styles or attributes, outside legitimate accordions and tabs, is a spam signal to review by hand. A clean result isn't proof, because CSS classes can hide text too.
-<!-- phase6: script candidate: claude-seo/scripts/parse_html.py (hidden_text) -->
+
+**Script (if Python runs):** `python3 scripts/content_stats.py <urls or files> --keyword "<main keyword>" --out reports/<date>-content-stats.json` gives, per page, words, sentences, paragraphs, Flesch scores (English only), the heading outline, keyword placement, invisible characters, inline-hidden text, AI-tell phrase counts (hints, not proof), and across pages near-duplicates (5-gram Jaccard, `--dup-threshold` 0.8) and templated titles and descriptions. Use its numbers as evidence in steps 4-7; judge quality yourself. Without Python, check the same things by reading the pages.
 
 ### 8. Freshness and the refresh plan
 - Visible published date, and an updated date when the content really changed. Changing only the date is a warning sign, not a fix.
@@ -81,7 +81,6 @@ Also check for **hidden text**: content hidden by inline styles or attributes, o
 
 ### 9. Traffic drops
 Before blaming content for a drop, list confirmed Google updates in that window from Google's Search Status Dashboard (status.search.google.com). A date overlap is a hypothesis, never proof. Check tracking and indexing problems first (`seo-technical`).
-<!-- phase6: script candidate: claude-seo/scripts/seo_updates.py -->
 
 ## Output
 

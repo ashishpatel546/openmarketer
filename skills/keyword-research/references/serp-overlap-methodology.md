@@ -44,11 +44,21 @@ Do not merge those page identities without redirect or canonical evidence.
 
 ### Step 2: Pairwise Comparison
 
-<!-- phase6: script candidate: claude-seo/scripts/serp_overlap.py -->
-Compare the saved results yourself, or write a short throwaway script if your
-environment can run one (keep it in a scratch folder, not in the workspace).
-Normalize and deduplicate each result set once, compute every pairwise
-intersection, and record the shared URLs. Store the matrix as `serp_matrix` in
+If Python runs, let the script do the arithmetic (from the skill folder):
+
+```bash
+python3 scripts/serp_overlap.py runs/<run-id>/serp-results.json --out runs/<run-id>/serp-overlap.json --csv runs/<run-id>/clusters.csv
+```
+
+It accepts this JSON or a CSV with `keyword, rank, url` (one row per organic result,
+optional `volume` and `error` columns) and applies every rule in this file: the
+normalisation above, usability, depth, scores, bands and `needs_review`. It adds
+clusters (`--min-score`, default 4: a keyword joins a cluster only if it scores at
+least that with every member) and a primary keyword per cluster (highest `volume`,
+else first). Copy `serp_matrix` into the cluster plan, check every `needs_review`
+pair with the tiebreaks in Step 4, and report `inconclusive` keywords as such.
+Without Python, compare by hand: normalize and deduplicate each result set once,
+compute every pairwise intersection, and record the shared URLs. Store the matrix as `serp_matrix` in
 the cluster plan, and keep the pair details and coverage as evidence.
 
 Overlap is computed on the organic URLs actually present. A SERP is usable with

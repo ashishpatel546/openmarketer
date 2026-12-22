@@ -58,7 +58,7 @@ curl -sI https://example.com | grep -iE 'strict-transport|content-security|x-fra
 echo | openssl s_client -servername example.com -connect example.com:443 2>/dev/null | openssl x509 -noout -dates -subject -ext subjectAltName
 ```
 
-<!-- phase6: script candidate: claude-seo/scripts/transport_check.py -->
+Not scripted yet: run the commands above.
 
 ## 4. URL structure
 
@@ -105,7 +105,7 @@ Detect JSON-LD (preferred), Microdata and RDFa; validate against Google's suppor
   4. Structured data injected by JavaScript may be processed later; put time-sensitive markup (Product, Offer) in the server HTML.
 - Primary content missing from the raw HTML is also invisible to AI agents that don't run JavaScript (see ai-search).
 
-<!-- phase6: script candidate: claude-seo/scripts/render_page.py (js_gap) -->
+Not scripted: comparing raw and rendered HTML needs a headless browser. Without one, report the JavaScript check as not measured.
 
 ## 9. IndexNow
 

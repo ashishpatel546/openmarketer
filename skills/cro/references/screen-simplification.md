@@ -39,6 +39,4 @@ The counts make a rewrite checkable. They are not a quota, and there is no fixed
 
 Count by hand from the visible text of each version (one line per button or link label). Count every visible word, and flag jargon, self-praise ("world-class", "best-in-class", "innovative") and weak button labels (a button that says only "Submit", "Learn more", "Click here"). Replace a flagged word with the fact it stood for, not with a synonym.
 
-<!-- phase6: script candidate: marketingskills/skills/cro/scripts/screen-counts.mjs -->
-
 Method and checker originally from the 5dive team's caveman-marketing (MIT), via marketingskills.

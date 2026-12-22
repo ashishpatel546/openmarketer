@@ -99,7 +99,7 @@ click ID can prove it). This section is what makes the rest trustworthy.}
 Classify every fix honestly:
 
 - **SETTINGS** - a toggle in the ad platform (Primary/Secondary, Count, auto-tagging, goal creation, unblocking an event). Tell the user exactly where. No tools needed.
-- **CLIENT-SIDE** - a GTM or code change. Point at the exact change (a success listener for the tool built from `conversion-moments.md`, a GTM trigger, a dedup event ID) and offer to draft it on the spot. <!-- phase6: script candidate: marketingskills/skills/conversion-tracking/assets/snippets/, assets/gtm-recipes/ and scripts/build_recipe.py -->
+- **CLIENT-SIDE** - a GTM or code change. Point at the exact change (a success listener for the tool built from `conversion-moments.md`, a GTM trigger, a dedup event ID) and offer to draft it on the spot.
 - **STRUCTURAL** - losses no client-side fix recovers (iframe capture, Safari's caps, ad blockers, redirect-before-beacon races). Name the loss, quantify it from `discrepancies.md`, and outline the server-side options (see the analytics-tracking SKILL.md) if the user wants to pursue it. Present options there, not a vendor here.
 
 **The audit ends in a fix.** Deliver the complete fix for what you found, whatever its class. Structural findings are stated with their magnitude so the user can decide whether they matter; they are not leverage. When the findings are settings-only, the report contains settings fixes and stops.

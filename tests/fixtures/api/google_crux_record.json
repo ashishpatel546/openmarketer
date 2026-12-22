@@ -1,0 +1,22 @@
+{
+  "record": {
+    "key": {"formFactor": "PHONE", "origin": "https://example.com"},
+    "metrics": {
+      "largest_contentful_paint": {
+        "histogram": [{"start": 0, "end": 2500, "density": 0.6812}, {"start": 2500, "end": 4000, "density": 0.2101}, {"start": 4000, "density": 0.1087}],
+        "percentiles": {"p75": 2890}
+      },
+      "interaction_to_next_paint": {
+        "histogram": [{"start": 0, "end": 200, "density": 0.81}, {"start": 200, "end": 500, "density": 0.14}, {"start": 500, "density": 0.05}],
+        "percentiles": {"p75": 176}
+      },
+      "cumulative_layout_shift": {
+        "histogram": [{"start": "0.00", "end": "0.10", "density": 0.91}, {"start": "0.10", "end": "0.25", "density": 0.06}, {"start": "0.25", "density": 0.03}],
+        "percentiles": {"p75": "0.04"}
+      },
+      "experimental_time_to_first_byte": {"percentiles": {"p75": 950}},
+      "navigation_types": {"fractions": {"navigate": 0.8, "reload": 0.05, "back_forward": 0.15}}
+    },
+    "collectionPeriod": {"firstDate": {"year": 2026, "month": 11, "day": 20}, "lastDate": {"year": 2026, "month": 12, "day": 17}}
+  }
+}

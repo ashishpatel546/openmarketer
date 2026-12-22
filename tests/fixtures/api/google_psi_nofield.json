@@ -1,0 +1,17 @@
+{
+  "id": "https://tiny.example/",
+  "analysisUTCTimestamp": "2026-12-20T10:00:00.000Z",
+  "loadingExperience": {"initial_url": "https://tiny.example/"},
+  "lighthouseResult": {
+    "lighthouseVersion": "13.0.1",
+    "finalDisplayedUrl": "https://tiny.example/",
+    "categories": {"performance": {"score": 0.95}},
+    "audits": {
+      "largest-contentful-paint": {"score": 0.95, "numericValue": 1800},
+      "cumulative-layout-shift": {"score": 1, "numericValue": 0},
+      "total-blocking-time": {"score": 1, "numericValue": 20},
+      "first-contentful-paint": {"score": 1, "numericValue": 900},
+      "speed-index": {"score": 1, "numericValue": 1200}
+    }
+  }
+}

@@ -54,6 +54,7 @@ Add a production checklist so the owner can make everything in one or two sittin
 
 ### 6. Export
 Write the CSV with the columns in [references/calendar-csv.md](references/calendar-csv.md). If the user names a scheduler, also give its mapping and any limits from the same file (formats were last checked on 2026-12-22; tell the user to compare with the tool's current template). Where no import exists (WhatsApp, often GBP), the CSV is the checklist.
+Check the file before handing it over: `python3 scripts/calendar_csv.py validate reports/<file>.csv` (from this skill's folder) lists errors and warnings with line numbers (columns, dates, IANA timezones, allowed values, caption and hashtag limits, alt text, UTMs, duplicate IDs); fix every error. Then `python3 scripts/calendar_csv.py convert reports/<file>.csv --to buffer|publer|hootsuite --out-dir reports/<scheduler>/` writes the per-channel import files. Without Python, check the rules in calendar-csv.md by eye.
 
 ### 7. Hand over
 Drafts only. Never post, schedule or upload to the user's accounts without an explicit yes. If a scheduler is connected, offer to create drafts and report what was queued.

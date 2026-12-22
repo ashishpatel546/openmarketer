@@ -45,7 +45,7 @@ Read `robots.txt` and spot-check key pages without JavaScript:
 - Report each AI token separately with the capability it governs ([references/ai-crawlers.md](references/ai-crawlers.md), [references/access-policy.md](references/access-policy.md)). Never merge training and search bots in one line. Blocking a training bot is the owner's licensing choice, not a visibility fix.
 - Main content, prices, hours and contact details must be in the server HTML, as text (not only in images or widgets). Many AI crawlers don't run JavaScript.
 - Agent readiness for sites where agents book, compare or buy: real buttons and links, labelled form fields, no CAPTCHA on content pages, stable layout ([references/agent-friendly-pages.md](references/agent-friendly-pages.md)). Lighthouse's Agentic Browsing category gives Google's pass/fail view as a fraction.
-<!-- phase6: script candidate: marketingskills/skills/ai-seo/scripts/check-ai-crawlers.mjs, claude-seo/scripts/agentic_check.py -->
+- **Script (if Python runs):** `python3 scripts/ai_crawlers.py https://<site> --path /<key-page> --probe-ua --out reports/<date>-ai-crawlers.json` lists each AI token as allowed or blocked per path (RFC 9309 group rules), llms.txt presence, and bots a firewall or CDN refuses (a UA probe can't reproduce IP checks: "blocked" is evidence, "ok" isn't proof). Paste its per-token lines into the report. Without Python, read `robots.txt` by hand against the token table.
 
 ### 5. Make the important pages quotable
 For each page that should answer a priority prompt, check and fix ([references/content-patterns.md](references/content-patterns.md)):

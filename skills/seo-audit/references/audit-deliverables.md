@@ -65,6 +65,3 @@ For reporting and the next audit's comparison:
 ```
 
 Leave unmeasured numbers `null`. `health_score` is a number or `"N/A"`.
-
-<!-- phase6: script candidate: claude-seo/scripts/validate_audit_data.py -->
-<!-- phase6: script candidate: claude-seo/scripts/google_report.py -->

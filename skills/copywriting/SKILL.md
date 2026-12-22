@@ -78,7 +78,7 @@ New facts about voice (words they like or ban, formality, a chosen language mix)
 
 Next steps to suggest: **copy-editing** for a final pass, **cro** if the page structure is the problem, **ab-testing** to test headline variants, **schema-markup** when the page goes live.
 
-<!-- phase6: script candidate: claude-marketing/skills/content-creator/scripts/brand_voice_analyzer.py -->
+Optional: the `content-quality` skill's `scripts/content_stats.py draft.md` counts stock AI phrases and em dashes from [references/ai-tells.md](references/ai-tells.md) as hints; the Self-Check there still decides.
 
 <!-- om:workspace:start -->
 ## Workspace (shared memory)

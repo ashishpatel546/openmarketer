@@ -447,6 +447,13 @@
         "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
         "sha256": "475d3c462eaa7475cba34da991f0ecd4596abb2502309c385cd5fd5deb3ba0c9",
         "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "scripts/serp_overlap.py",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "46667388a1c385e5b4ce0bc8f773fe5e4200c8bf63fa9d197bc4db164120650a",
+        "recorded": "2026-12-22"
       }
     ],
     "content-brief": [

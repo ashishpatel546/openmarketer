@@ -73,7 +73,7 @@ Work through [references/checklist.md](references/checklist.md) before handing o
 
 For a whole-site content check (thin, duplicate or outdated pages), suggest **content-quality**; for structural page problems, **cro**.
 
-<!-- phase6: script candidate: claude-marketing/skills/content-creator/scripts/brand_voice_analyzer.py -->
+Optional: the `content-quality` skill's `scripts/content_stats.py draft.md` counts stock AI phrases, em dashes and invisible characters as hints for the sweep; read the copy anyway.
 
 <!-- om:workspace:start -->
 ## Workspace (shared memory)

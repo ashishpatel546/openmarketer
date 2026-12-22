@@ -29,8 +29,7 @@ Create `reports/YYYY-MM-DD-audit/raw/` and save there:
 
 If robots.txt can't be fetched because of a server error, or blocks everything, stop and tell the user: don't score an empty crawl. If the crawl stopped early (page cap, time, rate limiting, anti-bot), say it was partial and treat site-wide counts as lower bounds. Anti-bot rule: on sudden 403/503 or challenge pages, stop all requests to the host, wait, retry once slowly, never bypass the block.
 
-<!-- phase6: script candidate: claude-seo/scripts/crawl_site.py -->
-<!-- phase6: script candidate: claude-seo/scripts/keyword_discover.py -->
+If the seo-technical skill is installed, run the crawl with its script (from that skill's folder): `python3 scripts/crawl.py <url> --max-pages 100 --max-depth 4 --include-sitemap --out-dir reports/YYYY-MM-DD-audit/raw/crawl`. Its `pages.csv` is the list above (plus inlinks, redirects and issue flags) and `summary.json` gives the site-wide counts; `partial: true` means a partial crawl. Otherwise, or without Python, crawl by hand with curl within the same limits.
 
 ### 2. Detect the business type
 From `profile.md`, else the home-page signals in [references/scoring.md](references/scoring.md). It decides which conditional checks run.

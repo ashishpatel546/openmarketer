@@ -17,7 +17,7 @@ curl -s -o /dev/null -w '%{http_code} %{content_type}\n' https://example.com/sit
 curl -s https://example.com/sitemap.xml | grep -c '<loc>'          # URL count (rough)
 ```
 
-<!-- phase6: script candidate: claude-seo/scripts/sitemap_discovery.py -->
+**Script:** from the seo-technical folder, `python3 scripts/sitemap_check.py <site URL> --sample 20` does the discovery above and every check in the next table, inflates `.gz`, follows an index one level, and fetches a spread sample of listed URLs (status, redirects, noindex, canonical mismatch, robots.txt blocks). It prints JSON (`sitemaps`, `totals`, `lastmod`, `issues` with severity, `sample`); `--out urls.csv` also saves every listed URL. Pass a sitemap URL instead of the site to check one file. Report its `issues`, then do the judgement checks below. Without Python or network access, use the curl commands above.
 
 ## Checks per sitemap file
 

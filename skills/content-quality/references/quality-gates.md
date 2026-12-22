@@ -109,7 +109,7 @@ Google's doorway page algorithm penalizes programmatic location pages with thin/
 > claim any specific Google ranking or spam update targeted this pattern.
 > Check by listing every page's title and description side by side and looking
 > for one shared opening and closing shape.
-<!-- phase6: script candidate: claude-seo/scripts/metadata_template.py -->
+> With Python, `scripts/content_stats.py <urls>` lists repeated titles and descriptions and any opening or closing shared by 3+ pages (`templated_metadata`); otherwise compare them by hand.
 > The CTA requirement above means a CTA written for this page, not one
 > appended to every page by a template.
 

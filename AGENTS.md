@@ -25,3 +25,4 @@ This file is for agents and people **changing this repository**. What the skills
 6. **Portable paths:** never use `CLAUDE_PLUGIN_ROOT` or other agent-specific variables in a skill. Refer to bundled files relative to the skill's own folder.
 7. **Every skill has `evals/evals.json`** with 3 or more cases (format: [docs/authoring.md](docs/authoring.md)).
 8. **Language:** skills are written in English. Instructions tell the agent to talk in the user's language and write content in the customers' languages.
+9. **Scripts** follow [docs/scripts.md](docs/scripts.md): inside the skill folder, standard library only, shared code in `scripts/lib/omlib.py`, offline tests in `tests/`.

@@ -3,7 +3,7 @@
 
 Load this to establish or diagnose the conversion moment. Section 1 is the lead-gen problem (success must be inferred from a browser signal, and every tool signals differently); it carries literal, grep-able strings for working from (A) form mechanics, (B) static page source, (C) a headless browser, and (D) a codebase. Section 2 lists common tools with a suggested dataLayer event name for each. Section 3 is the long tail. Section 4 is ecommerce, where the problem mostly does not exist.
 
-**Detection listeners.** The upstream project ships tested success listeners for 22 form and booking tools plus 4 universal patterns. They are not bundled in this version: build the listener from the tool's success signal below, push one dataLayer event at the confirmed moment, and verify it fires exactly once. <!-- phase6: script candidate: marketingskills/skills/conversion-tracking/assets/snippets/, assets/gtm-recipes/ and scripts/build_recipe.py -->
+**Detection listeners.** The upstream project ships tested success listeners for 22 form and booking tools plus 4 universal patterns. They are not bundled in this version: build the listener from the tool's success signal below, push one dataLayer event at the confirmed moment, and verify it fires exactly once.
 
 ## 1. Lead gen
 
@@ -246,7 +246,6 @@ Memberships Pro, Ultimate Member, Easy Digital Downloads.
 **Shape 4, conversion on someone else's domain** (5): Kajabi, Teachable, Thinkific,
 ThriveCart, ClickFunnels checkout.
 
-
 ## The install shapes
 
 Work out which one applies, then act.
@@ -298,7 +297,6 @@ recommendation must be most carefully earned rather than assumed.
 4. **Only then** reach for `generic-ajax-form` or `thank-you-page`.
 
 If you build a working detector for a tool not listed here, it is worth contributing back.
-
 
 ## 4. Ecommerce moments
 

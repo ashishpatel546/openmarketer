@@ -4,7 +4,6 @@
 Reference for the backlinks skill. Loaded on demand when analyzing backlinks
 with free sources. Search Console's Links report (free, for the user's own
 verified site) is the first source to use when it is connected.
-<!-- phase6: script candidate: claude-seo/scripts/commoncrawl_graph.py, claude-seo/scripts/bing_webmaster.py, claude-seo/scripts/verify_backlinks.py, claude-seo/scripts/validate_backlink_report.py -->
 
 ## Source Comparison
 
@@ -67,7 +66,7 @@ scoring what was not measured.
 - **Releases:** Each id names the three crawl months it covers (e.g., cc-main-2026-jul-aug-sep). Use the newest release listed in Common Crawl's `graphinfo.json`
 - **No auth needed:** Public data, free to download
 - **Data:** Domain-level in-degree, PageRank, harmonic centrality, referring domains
-- **How:** large downloads; practical only with a script (a Phase 6 helper), so treat it as optional for now
+- **How:** large downloads; not scripted here, so treat it as optional: look up the domain in the newest release's ranks file only if the user can handle the download
 - **Blind spots:** No anchor text, no page-level data, freshness limited to the release's crawl months,
   domain-level only (e.g., "nytimes.com links to example.com" but not which page)
 
@@ -77,6 +76,7 @@ scoring what was not measured.
 - **Input:** a list of known linking page URLs (from Search Console, Bing, or the user)
 - **Polite crawling:** 1-second delay between requests to same domain
 - **Best for:** Checking if known backlinks still exist, monitoring link health
+- **Script:** `python3 scripts/verify_backlinks.py links.csv --delay 1 --max-per-host 25 --out links-verified.csv` (from the `backlinks` skill folder). Without Python, open each page and inspect the link's `href` and `rel`.
 
 ## When to Recommend DataForSEO Upgrade
 

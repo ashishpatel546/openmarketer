@@ -23,6 +23,8 @@ Link:  https://wa.me/919876543210?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A
 ```
 (The number is a dummy; use the business's real one.)
 
+**Script:** `python3 scripts/wa_link.py` (in the whatsapp-business folder) cleans the number (`--country-code 91` for national numbers with a leading 0), percent-encodes the text in any script, appends the source code as ` (CODE)`, and in batch mode (`--csv` with `source, message`) writes one link per entry point, with QR PNG or SVG files when `segno` is installed (otherwise it prints the link for any QR generator). Test the links on a phone as above.
+
 ## Source codes in prefilled text
 
 WhatsApp passes no referrer or UTM into the chat. To count where chats come from, give each entry point its own prefilled text with a short code the customer won't mind sending: `(WEB)`, `(GBP)`, `(IG)`, `(QR-SHOP)`, `(FLYER-OCT)`. Staff apply the matching label, or a Platform inbox reads it automatically. Customers can delete it, so treat counts as a minimum.

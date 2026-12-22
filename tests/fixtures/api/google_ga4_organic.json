@@ -1,0 +1,16 @@
+{
+  "dimensionHeaders": [{"name": "landingPagePlusQueryString"}],
+  "metricHeaders": [{"name": "sessions", "type": "TYPE_INTEGER"}, {"name": "engagedSessions", "type": "TYPE_INTEGER"},
+                    {"name": "engagementRate", "type": "TYPE_FLOAT"}, {"name": "keyEvents", "type": "TYPE_FLOAT"},
+                    {"name": "totalUsers", "type": "TYPE_INTEGER"}],
+  "rows": [
+    {"dimensionValues": [{"value": "/"}], "metricValues": [{"value": "1200"}, {"value": "800"}, {"value": "0.6666666"}, {"value": "35"}, {"value": "1000"}]},
+    {"dimensionValues": [{"value": "/whitening"}], "metricValues": [{"value": "300"}, {"value": "210"}, {"value": "0.7"}, {"value": "12"}, {"value": "280"}]}
+  ],
+  "totals": [{"dimensionValues": [{"value": "RESERVED_TOTAL"}], "metricValues": [{"value": "1500"}, {"value": "1010"}, {"value": "0.6733"}, {"value": "47"}, {"value": "1250"}]}],
+  "rowCount": 2,
+  "metadata": {"currencyCode": "INR", "timeZone": "Asia/Kolkata"},
+  "propertyQuota": {"tokensPerDay": {"consumed": 5, "remaining": 24995}, "tokensPerHour": {"consumed": 5, "remaining": 4995},
+                    "concurrentRequests": {"consumed": 0, "remaining": 10}},
+  "kind": "analyticsData#runReport"
+}

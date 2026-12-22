@@ -53,6 +53,8 @@ post_id,date,time,timezone,channel,format,pillar,language,hook,caption,hashtags,
 - Non-Latin scripts (Devanagari, Arabic …): some spreadsheet apps mangle UTF-8 CSV on open. Tell the user to import with "UTF-8" chosen, or open it in Google Sheets. HubSpot's help, for example, asks for XLS/XLSX when text has accented or non-Latin characters.
 - Converting for a scheduler: write a **separate file per tool, and usually per channel**, generated from ours. Keep ours as the master.
 
+**Script:** `scripts/calendar_csv.py validate <file>` checks these rules and the platform limits; `convert --to buffer|publer|hootsuite --out-dir <folder>` applies the mappings below (one file per channel, Buffer split at 100 rows or 10 with `--plan free`, Hootsuite times rounded to 5 minutes and emoji removed).
+
 ## Scheduler mappings
 
 ### Buffer: verified on Buffer's help page

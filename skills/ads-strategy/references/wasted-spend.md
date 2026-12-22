@@ -136,4 +136,13 @@ Always check assisted conversions and the attribution window before excluding. F
 4. Consider attribution: view-through and assisted conversions may justify some spend.
 5. Ask the user to export the current state before applying exclusions.
 
-<!-- phase6: script candidate: claude-marketing/skills/wasted-spend-finder (CSV threshold calculator) -->
+## Script
+
+When the user has a search-terms, keyword, placement or ad-set CSV export and Python 3, run the thresholds above with one command from the ads-strategy folder:
+
+```
+python3 scripts/wasted_spend.py search-terms.csv --target-cpa 800 --campaign-type search \
+  --days 30 --out reports/YYYY-MM-DD-wasted-spend.csv --negatives reports/YYYY-MM-DD-negative-keywords.csv
+```
+
+It finds the columns itself (Google Ads, Microsoft Ads, Meta; English, Spanish and Portuguese headers; `--map term="Search term"` when it can't), reads `₹1,23,456`, `$1,234` and with `--decimal-comma` `R$ 1.234,56`, and uses the account's own average CPA when `--target-cpa` is not given. It stops when the export has no conversions (fix tracking first). Output: summary JSON (total spend, flagged spend and share, thresholds, confidence counts), the flagged rows (every one marked `review`; a CPA over 3× is a review flag, not a pause rule: check sample size and conversion lag), and draft negatives in the CSV format above from 1 to 3-word n-grams that never appear in a converting term. Edit the irrelevant-intent list per language with `--print-patterns` and `--patterns FILE`; pass `--protect` with words the business sells, `--online-only` to flag near-me searches. Run the false-positive and overblocking checks on its output before anything goes to the user. Without Python, apply the same rules by hand in a spreadsheet: filter conversions = 0, sort by cost, compare with the threshold.

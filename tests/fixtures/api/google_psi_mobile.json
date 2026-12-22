@@ -1,0 +1,47 @@
+{
+  "id": "https://example.com/",
+  "analysisUTCTimestamp": "2026-12-20T10:00:00.000Z",
+  "loadingExperience": {
+    "id": "https://example.com/",
+    "overall_category": "AVERAGE",
+    "initial_url": "https://example.com/",
+    "metrics": {
+      "LARGEST_CONTENTFUL_PAINT_MS": {"percentile": 2900, "category": "AVERAGE",
+        "distributions": [{"min": 0, "max": 2500, "proportion": 0.68}, {"min": 2500, "max": 4000, "proportion": 0.22}, {"min": 4000, "proportion": 0.10}]},
+      "INTERACTION_TO_NEXT_PAINT": {"percentile": 180, "category": "FAST"},
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": {"percentile": 5, "category": "FAST"},
+      "FIRST_CONTENTFUL_PAINT_MS": {"percentile": 1600, "category": "FAST"},
+      "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {"percentile": 900, "category": "AVERAGE"}
+    }
+  },
+  "originLoadingExperience": {
+    "id": "https://example.com",
+    "overall_category": "FAST",
+    "metrics": {
+      "LARGEST_CONTENTFUL_PAINT_MS": {"percentile": 2100, "category": "FAST"},
+      "INTERACTION_TO_NEXT_PAINT": {"percentile": 150, "category": "FAST"},
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": {"percentile": 8, "category": "FAST"}
+    }
+  },
+  "lighthouseResult": {
+    "lighthouseVersion": "13.0.1",
+    "finalDisplayedUrl": "https://example.com/",
+    "runWarnings": [],
+    "categories": {"performance": {"id": "performance", "score": 0.72}},
+    "audits": {
+      "largest-contentful-paint": {"id": "largest-contentful-paint", "score": 0.4, "numericValue": 3812.4, "displayValue": "3.8 s"},
+      "cumulative-layout-shift": {"id": "cumulative-layout-shift", "score": 1, "numericValue": 0.0213, "displayValue": "0.021"},
+      "total-blocking-time": {"id": "total-blocking-time", "score": 0.6, "numericValue": 340.2, "displayValue": "340 ms"},
+      "first-contentful-paint": {"id": "first-contentful-paint", "score": 0.8, "numericValue": 1720, "displayValue": "1.7 s"},
+      "speed-index": {"id": "speed-index", "score": 0.7, "numericValue": 4100, "displayValue": "4.1 s"},
+      "render-blocking-insight": {"id": "render-blocking-insight", "title": "Render blocking requests", "score": 0,
+        "metricSavings": {"FCP": 600, "LCP": 750}, "details": {"type": "table"}},
+      "image-delivery-insight": {"id": "image-delivery-insight", "title": "Improve image delivery", "score": 0.5,
+        "metricSavings": {"LCP": 300}, "details": {"type": "table", "overallSavingsBytes": 245000}},
+      "unused-javascript": {"id": "unused-javascript", "title": "Reduce unused JavaScript", "score": 0.5,
+        "details": {"type": "opportunity", "overallSavingsMs": 450, "overallSavingsBytes": 120000}},
+      "cls-culprits-insight": {"id": "cls-culprits-insight", "title": "Layout shift culprits", "score": 1,
+        "metricSavings": {"CLS": 0}}
+    }
+  }
+}

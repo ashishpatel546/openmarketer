@@ -69,9 +69,23 @@ Only if the user needs the Indexing API, add `https://www.googleapis.com/auth/in
 4. Search Console → the property → Settings → Users and permissions → Add user → paste `client_email` → **Full** (read is enough for reports and URL Inspection; **Owner** only for the Indexing API).
 5. GA4 → Admin → Property access management → + → paste `client_email` → **Viewer**. Note the numeric property ID from Admin → Property details.
 
-Getting a token from a service-account key needs a signed request; use the user's tools: the Google client library for their language, `gcloud` with the service account activated, or a Search Console / GA4 connector or MCP server the agent already has.
+Getting a token from a service-account key needs a signed request: the scripts do it when `google-auth` is installed (below); otherwise use the user's tools: the Google client library for their language, `gcloud` with the service account activated, or a Search Console / GA4 connector or MCP server the agent already has.
 
-<!-- phase6: script candidate: claude-seo/scripts/google_auth.py -->
+## How the scripts find credentials
+
+The scripts in `scripts/` ([scripts.md](scripts.md)) never store or print a key or token.
+
+- **API key** (`pagespeed.py`, `crux.py`): `GOOGLE_API_KEY` (or `OM_GOOGLE_API_KEY`). PageSpeed works without one at a low quota; CrUX needs one.
+- **OAuth** (`gsc.py`, `ga4.py`), first match wins:
+  1. `OM_GOOGLE_ACCESS_TOKEN`: any valid access token with the right scope (for example `export OM_GOOGLE_ACCESS_TOKEN=$(gcloud auth application-default print-access-token)`, or one from the OAuth Playground). Expires after about an hour.
+  2. `GOOGLE_APPLICATION_CREDENTIALS`: the service-account JSON from Step 3b. Needs the optional `pip install google-auth requests`; the scripts ask for the scope they need.
+  3. The gcloud CLI, after the Step 3a login (the `--scopes` list must include `cloud-platform`, which gcloud requires, plus `webmasters.readonly` and `analytics.readonly`):
+     ```bash
+     gcloud auth application-default login \
+       --scopes=https://www.googleapis.com/auth/webmasters.readonly,https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/cloud-platform
+     ```
+     If Google shows "This app is blocked" for these scopes, create an OAuth client (APIs & Services → Credentials → OAuth client ID → Desktop app), download its JSON outside the workspace, and add `--client-id-file=PATH`.
+- **Quota project:** with gcloud user credentials, Google bills quota to a project. The scripts send the project from `OM_GOOGLE_QUOTA_PROJECT` or `GOOGLE_CLOUD_QUOTA_PROJECT`, else the one saved by `gcloud auth application-default set-quota-project` (as the `$userProject` URL parameter, the same as the `x-goog-user-project` header).
 
 ## Property formats
 

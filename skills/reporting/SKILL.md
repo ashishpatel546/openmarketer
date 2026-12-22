@@ -61,7 +61,7 @@ Use the skeleton and inline SVG charts in [references/html-template.md](referenc
 Read `brand.md` from the client entry whose brand the report should carry: the agency's own entry for agency-branded reports, or the end client's for client-branded ones (switching `active_client` is not needed; read the other entry's `brand.md` directly and say which one you used). Apply its primary colour as the accent (darkened for text if contrast fails), its logo, and a "Prepared by" line. If no brand is recorded, ask once for colours and a logo file, or keep the defaults. Remove OpenMarketer mentions if asked.
 
 ### 6. Markdown twin and PDF
-Save the same content as Markdown. For a PDF, tell the user: open the HTML in a browser, Print, Save as PDF, margins None, background graphics on. <!-- phase6: script candidate: claude-marketing/skills/pro-report-builder (Chrome headless PDF export) -->
+Save the same content as Markdown. For a PDF, run `python3 scripts/report_pdf.py reports/<file>.html` from this skill's folder (headless Chrome, Chromium or Edge; `--paper letter` for the US and Canada) and check every page of the result. If no browser is found it exits 2; then tell the user: open the HTML in a browser, Print, Save as PDF, margins None, background graphics on.
 
 ### 7. Privacy
 No personal data of the client's customers (names, emails, phone numbers) in reports; aggregate it. Don't include access tokens, account passwords or anything from `connectors.json` beyond the connector's name.
@@ -72,8 +72,7 @@ No personal data of the client's customers (names, emails, phone numbers) in rep
 2. **`reports/YYYY-MM-DD-<topic>-report.html`** (self-contained) and **`reports/YYYY-MM-DD-<topic>-report.md`**, plus the metrics snapshot in `snapshots/`.
 3. **Workspace:** new issues spotted while reporting go to `findings.md` (tracking gaps that make the report unreliable `high`; KPI moving the wrong way without a known cause `medium`); next-period actions to `actions.md` with owner; mark actions closed in the period as done; one line in `history.jsonl` naming the report files.
 
-<!-- phase6: script candidate: claude-marketing/skills/data-viz-deck (python-pptx and plotly slide deck from the same data) -->
-<!-- phase6: script candidate: claude-marketing/skills/google-analytics/scripts/ga_client.py and analyze.py (pull GA4 metrics for the report) -->
+GA4 numbers for the report: with the google-data skill installed and connected, its `scripts/ga4.py` (presets `channels`, `organic`, `landing-pages`, `key-events`) returns rows and totals as JSON or CSV; otherwise use a GA4 export.
 
 <!-- om:workspace:start -->
 ## Workspace (shared memory)

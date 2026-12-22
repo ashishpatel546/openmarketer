@@ -38,8 +38,7 @@ curl -sIL http://example.com | grep -iE '^(HTTP/|location:)'
 
 If a headless browser is available, also save the rendered home page (`raw/home.rendered.html`) for the JavaScript check. If not, say the rendered comparison was not done.
 
-<!-- phase6: script candidate: claude-seo/scripts/crawl_site.py -->
-<!-- phase6: script candidate: claude-seo/scripts/fetch_page.py -->
+**Crawl script.** For the page sample, run from this skill's folder `python3 scripts/crawl.py <home URL> --max-pages 100 --include-sitemap --out-dir reports/YYYY-MM-DD-technical/crawl` (polite by default: robots.txt, 1 request/s, same site; `--help` lists options). It writes `pages.csv` (status, redirects, depth, title, canonical, noindex, inlinks… per URL), `links-broken.csv` and `summary.json` (status counts, redirect chains, broken links, duplicate titles, noindex pages, canonicals to non-200, orphan and non-indexable sitemap URLs). Use these as the evidence for categories 1, 2 and 4; if `partial` is true, say so and treat counts as lower bounds. Single pages: seo-page's `page_check.py`, or the curl commands above. Without Python or network access, sample pages by hand with curl as above.
 
 ### 3. Run the 9 categories
 Work through [references/technical-checklist.md](references/technical-checklist.md) in order, because earlier problems block later ones:

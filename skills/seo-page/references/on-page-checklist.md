@@ -24,7 +24,11 @@ Run every mechanical check and record the measured value (length, count, the exa
 
 An `X-Robots-Tag` aimed at a crawler other than Googlebot isn't a Google finding; mention it only if the user cares about that crawler.
 
-<!-- phase6: script candidate: claude-seo/scripts/page_checks.py -->
+### Script: `scripts/page_check.py`
+
+From this skill's folder, run `python3 scripts/page_check.py <url>` (add `--user-agent googlebot-smartphone` to see what Google's mobile crawler gets, `--out reports/…/page.json` to keep it). It fetches the raw HTML once and returns JSON: `fetch` (status, redirect chain, timing, `X-Robots-Tag`), `page` (measured values: title and description lengths, H1s, canonical, hreflang, image and link counts, schema types, word count, Open Graph) and `checks` (`id`, `severity`, `message`, `fix`) with `counts` per severity; severities are defaults based on the table above. It covers the table except DOM size, frames, deprecated tags and whether the title topic is reflected in the body; do those by eye. Then apply the judgement below: the script's severity is a default, not a verdict. It does not run JavaScript.
+
+If Python or the network isn't available, do the checks by hand from `curl -s -D page.headers -o page.html -L <url>` and the table above.
 
 ## Judgement: does it matter here?
 

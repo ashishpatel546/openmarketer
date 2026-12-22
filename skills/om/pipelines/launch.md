@@ -84,6 +84,7 @@ stages:
 - **offer → plan → page:** the offer and its deadline flow into the plan and the page; store them in `notes.offer` and `notes.deadline`.
 - **plan:** this is the master document. Later stages fill in its channels; don't add channels the plan didn't choose.
 - **tracking:** if the site isn't built yet, write the event plan for the developer and add an action "Test tracking on staging" due 3 days before launch.
+- **links:** where Python runs, write `links.csv` with the utm-attribution skill's `scripts/utm.py build --csv <plan>.csv --out runs/<run>/links.csv` (columns `channel, base_url, utm_source, utm_medium, utm_campaign, utm_content, utm_term, url, ga4_channel, warnings`); otherwise write the same columns by hand.
 - **social and emails** use the links from `links.csv`, not bare URLs.
 - Nothing is published, sent or posted by this pipeline. The user (or their tools) does that from the plan.
 

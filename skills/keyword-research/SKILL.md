@@ -33,6 +33,7 @@ These are the only free *measured* demand numbers; keep their source.
 ### 3. Expand the seeds (free)
 Follow [references/keyword-sources.md](references/keyword-sources.md): autocomplete (Google, YouTube, Bing, plus the marketplace customers shop on for products), People Also Ask, related searches, buyer-stage modifiers, question words, forums, competitor titles and sitemaps, and the customer words in `audience.md`.
 - Do it **per language and script**: native script, transliterated, and the common mixes (Hinglish, Spanglish). Don't translate an English list word for word.
+- **Google autocomplete in bulk** (if Python runs): `python3 scripts/autocomplete.py "<seed>" --hl <lang> --gl <country> --questions [--expand a-z] --out runs/<run-id>/autocomplete.csv` (unofficial endpoint: a few seeds at a time, suggestions only, no volumes; `--mod-lang hi-Deva` for Devanagari modifiers). Otherwise type the seeds into the search box by hand.
 - Tag each question with where it came from: `live_paa`, `autocomplete`, `forum`, `competitor`, `search_console`, or `inferred`.
 - If fewer than 15 keywords come out, run a second pass with the top PAA questions as seeds.
 
@@ -56,7 +57,7 @@ Note SERP features you saw (local pack, shopping results, video, AI Overview), b
 ### 7. Cluster by SERP overlap
 Group keywords by how search engines rank them, not by how the words look. Follow [references/serp-overlap-methodology.md](references/serp-overlap-methodology.md):
 1. Collect the top 10 organic URLs for each keyword once (ignore ads, PAA, local pack), in the right country and language. Save them to `runs/<run-id>/serp-results.json`, or with the report.
-2. Compare every pair: `score = 10 × shared URLs / depth`.
+2. Compare every pair: `score = 10 × shared URLs / depth` (`scripts/serp_overlap.py` does this from a CSV of keyword, rank, url).
 
 | Score | Relationship | Action |
 |---|---|---|

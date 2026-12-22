@@ -58,8 +58,6 @@ End state, GTM does all the listening and firing, and nothing gets pasted into t
 - **On error.** If a Conversion Linker already exists, keep only one. Work in a fresh GTM workspace so the change is easy to review and roll back.
 - **Acuity only.** Acuity bookings complete inside Acuity, so the listener also needs code in Acuity's Custom Conversion Tracking field (Integrations, then Custom Conversion Tracking) that tells the parent page about the booking. Acuity runs that field for package and gift certificate purchases too, so count only appointment bookings.
 
-<!-- phase6: script candidate: marketingskills/skills/conversion-tracking/scripts/build_recipe.py, assets/snippets/*, assets/gtm-recipes/* -->
-
 **Step 4 - Review the workspace**
 - **Goal.** Make sure nothing else changed.
 - **Do this.** In GTM click Workspace Changes and check the list shows only the new tags and trigger.
@@ -249,7 +247,7 @@ Replace `AW-XXXXXXXXX` with `AW-` plus the Conversion ID, `YYYYYYYYYYY` with the
 
 Compiled August 2026 from Google Ads Help documentation, practitioner blogs (Analytics Mania, Adalysis, Adnan Agic, PPC Land, Cometly, TagFly, Elevar, ConversionTracking.io), and community threads.
 
-**Fixes.** From-zero setup steps are in Part A above. Missing or wrong triggers are usually fixed with a correct success listener (see `conversion-moments.md`) plus a matching GTM Custom Event trigger. <!-- phase6: script candidate: marketingskills/skills/conversion-tracking/scripts/build_recipe.py, assets/snippets/*, assets/gtm-recipes/* -->
+**Fixes.** From-zero setup steps are in Part A above. Missing or wrong triggers are usually fixed with a correct success listener (see `conversion-moments.md`) plus a matching GTM Custom Event trigger.
 
 ### Part B.1: Diagnostic Surfaces (check these first, in this order)
 

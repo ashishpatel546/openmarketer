@@ -51,8 +51,6 @@ curl -s -o /dev/null -D - -H 'Accept: image/avif,image/webp,image/*,*/*;q=0.8' h
 - For a lazy-loaded image, check the real source (`data-src`, `data-srcset`), not the placeholder in `src`.
 - Never suggest a replacement URL (`photo.webp`) without confirming it returns 200.
 
-<!-- phase6: script candidate: claude-seo/scripts/parse_html.py (--probe-images) -->
-
 ```html
 <picture>
   <source srcset="image.avif" type="image/avif">

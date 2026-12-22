@@ -18,7 +18,7 @@
 Unique content % = (words unique to this page) ÷ (total words on the page) × 100, measured against all other pages in the set. Shared header, footer and navigation are excluded; template boilerplate text is included.
 
 **Metadata is scored separately.** A set can pass on body text and still use one generated title and description shape on every URL. Compare titles and descriptions across the set and treat one shared shape as a failure on its own.
-<!-- phase6: script candidate: claude-seo/scripts/metadata_template.py -->
+To measure both, run the `content-quality` skill's `scripts/content_stats.py` on a sample of the set (`--dup-threshold 0.8`): `near_duplicates` lists page pairs by 5-gram Jaccard similarity and `templated_metadata` shows titles and descriptions sharing one shape. Without it, compare pages side by side.
 
 ## Scaled content abuse (context)
 

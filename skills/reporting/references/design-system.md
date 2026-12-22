@@ -126,7 +126,7 @@ Put a priority banner and its first card on the same page (`.keep-together`). Ea
 }
 ```
 
-PDF: the user opens the HTML in a browser, prints, chooses "Save as PDF", margins None, background graphics on. <!-- phase6: script candidate: claude-marketing/skills/pro-report-builder (Chrome headless --print-to-pdf export) -->
+PDF: `python3 scripts/report_pdf.py <report>.html` (from the reporting skill folder) prints it with headless Chrome, Chromium or Edge, without browser headers and footers; `--paper letter` overrides the @page size for one PDF. Without a browser or Python, the user opens the HTML in a browser, prints, chooses "Save as PDF", margins None, background graphics on.
 
 ## Anti-patterns
 
@@ -159,4 +159,4 @@ For an agency, the report wears the agency's or the client's brand, chosen per r
 - [ ] File opens offline with no network requests
 - [ ] No personal data of the client's customers in the report
 
-<!-- phase6: script candidate: claude-marketing/skills/data-viz-deck (python-pptx and plotly chart and deck generation) -->
+Slide decks are not scripted: when a client wants slides, build them from the same numbers by hand or with the user's slide tool, one chart and one takeaway per slide.

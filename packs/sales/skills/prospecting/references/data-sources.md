@@ -59,7 +59,6 @@ Slower than tooled-up workflows, but produces high-quality smaller lists if the 
 - Email accuracy ~60–80% — always validate
 - Bulk export limits apply
 
-
 ---
 
 ## Clay
@@ -76,7 +75,6 @@ Slower than tooled-up workflows, but produces high-quality smaller lists if the 
 **Watch out for**:
 - Per-credit pricing can spike on large lists
 - Complexity overhead — easy to over-engineer workflows
-
 
 ---
 
@@ -95,7 +93,6 @@ Slower than tooled-up workflows, but produces high-quality smaller lists if the 
 - Overkill for SMB prospecting
 - Locked into multi-year contracts typically
 
-
 ---
 
 ## Waterfall aggregators (FullEnrich, LeadMagic)
@@ -106,13 +103,11 @@ Slower than tooled-up workflows, but produces high-quality smaller lists if the 
 - Coverage and false-positive rates vary by ICP; run the bake-off in [sourcing-and-enrichment.md](sourcing-and-enrichment.md) before committing
 - Verify results anyway; finding an address isn't the same as confirming it
 
-
 ---
 
 ## Clearbit (legacy)
 
 Clearbit was absorbed into HubSpot (Breeze Intelligence). Its free tools ended in 2025, and new standalone API access is no longer generally available. Use HubSpot's enrichment if you're on HubSpot; otherwise use the providers above.
-
 
 ---
 
@@ -133,7 +128,6 @@ Clearbit was absorbed into HubSpot (Breeze Intelligence). Its free tools ended i
 **Watch out for**:
 - Both are pattern-guessing tools — accuracy depends on the target company's email pattern being inferable
 - Always run results through a dedicated validator (Truelist or similar) before outreach
-
 
 ---
 
@@ -161,7 +155,6 @@ Clearbit was absorbed into HubSpot (Breeze Intelligence). Its free tools ended i
 - **Never bulk scrape**. LinkedIn aggressively bans scrapers. Account ban risk is real and permanent.
 - Use Sales Nav as a research interface — open profiles, read, take notes, capture key data manually.
 - Apollo and other tools claim LinkedIn data via partnerships / public mirroring — verify the source legitimacy before assuming compliance.
-
 
 ---
 
@@ -207,14 +200,12 @@ Cross-reference both for high-confidence tech stack signals.
 - High signal quality (a starred repo = explicit interest)
 - Forks are an even stronger signal (intent to modify, not just bookmark)
 - Paginated REST endpoints for stargazers, forks and watchers
-<!-- phase6: script candidate: marketingskills/tools/clis/github-prospects.js -->
 - Free with 5,000 req/hr authenticated rate limit
 
 **Watch out for**:
 - Only ~5–20% of users publish email — check the company site for a published work contact, or use a paid lookup (Apollo, Clay, Hunter) as an optional extra
 - Very-popular repos (100K+ stars) are mostly noise; smaller targeted repos (5K–25K) give better signal density
 - Most prospects are individuals, not company contacts directly — need to figure out their company from `company` field or LinkedIn
-
 
 ---
 
@@ -243,7 +234,6 @@ Both tools can technically point at any URL. The hard rule:
 
 Discovery happens on platforms (manual browser-assisted research). Extraction happens on individual public business sites.
 
-
 ---
 
 ## Visitor identification (RB2B, Warmly, Vector)
@@ -258,7 +248,6 @@ Discovery happens on platforms (manual browser-assisted research). Extraction ha
 **Watch out for**:
 - Privacy/GDPR considerations — verify your privacy policy disclosures
 - Person-level identification raises higher concerns than company-level
-
 
 ## Sequencing recommendations
 

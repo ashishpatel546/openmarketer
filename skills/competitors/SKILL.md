@@ -48,7 +48,6 @@ If `competitors.md` is empty or the user asks who they compete with:
 
 ### 3. Teardown (mode)
 Follow [references/teardown-method.md](references/teardown-method.md): build the curve and the dated moves log from free public checks (sitemaps, Wayback captures, ad libraries, map listings, social, press, job posts), read their funnel stage by stage, compare with the user's own business in a gap table, mine where they're weak, and end with ranked plays. Default window: 24 months. Going inside (signing up, enquiring, buying) only with the user's approval for each action, under their real identity, and never as a fake enquiry to a small business.
-<!-- phase6: script candidate: marketingskills/skills/reverse-engineer-marketing/scripts/teardown.mjs -->
 
 ### 4. Ads (mode)
 1. Scope: 3–5 competitors, last 30–90 days, the ad libraries that matter in the region (Meta Ad Library, Google Ads Transparency Center, TikTok Ad Library where TikTok operates, LinkedIn Ad Library for B2B).

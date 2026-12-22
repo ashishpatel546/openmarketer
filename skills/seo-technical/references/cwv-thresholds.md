@@ -107,7 +107,7 @@ curl -s -H "X-Goog-Api-Key: $GOOGLE_API_KEY" \
 npx -y lighthouse URL --chrome-flags="--headless=new" --output=json --output-path=./lighthouse.json
 ```
 
-<!-- phase6: script candidate: claude-seo/scripts/pagespeed_check.py -->
+With the google-data skill installed, its `scripts/pagespeed.py` runs PageSpeed Insights for mobile and desktop in one go and returns lab metrics, field p75, the Core Web Vitals pass/fail and the top opportunities as JSON; its `scripts/crux.py --history` adds the weekly real-user trend.
 
 ## Performance Tooling Updates (2025-2026)
 

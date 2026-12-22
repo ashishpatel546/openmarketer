@@ -40,6 +40,8 @@ Build or audit the taxonomy with [references/utm-taxonomy.md](references/utm-tax
 
 Deliver a link-builder table the team can copy (`Channel | Source | Medium | Campaign pattern | Content pattern | Example URL`).
 
+**Script (Python 3, from this skill's folder):** `python3 scripts/utm.py build --csv plan.csv --out runs/<run>/links.csv` turns rows of `base_url, source, medium, campaign, content, term` (plus optional `channel`) into tagged links: lowercase and hyphens, existing query and `#fragment` kept, platform macros untouched, the GA4 channel each lands in, and warnings. One link: `build --url ... --source ... --medium ... --campaign ...`. To audit links people already use: `python3 scripts/utm.py check --file urls.txt --site example.com` (missing source/medium, uppercase, spaces, mediums outside the taxonomy via `--allowed-mediums`, internal UTMs, one source spelt several ways). Without Python, build links by hand from the templates in the taxonomy and check them against its audit checklist.
+
 For an audit: export GA4 session source/medium for 90 days and list duplicates (`fb`, `facebook`, `Facebook`), unmapped mediums (Unassigned share), internal UTMs (sessions starting mid-site with campaign tags), and links losing UTMs on redirect.
 
 ### 2. Pick the source of truth

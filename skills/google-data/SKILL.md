@@ -40,7 +40,19 @@ Follow [references/setup.md](references/setup.md), one level at a time. Never as
 | `ga4` | organic sessions, users, engagement, landing pages | [references/ga4-data-api.md](references/ga4-data-api.md) |
 | `index <url>` | Indexing API, **only** for JobPosting or livestream (BroadcastEvent) pages | [references/indexing-api.md](references/indexing-api.md) |
 
-Example calls (key and token come from the environment, never typed into files):
+With Python 3.9+, run the scripts in `scripts/` (standard library only; commands from this skill's folder). They read credentials as in [references/setup.md](references/setup.md), print JSON (`--out x.csv` for rows) and `--save` the snapshot from Output 3. Options and output fields: [references/scripts.md](references/scripts.md).
+
+| Script | When |
+|---|---|
+| `python3 scripts/pagespeed.py URL [URL…] --strategy both` | lab score, LCP/CLS/TBT, field p75 and CWV pass/fail, top opportunities; works without a key |
+| `python3 scripts/crux.py ORIGIN_OR_URL [--history]` | real-user p75 (phone by default) and the weekly trend; needs `GOOGLE_API_KEY`; small sites often have no data |
+| `python3 scripts/gsc.py sites` | which Search Console properties the account can read |
+| `python3 scripts/gsc.py query --site sc-domain:example.com --dimensions query,page [--compare previous]` | clicks, impressions, CTR, position, with site totals and period deltas |
+| `python3 scripts/gsc.py quick-wins --site …` | positions 4–20 with CTR below a rough expected curve |
+| `python3 scripts/gsc.py inspect URL --site …` | indexed or not, Google vs declared canonical, rich results |
+| `python3 scripts/ga4.py organic\|channels\|landing-pages\|key-events --property ID` | GA4 traffic and key events (`custom` with `--dimensions --metrics`) |
+
+Without Python, call the APIs directly (key and token come from the environment, never typed into files):
 
 ```bash
 curl -s -H "X-Goog-Api-Key: $GOOGLE_API_KEY" \
@@ -51,14 +63,7 @@ curl -s -X POST -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/
   "https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Aexample.com/searchAnalytics/query"
 ```
 
-With Level 0 files, read the export instead and say the data came from a manual export on its date.
-
-<!-- phase6: script candidate: claude-seo/scripts/pagespeed_check.py -->
-<!-- phase6: script candidate: claude-seo/scripts/crux_history.py -->
-<!-- phase6: script candidate: claude-seo/scripts/gsc_query.py -->
-<!-- phase6: script candidate: claude-seo/scripts/gsc_inspect.py -->
-<!-- phase6: script candidate: claude-seo/scripts/ga4_report.py -->
-<!-- phase6: script candidate: claude-seo/scripts/indexing_notify.py -->
+With Level 0 files, read the export instead and say the data came from a manual export on its date. The Indexing API isn't scripted: it is only for JobPosting and livestream pages (see `index` above).
 
 ### 4. Read the numbers correctly
 - **Region:** filter Search Console by the countries in `region.md` (the API uses ISO 3166-1 **alpha-3** codes: `IND`, `BRA`, `DEU`, `FRA`), and GA4 by `country`. Show the client's markets first, not the global total.

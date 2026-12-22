@@ -1,0 +1,11 @@
+{
+  "rows": [
+    {"keys": ["dentist near me", "https://example.com/"], "clicks": 40, "impressions": 2000, "ctr": 0.02, "position": 6.3},
+    {"keys": ["teeth whitening cost", "https://example.com/whitening"], "clicks": 30, "impressions": 600, "ctr": 0.05, "position": 5.0},
+    {"keys": ["root canal pune", "https://example.com/root-canal"], "clicks": 2, "impressions": 900, "ctr": 0.0022, "position": 12.4},
+    {"keys": ["example clinic", "https://example.com/"], "clicks": 300, "impressions": 1000, "ctr": 0.3, "position": 1.1},
+    {"keys": ["braces price", "https://example.com/braces"], "clicks": 0, "impressions": 50, "ctr": 0.0, "position": 8.0},
+    {"keys": ["dental implants", "https://example.com/implants"], "clicks": 1, "impressions": 400, "ctr": 0.0025, "position": 24.0}
+  ],
+  "responseAggregationType": "byPage"
+}

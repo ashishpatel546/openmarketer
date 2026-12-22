@@ -4,7 +4,7 @@
 
 OpenMarketer is a set of skills and pipelines for Claude Code, Codex, Cursor, Gemini CLI and other agents that support the Agent Skills format. Your agent does the thinking on your existing subscription. OpenMarketer gives it the playbooks, the tools and a shared memory of your business.
 
-> **Status: early development (v0.1).** 56 core skills (including an India region playbook, multilingual content, post batches, short-video scripts and WhatsApp Business), an optional 6-skill sales pack and 4 pipelines are in place. Free data scripts are next. See the [plan](docs/gap-analysis.md).
+> **Status: early development (v0.1).** 56 core skills (including an India region playbook, multilingual content, post batches, short-video scripts and WhatsApp Business), an optional 6-skill sales pack, 4 pipelines and 18 free data scripts are in place. Testing and launch are next. See the [plan](docs/gap-analysis.md).
 
 ## Why another marketing pack?
 
@@ -58,9 +58,13 @@ npx skills add ashishpatel546/openmarketer
 
 Each pipeline stops for your approval at the key steps and saves its progress, so you can stop and `/om resume` later, even in a new session.
 
+## Free data scripts
+
+Some skills ship small Python scripts (standard library only, Python 3.9+, nothing to install) that your agent runs for real data: a site crawl, one-page SEO checks, sitemap and drift checks, PageSpeed and CrUX, Search Console and GA4, Google autocomplete, keyword clustering by search-result overlap, AI-crawler access, content stats, backlink checks, wasted ad spend, UTM links, WhatsApp links, social calendar files and PDF reports. Google APIs use your own free key or login; nothing secret is stored. Every skill still works by hand when a script can't run.
+
 ## Contributing
 
-Read [AGENTS.md](AGENTS.md) and [docs/authoring.md](docs/authoring.md). Run `python3 scripts/build.py` before committing (requires `pip install pyyaml`).
+Read [AGENTS.md](AGENTS.md) and [docs/authoring.md](docs/authoring.md). Run `python3 scripts/build.py` and `python3 -m pytest -q tests` before committing (requires `pip install pyyaml pytest`). Script rules: [docs/scripts.md](docs/scripts.md).
 
 ## Licence
 

@@ -91,8 +91,6 @@ Exact identifiers are governed by the live spec. The namespace pattern is
 `dev.ucp.<domain>.<verb>`; version values are date-based.
 
 ## What to audit
-
-<!-- phase6: script candidate: claude-seo/scripts/ucp_check.py -->
 Fetch `https://<store>/.well-known/ucp` and report:
 
 1. **Presence:** does `/.well-known/ucp` resolve to a valid JSON document?

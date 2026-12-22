@@ -52,14 +52,15 @@ GA4 also reads `utm_id`, `utm_source_platform`, `utm_creative_format` and `utm_m
 | `email` | Email |
 | `referral` | Referral |
 | `display` | Display |
-| `video` | Paid Video (with a video source) |
+| `paid-video` | Paid Video (with a video source such as youtube; any medium matching GA4's paid pattern `cp*`, `ppc`, `retargeting`, `paid*` works) |
+| `video` | Organic Video (with a video source); `video` alone is not a paid medium in GA4 |
 | `affiliate` | Affiliates |
 | `sms` | SMS |
 | `audio` | Audio |
 | `influencer` | Not a default value; lands in Unassigned unless a custom channel group maps it. Prefer `paid-social` or `social` with `creator-<name>` as the source, or add a custom channel |
 | `qr` / `print` / `offline` | Not default; map in a custom channel group |
 
-Check GA4's current default channel group definitions (Admin, Data display, Channel groups) when in doubt; unmapped mediums fall into "Unassigned".
+The utm-attribution skill's `scripts/utm.py check` applies these rules to a list of links. Check GA4's current default channel group definitions (Admin, Data display, Channel groups) when in doubt; unmapped mediums fall into "Unassigned".
 
 ### utm_campaign
 

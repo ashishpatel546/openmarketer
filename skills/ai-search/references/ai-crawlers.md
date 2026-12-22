@@ -13,13 +13,23 @@ Check `robots.txt` (and the CDN or firewall) for each token separately. Training
 | Claude-User | Anthropic | Fetches for a user | yes |
 | PerplexityBot | Perplexity | Perplexity search index | yes |
 | Perplexity-User | Perplexity | Fetches for a user | generally ignores |
-| meta-webindexer | Meta | Meta AI search and citations | see Meta's docs |
-| meta-externalagent | Meta | Potential model training | see Meta's docs |
+| meta-webindexer | Meta | Meta AI search and citations | yes |
+| meta-externalagent | Meta | Model training | yes |
+| meta-externalfetcher | Meta | Fetches for a user | may bypass |
 | CCBot | Common Crawl | Training data | yes |
-| Bytespider | ByteDance | TikTok/Douyin AI | yes |
-| Google-Extended | Google | Gemini/Vertex training and grounding, and training of models behind Search gen-AI features; **not** Google Search inclusion or ranking | yes (a control token, not a crawler) |
-| Google-Agent, Google-GeminiNotebook, Google Messages | Google | User-triggered fetches | no |
-| Applebot-Extended | Apple | Apple Intelligence training opt-out only; not Siri, Spotlight or Safari search | yes |
+| Bytespider | ByteDance | TikTok/Douyin AI | unverified (no official doc; third parties report non-compliance) |
+| Amazonbot | Amazon | Crawling that may be used for training | yes |
+| Amzn-SearchBot | Amazon | Search (Alexa, Rufus), not training | yes |
+| Amzn-User | Amazon | Fetches for a user | may bypass |
+| DuckAssistBot | DuckDuckGo | DuckAssist answers, not training | yes |
+| MistralAI-User | Mistral | Fetches for a user (Le Chat) | see Mistral's docs |
+| Google-Extended | Google | Training of future Google foundation models and grounding in Google products other than Search. **Not** Search inclusion, ranking, AI Overviews or AI Mode (those follow the Search Console "Search generative AI" control) | yes (a control token, not a crawler) |
+| Google-CloudVertexBot | Google | Builds Vertex AI agents at the site owner's request; no effect on Search | yes |
+| Google-Agent, Google-GeminiNotebook, GoogleMessages | Google | User-triggered fetches (Google-NotebookLM is the retired name) | generally no |
+| Applebot | Apple | Siri, Spotlight and Safari search; its data may also be used for training | yes |
+| Applebot-Extended | Apple | Apple Intelligence training opt-out only; not Siri, Spotlight or Safari search | yes (a control token, not a crawler) |
+
+Google says it will support a shared `User-agent: __usage_ai-training` signal from early 2027; check its status before recommending it. Last checked against vendor docs: 2026-12-22 (the ai-search skill's `scripts/ai_crawlers.py` keeps the same table with each doc URL).
 
 Anthropic's crawler article documents only ClaudeBot, Claude-User and Claude-SearchBot. Don't recommend rules for `anthropic-ai`; some older guides still list it.
 
@@ -30,7 +40,7 @@ Anthropic's crawler article documents only ClaudeBot, Claude-User and Claude-Sea
 | Citable in ChatGPT Search | OAI-SearchBot | GPTBot |
 | Available for OpenAI training | GPTBot | OAI-SearchBot |
 | Eligible for Google Search and AI Overviews / AI Mode | Googlebot (plus the Search Console "Search generative AI" setting) | Google-Extended |
-| Used for Gemini/Vertex training and grounding | Google-Extended | Googlebot |
+| Used for Google model training and grounding outside Search | Google-Extended | Googlebot |
 | Citable in Claude's search | Claude-SearchBot | ClaudeBot |
 | Available for Anthropic training | ClaudeBot | Claude-SearchBot |
 | Discoverable in Siri, Spotlight, Safari | Applebot | Applebot-Extended |
@@ -58,4 +68,4 @@ Sitemap: https://example.com/sitemap.xml
 
 User-triggered fetchers may ignore robots.txt; protect private paths (checkout, account) with authentication. Leave `facebookexternalhit` allowed, or shared links lose their preview. A robots.txt 4xx means allow-all; a 5xx means disallow-all; a 429 means "not tested".
 
-Vendor docs to re-check before quoting: OpenAI (developers.openai.com/api/docs/bots), Anthropic (support article on Anthropic's crawlers), Perplexity (docs.perplexity.ai), Meta (developers.facebook.com/docs/sharing/webmasters/web-crawlers), Google (developers.google.com/crawling).
+Vendor docs to re-check before quoting: OpenAI (developers.openai.com/api/docs/bots), Anthropic (support article on Anthropic's crawlers), Perplexity (docs.perplexity.ai), Meta (developers.facebook.com/docs/sharing/webmasters/web-crawlers), Google (developers.google.com/crawling, and developers.google.com/crawling/docs/google-extended), Amazon (developer.amazon.com/amazonbot), Apple (support.apple.com/en-us/119829), DuckDuckGo (DuckAssistBot help page), Mistral (docs.mistral.ai/robots).

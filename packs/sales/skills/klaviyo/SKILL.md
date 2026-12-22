@@ -59,10 +59,6 @@ Private key with minimum scopes, kept in an environment variable (never in code,
 Check, in order: the metric name exists (case-sensitive); recent payloads have the property at the top level; the property is on the profile if a segment needs it; data types match (`"true"` vs `true`); the flow trigger fires on a test event.
 
 Upstream's Python CLIs are not bundled.
-<!-- phase6: script candidate: claude-marketing/skills/klaviyo-analyst/scripts/analyze.py -->
-<!-- phase6: script candidate: claude-marketing/skills/klaviyo-analyst/scripts/klaviyo_client.py -->
-<!-- phase6: script candidate: claude-marketing/skills/klaviyo-developer/scripts/dev_tools.py -->
-<!-- phase6: script candidate: claude-marketing/skills/klaviyo-developer/scripts/klaviyo_client.py -->
 
 Ask before any write: creating campaigns or templates, updating profiles, subscribing or suppressing anyone. Audits stay read-only.
 

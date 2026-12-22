@@ -44,7 +44,6 @@ Required: title, description, image, price, availability, link, brand. Hosted st
 | Neither | Not visible | Low priority unless demand is high |
 
 Free method: check Search Console queries and pages for organic, look at the Shopping tab and product results manually for a sample of keywords, and use the Merchant Center performance report if the user has one. Live Shopping and Amazon data at scale needs a paid API (optional, e.g. DataForSEO Merchant); state that results without it are samples.
-<!-- phase6: script candidate: claude-seo/scripts/dataforseo_merchant.py -->
 
 ## Marketplaces
 
@@ -82,4 +81,3 @@ A side-by-side table of real specs (models, sizes, direct alternatives) on produ
 - **Every cell keeps its source** (the user's spec sheet row, or the competitor's own published page). Never fill a competitor's cell from memory.
 - **Units are never converted**; mixed units are flagged, not normalised. Ask which decimal separator a sheet uses when it's ambiguous (1.000 vs 1,000).
 - Any ItemList markup carries known values only.
-<!-- phase6: script candidate: claude-seo/scripts/product_matrix.py -->

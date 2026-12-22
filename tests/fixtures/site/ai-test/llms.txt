@@ -1,0 +1,8 @@
+# Sharma Dental Care
+
+> Family dental clinic in Kothrud, Pune.
+
+## Main pages
+
+- [About](https://example.com/about.html): Who we are and our dentists
+- [Whitening](https://example.com/blog/whitening.html): Teeth whitening guide

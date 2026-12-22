@@ -69,9 +69,6 @@ To copy the *style* of an edit the user admires (cut rhythm, caption treatment, 
 
 Keep the sources: save the script, raw takes, caption files and project files next to the export so a revision is quick.
 
-<!-- phase6: script candidate: marketingskills/skills/video/references/product-demo-recording.md (Playwright demo recorder, scripts at an upstream commit) -->
-<!-- phase6: script candidate: claude-marketing/skills/remotion-video/REFERENCE.md (Remotion composition templates) -->
-
 ### 6. Publish and measure
 - Titles, descriptions and hashtags in the viewer's language; YouTube titles about 60–70 visible characters; thumbnails that read at small size.
 - Measure watch time and completion, saves, shares, follows, comments that ask about the product, link clicks and enquiries or sales. Judge a format over several videos, not one. Pivot when hooks fail (low completion) or views don't turn into action (check the CTA and fit).

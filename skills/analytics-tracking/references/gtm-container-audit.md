@@ -56,5 +56,3 @@ Audit a Google Tag Manager container from what the user can share: an exported c
 ## Server-side GTM (advice only)
 
 Moves tag processing to a server container: better resilience to ad blockers and browser limits, server enrichment, and a route for Meta CAPI and other server APIs. Costs hosting (upstream cites about US$30 to 50 a month on Google Cloud for small sites; check current pricing) and technical upkeep. The server does not see browser consent automatically: consent state must be sent with each request and checked before server tags fire. Recommend only when data loss is material and someone can maintain it.
-
-<!-- phase6: script candidate: claude-marketing/skills/google-tag-manager (container JSON export parser for the audit) -->

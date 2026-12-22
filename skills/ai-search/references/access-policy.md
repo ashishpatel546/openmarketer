@@ -24,7 +24,7 @@ citability rules live in `ai-search`; this table adds what matters for agents.
 | PerplexityBot | Perplexity | search index | honoured | perplexity.com/perplexitybot.json |
 | Perplexity-User | Perplexity | user-initiated fetches | generally ignored | perplexity.com/perplexity-user.json |
 | Google-Agent | Google | user-triggered agent fetches | generally ignored | developers.google.com/static/crawling/ipranges/user-triggered-agents.json |
-| Google-Extended | Google | Gemini training/grounding (and Search gen-AI model training) control token, no crawler; never Search inclusion | honoured | n/a |
+| Google-Extended | Google | training of future Google models and grounding outside Search; control token, no crawler; never Search inclusion, AI Overviews or AI Mode | honoured | n/a |
 
 Anthropic's help center previously said IP ranges were not published; as of
 2026-08 they are at `claude.com/crawling/bots.json`. Do not IP-block

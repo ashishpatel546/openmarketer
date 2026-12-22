@@ -1,5 +1,4 @@
 <!-- Adapted from coreyhaines31/marketingskills (MIT), skills/reverse-engineer-marketing/SKILL.md with skills/reverse-engineer-marketing/references/data-sources.md and playbook-template.md. See CREDITS.md. -->
-<!-- phase6: script candidate: marketingskills/skills/reverse-engineer-marketing/scripts/teardown.mjs -->
 # Teardown method: how a competitor grew
 
 A profile says what a competitor is today. A teardown explains how it got there, in date order, and ends in plays the user can run. This is the method without the upstream script: every check below can be done by hand with a browser, the agent's fetch and search tools, and free public sources.

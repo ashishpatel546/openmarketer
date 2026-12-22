@@ -67,7 +67,6 @@ For dev-tool SaaS, GitHub is one of the highest-quality discovery channels:
 
 1. Identify 3–5 "anchor" repos: your direct competitors, your category leader, complementary tools your buyer uses
 2. Pull stargazers (or forks for stronger intent) from GitHub's public REST API (`GET /repos/{owner}/{repo}/stargazers`, then each user's public profile for the `company` field), within its rate limits
-<!-- phase6: script candidate: marketingskills/tools/clis/github-prospects.js -->
 3. Filter to users with `company` set — these are the easiest to enrich downstream
 4. Find a published work contact on the company's own site first; Apollo, Clay or Hunter are optional paid lookups by name + company
 5. Verify every address with an email verifier before adding it to an outreach list

@@ -2,7 +2,6 @@
 # Local Services: Teardown Pack
 
 > **OpenMarketer note:** the `teardown.mjs` commands named below belong to an upstream script that OpenMarketer doesn't ship. Do the same checks by hand: read the sitemap and page source, and compare Wayback Machine captures. The legal rules in "Rules That Limit Copying" are US rules; check the equivalent rules in the client's own country (see `region.md`).
-<!-- phase6: script candidate: marketingskills/skills/reverse-engineer-marketing/scripts/teardown.mjs -->
 
 Load this pack when the target sells a service delivered at the customer's address or in a local office: plumbing, HVAC, electrical, roofing, cleaning, pest control, landscaping, garage doors, and multi-location franchises. Growth here is won on the phone and on the map. Most demand is urgent and local, so speed to answer, review volume, and Google's local surfaces matter more than brand.
 

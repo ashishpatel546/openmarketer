@@ -36,7 +36,7 @@ Point internal links from the strongest pages to the target page first; it's fre
 
 ### 2. Gather link data (free first)
 Use the sources in [references/free-backlink-sources.md](references/free-backlink-sources.md) in this order: Search Console Links report (top linking sites, linked pages, anchor text), Bing Webmaster Tools backlinks, Common Crawl web graph (rank and presence only, no counts), and fetching specific linking pages to verify a link exists and read its `rel`. Paid tools (Ahrefs, Semrush, DataForSEO, Moz) are optional and named as such; use an export if the user has one. Record the source and date of every number.
-<!-- phase6: script candidate: claude-seo/scripts/commoncrawl_graph.py, claude-seo/scripts/bing_webmaster.py, claude-seo/scripts/verify_backlinks.py -->
+To verify known links (if Python runs): put `source_url, target_url` (or `target_domain`, optional `expected_anchor`) in a CSV and run `python3 scripts/verify_backlinks.py links.csv --out reports/<date>-backlinks-verified.csv`. It reports found, nofollow/sponsored/ugc, not found, lost, blocked by host, plus noindex and robots-blocked source pages; count only `found*` rows as live and treat `blocked_by_host` and `unverifiable_js` as unchecked. Without Python, open each source page and inspect the link.
 
 ### 3. Analyse the profile
 - **Overview:** referring domains (good >100, warning 20-100, critical <20), follow ratio, whether any single domain dominates, trend.
@@ -46,7 +46,6 @@ Use the sources in [references/free-backlink-sources.md](references/free-backlin
 - **Competitor gap:** domains that link to 2+ competitors but not to the user are the best prospects.
 
 **Scoring rule:** a 0-100 backlink health score needs at least 4 of the 7 factors (referring domains, domain quality, anchors, risky-link ratio, velocity, follow ratio, geographic relevance) measured by a real source. Otherwise write `Backlink health: INSUFFICIENT DATA (X/7 factors measured)` and show only the factors you have. With Common Crawl alone, give no numbers at all, only "Not assessed". Never estimate a score from guesses.
-<!-- phase6: script candidate: claude-seo/scripts/validate_backlink_report.py -->
 
 ### 4. Pick tactics
 Start at the top; the first four need no new content. Playbooks in [references/tactics.md](references/tactics.md).

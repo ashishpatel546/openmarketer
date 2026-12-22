@@ -95,7 +95,7 @@ success. Present these as reasoned practice, not measured uplift.
 
 ## Tools
 
-<!-- phase6: script candidate: claude-seo/scripts/agent_ux_check.py, claude-seo/scripts/lighthouse_agentic.py -->
+Not scripted: run these checks by hand with the tools below.
 - **Google's own pass/fail view:** run Lighthouse (PageSpeed Insights, the
   Lighthouse CLI, or the DevTools Lighthouse panel) and read the **Agentic
   Browsing** category. It is a fraction (X of N), not a 0-100 score; report it

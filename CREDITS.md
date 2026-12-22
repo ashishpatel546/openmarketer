@@ -228,6 +228,7 @@ FLOW framework prompts © Daniel Agrici, CC BY 4.0 (https://github.com/AgriciDan
 | `keyword-research` | [claude-seo/skills/seo-plan/SKILL.md](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-plan/SKILL.md) | `f599db7` |
 | `keyword-research` | [claude-seo/skills/seo-plan/assets/local-service.md](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/skills/seo-plan/assets/local-service.md) | `f599db7` |
 | `keyword-research` | [marketingskills/skills/content-strategy/SKILL.md](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/content-strategy/SKILL.md) | `52e78c7` |
+| `keyword-research` | [claude-seo/scripts/serp_overlap.py](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/scripts/serp_overlap.py) | `f599db7` |
 | `klaviyo` | [claude-marketing/skills/klaviyo-analyst/SKILL.md](https://github.com/thatrebeccarae/claude-marketing/blob/eda04b5b19f3631df1660345aa24ff49dd709651/skills/klaviyo-analyst/SKILL.md) | `eda04b5` |
 | `klaviyo` | [claude-marketing/skills/klaviyo-analyst/REFERENCE.md](https://github.com/thatrebeccarae/claude-marketing/blob/eda04b5b19f3631df1660345aa24ff49dd709651/skills/klaviyo-analyst/REFERENCE.md) | `eda04b5` |
 | `klaviyo` | [claude-marketing/skills/klaviyo-analyst/EXAMPLES.md](https://github.com/thatrebeccarae/claude-marketing/blob/eda04b5b19f3631df1660345aa24ff49dd709651/skills/klaviyo-analyst/EXAMPLES.md) | `eda04b5` |

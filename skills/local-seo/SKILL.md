@@ -59,7 +59,6 @@ Use the benchmarks in [references/local-seo-signals.md](references/local-seo-sig
 - Free competitor discovery around the business: OpenStreetMap via Overpass and Nominatim, with the rate limits in [references/free-maps-apis.md](references/free-maps-apis.md). OSM coverage is uneven; say so.
 - Compare categories, review count and speed, photos, and website local pages. Note where competitors are listed that the user isn't.
 - Rank tracking across a grid of points needs a paid tool (optional; name it as optional, e.g. DataForSEO or a local rank tracker). Without one, describe positions from a few manual checks and label them as samples.
-<!-- phase6: script candidate: claude-seo/scripts/dataforseo_costs.py and the seo-maps geo-grid workflow -->
 
 ### 7. Links and mentions
 Local links: chambers of commerce, local news, sponsorships, local associations, suppliers and partners. Hand detailed link work to `backlinks`.
