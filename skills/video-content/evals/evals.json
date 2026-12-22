@@ -1,0 +1,40 @@
+{
+  "skill_name": "video-content",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a 30-second Instagram Reel script showing how our meal-prep service works.",
+      "expected_output": "Reads profile.md, brand.md and audience.md. Writes a script as a beat table with a hook in the first 1–3 seconds (visual, spoken and on-screen text), one message, and a clear CTA. Adds caption guidance, a free production approach (phone and natural light) and what to measure. No invented customer numbers. Saves to reports/.",
+      "assertions": [
+        "Hook lands in the first 3 seconds with on-screen text",
+        "Script is a beat table with visual, spoken line and on-screen text",
+        "Includes captions guidance",
+        "Recommends a free or low-cost production method",
+        "Writes reports/YYYY-MM-DD-video-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "People keep calling our software support line asking how to export their reports. Is there something we could make so they stop calling?",
+      "expected_output": "Recognises a video opportunity (a short how-to or screen-recorded tutorial) without the word video. Proposes a screen recording with captions on YouTube and in the help centre, writes the script with result-first structure, and suggests measuring the drop in support calls on that topic.",
+      "assertions": [
+        "Proposes a tutorial video without being asked for video",
+        "Uses screen recording as the production method",
+        "Script shows the result first, then the steps",
+        "Success metric is fewer support calls on the topic"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We run a coaching centre for government job exams in Lucknow. Students watch a lot of short videos. Make us a video plan and two scripts. Should we post on TikTok?",
+      "expected_output": "States that TikTok is banned in India and recommends YouTube Shorts and long videos, Instagram Reels and possibly Moj, Josh or WhatsApp Status. Asks or decides the language mix (Hindi or Hinglish voiceover, Devanagari or English captions) and saves it to brand.md. Writes two scripts in Hindi or Hinglish with exam-relevant hooks, no invented selection results, and a CTA such as a demo class. Saves platform choice to region.md.",
+      "assertions": [
+        "Says TikTok is not available in India",
+        "Recommends YouTube Shorts and Instagram Reels",
+        "Scripts are in Hindi or Hinglish per the user's choice",
+        "No invented exam results or student numbers",
+        "Saves platform choice to region.md and language mix to brand.md"
+      ]
+    }
+  ]
+}

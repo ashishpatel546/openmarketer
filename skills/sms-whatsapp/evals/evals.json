@@ -1,0 +1,40 @@
+{
+  "skill_name": "sms-whatsapp",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Set up an abandoned cart SMS flow for our US Shopify store. We have about 8,000 phone numbers from checkout.",
+      "expected_output": "Checks compliance first: whether checkout numbers have TCPA express written consent for marketing texts, A2P 10DLC registration, STOP/HELP handling and quiet hours. Then designs a 2–3 message cart flow with timing (first message 30–60 minutes, no discount on the first), sender identity, one CTA and link, and character/segment counts. Says it is not legal advice. Saves the flow and logs compliance gaps as findings.",
+      "assertions": [
+        "Raises consent and 10DLC before writing copy",
+        "No discount in the first cart message",
+        "Each SMS starts with the brand name and shows a character count",
+        "States the guidance is not legal advice",
+        "Writes reports/YYYY-MM-DD-messaging-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Half the patients who book at our physiotherapy clinic don't turn up. How can we remind them on their phones?",
+      "expected_output": "Recognises an SMS/WhatsApp reminder flow without the keywords. Reads profile.md for the region and recommends the channel customers use there. Designs a confirmation plus reminder flow (for example 24 hours and 2 hours before) as utility or transactional messages with a reschedule option, keeps health details out of the message text, checks consent rules for the region, and measures the no-show rate.",
+      "assertions": [
+        "Picks the channel based on the client's region",
+        "Designs booking confirmation and reminder messages with timing",
+        "Keeps sensitive health details out of message text",
+        "Defines no-show rate as the success metric"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're a saree shop in Surat. We want to send Diwali offers to our customers on WhatsApp and SMS. Customers mostly read Gujarati.",
+      "expected_output": "Covers India rules: TRAI DLT registration of header, content and consent templates, whitelisted links, promotional SMS only 10:00–21:00 and not to DND numbers without consent, and DPDP Act consent; WhatsApp marketing templates need WhatsApp opt-in. Writes messages in Gujarati script (asking about Gujarati-English mixes), notes that Gujarati SMS uses Unicode with 70 characters per segment, and adds an opt-out. Sets a frequency cap. Not legal advice.",
+      "assertions": [
+        "Mentions TRAI DLT registration and the 10:00–21:00 promotional window",
+        "Mentions DPDP Act consent without presenting it as legal advice",
+        "Messages written in Gujarati script",
+        "Notes the 70-character Unicode SMS segment",
+        "Treats the Diwali offer as a WhatsApp marketing template needing opt-in"
+      ]
+    }
+  ]
+}

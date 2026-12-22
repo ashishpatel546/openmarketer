@@ -1,0 +1,41 @@
+{
+  "skill_name": "tiktok-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan TikTok ads for our skincare brand in the US. Budget $3,000 a month, goal is website purchases, we have customer UGC.",
+      "expected_output": "Checks TikTok availability for the US and says the status should be confirmed. Plans a Website conversions campaign, few ad groups, Spark Ads with UGC, catalog for retargeting, Pixel and Events API with dedup, 3 to 5 creatives per ad group refreshed every 7 to 14 days, captions plus sound. Labels benchmarks as directional.",
+      "assertions": [
+        "Checks availability before planning",
+        "Uses Spark Ads for existing UGC",
+        "Requires Pixel events and recommends Events API with dedup",
+        "Sets a creative refresh rhythm",
+        "Writes reports/YYYY-MM-DD-tiktok-ads-plan.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our short videos get loads of views on TikTok but the ads we run there stopped selling about three weeks ago.",
+      "expected_output": "Recognises a TikTok ads audit. Diagnoses creative fatigue first (same few videos running 3 weeks, frequency rising, CTR falling), checks pixel events and learning volume, recommends new hooks on proven bodies and a test-then-scale timeline, without blaming targeting first. Drafts changes only.",
+      "assertions": [
+        "Considers creative fatigue before targeting changes",
+        "Asks for or reads ad-level frequency and CTR trends",
+        "Checks Pixel event health",
+        "Proposes new hooks with a test timeline",
+        "Does not edit the ad account"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I want to run TikTok ads for my clothing store in Surat to reach college students.",
+      "expected_output": "Explains that TikTok has been banned in India since June 2020, so TikTok ads cannot reach Indian audiences. Offers the alternative: Instagram Reels ads via meta-ads, YouTube Shorts via google-ads, and Moj, ShareChat or Josh for regional-language short video (check their ad products). Keeps the creator-style creative plan reusable across them.",
+      "assertions": [
+        "States that TikTok is banned in India",
+        "Does not produce a TikTok campaign plan for India",
+        "Offers Reels, Shorts and Indian short-video apps as alternatives",
+        "Reuses the short-video creative approach",
+        "Logs the availability issue in the report"
+      ]
+    }
+  ]
+}

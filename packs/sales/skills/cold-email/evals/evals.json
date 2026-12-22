@@ -1,0 +1,41 @@
+{
+  "skill_name": "cold-email",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a cold email sequence to heads of finance at logistics companies. We automate invoice matching. Customer proof: Acme Freight cut month-end close from 6 days to 2.",
+      "expected_output": "Reads profile.md, brand.md and audience.md. Writes email 1 at 35-50 words with a plain lowercase subject, a problem-first opener (no invented compliment since no signal was given), the one real proof point and one low-friction ask; then a step 2 with a new angle and an optional breakup. Adds the opt-out line and postal address, the pre-send checklist (secondary domain, SPF/DKIM/DMARC, verification, open tracking off), and asks for the recipients' countries before confirming compliance.",
+      "assertions": [
+        "Email 1 is 75 words or fewer",
+        "Uses only the given proof point, no invented stats",
+        "No fake Re:/Fwd: or 'Quick question' subject",
+        "Sequence is 2-3 emails, each adding something new",
+        "Includes opt-out and postal address and a pre-send deliverability checklist"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We sent 900 emails last month from our main company domain and got 2 replies, both 'unsubscribe'. Our tool says 14% open rate. What's wrong?",
+      "expected_output": "Diagnoses without being asked for 'cold email' by name: sending from the primary domain is a high-severity finding, opens are unreliable, total reply rate under 0.5% suggests spam placement. Asks for a sample email, list source and verification, DNS records. Recommends secondary domains, authentication, warmup, list verification, open tracking off, shorter copy, and running cohorts with keep/extend/kill rules. Writes findings and actions.",
+      "assertions": [
+        "Flags sending from the main domain as high severity",
+        "Says open rate is not a reliable measure",
+        "Uses reply/positive counts instead of open rate",
+        "Recommends verification and authentication checks",
+        "Adds findings and actions to the workspace"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Écris un email de prospection pour des directeurs marketing en France et en Allemagne. Nous vendons un outil d'analyse SEO.",
+      "expected_output": "Answers in French. Writes the French version for France with a GDPR legitimate-interest basis, a line saying where the address came from and an opt-out. Explains that Germany (UWG §7) requires prior consent for advertising email even B2B, so German contacts get no cold email; suggests LinkedIn or a consented channel and writes German-language copy only for those channels. Adjusts tone (more precise, data-led for DACH).",
+      "assertions": [
+        "Replies in French",
+        "Excludes Germany from cold email and says why",
+        "Includes source-of-data line and opt-out for EU",
+        "Copy is written in the recipients' language, not translated English word for word",
+        "States it is not legal advice"
+      ]
+    }
+  ]
+}

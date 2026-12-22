@@ -1,0 +1,39 @@
+{
+  "skill_name": "aso",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit our app listing: https://apps.apple.com/us/app/example-habit-tracker/id1234567890",
+      "expected_output": "Reads profile.md first. Fetches the listing, notes fields it could not extract, classifies brand tier, scores the six weighted dimensions and gives an overall score and grade. Applies Apple rules (description not indexed, 100-character keyword field without repeated words, screenshot captions indexed). Gives top 3 quick wins with exact text and character counts, notes what needs App Store Connect or paid tools, and writes the report, findings and actions.",
+      "assertions": [
+        "Gives a weighted score out of 100 with a grade",
+        "States that the Apple long description is not indexed for search",
+        "Recommendations include exact replacement text with character counts",
+        "Includes a limitations section about console data or paid tools",
+        "Writes reports/YYYY-MM-DD-aso-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "People see our recipe app on Google Play but very few install it. We have 3 screenshots and a 3.6 rating.",
+      "expected_output": "Recognises an ASO conversion problem without the keyword. Flags the rating below 4.0 and too few screenshots as high-impact. Proposes a screenshot plan (5-8 captioned screens leading with the core benefit), review-response and in-app rating prompt plan, and checks short description and title rules for Google Play (no 'best' or emojis). Suggests a store listing experiment.",
+      "assertions": [
+        "Flags the rating below 4.0",
+        "Recommends more captioned screenshots, within Google Play's maximum of 8",
+        "Applies Google Play title or short-description rules",
+        "Suggests a Google Play store listing experiment"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We want to launch our English-learning app in Japan on the App Store. How should we set up the Japanese listing?",
+      "expected_output": "Plans a Japanese localisation rather than a literal translation: native Japanese keywords from store suggestions and competitors, using the full 100-character keyword field (CJK counted as characters), title and subtitle within 30 characters, localised screenshot captions, yen pricing with familiar endings, and replies to reviews in Japanese. Labels keyword choices as judgement without paid-tool volumes.",
+      "assertions": [
+        "Recommends researching native Japanese keywords rather than translating English ones",
+        "Notes the 100-character keyword field for Japanese",
+        "Recommends localised screenshot captions",
+        "Labels keyword choices as judgement without volume data"
+      ]
+    }
+  ]
+}

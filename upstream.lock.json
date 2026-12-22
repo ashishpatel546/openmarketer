@@ -17,5 +17,3131 @@
       "copyright": "Copyright (c) 2026 Rebecca Rae Barton"
     }
   },
-  "sources": {}
+  "sources": {
+    "schema-markup": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-schema/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "46610eb2d56ef2b2c42d42631b168a87f192dafef736380ae6374f6fb4ce861b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/schema-types.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "fed009afae2148c7790dc0bb5d0d9ac3fc3f7bda65e7e537fa3aad64a2005e6b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-schema/references/deprecated-types-2024-2026.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "2a47cfa1119322e3a88b19e3275068d2ea41fe95b7bda03a3a6aff5af86d63b1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/local-schema-types.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "5b7e6f4b789be3d064aa3b6f3fe64a0c9d43fe1b02e2572bd268b07bedda3be5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/schema/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "673fa46bad2f2d4649955c473b11778bd2d258317662df670b31414e28725a84",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "seo-audit": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "be461268fc89b8737ca91d79b538f379a04cbbe5ad196e18d02f1e915de17e2e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-audit/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "218320f5bdb5af47b1fe95f356e53b663c081e3f1faffd8e427ac25804b2fcf1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-audit/references/audit-deliverables.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "d6c382b297cd5961dfb71a7ec6d71ae0f9fc5c9c778773a7a5597e37fa49e8cb",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/seo-audit/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "050b9f238dc28061f76dc6645cd43b628f3adbc9de53983d6cc1d55a9692fcde",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/seo-audit/references/rankings-push.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1b131c2f93a32d2c990aa7d4e7df8f445d292bfedba3822d6abcfcfdfe203ec8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/technical-seo-audit/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "c91dd02d88abd51845567b7464045440f74e7c6ba6218b5f5822960b8fea1be4",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "seo-technical": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-technical/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "e7999f82f5b0ec280eda68c0ebff8565b69774ac0bd3f43274ae9d507c8119c5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-technical/references/stack-cve-exposure.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "a6aa63975ac47dc3a1fcdfe6e17b2a2c4db91d98e8c5593aeea09bd3c1681170",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-sitemap/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "31935fd766dafc797542bedce208fbf759be94b6f3412b340ffaad00dfc19afc",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-images/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "7f470225f491077fa0e259553fffcbd137341fa72b76f6e77e2592ef6019c3c2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/cwv-thresholds.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "1acfce8f8a89606d2a8f3b44ec3caf48a0c087aabe8232f1056f85e47e064c54",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/seo-audit/references/technical-seo.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "28ab288571e889a4f6de00cda6d8e70050b7ddfc27eb4400b67513229206b16b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/technical-seo-audit/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "c91dd02d88abd51845567b7464045440f74e7c6ba6218b5f5822960b8fea1be4",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "seo-page": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-page/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "158a99c82a2410250cb89d8479506a60a02de6a44949b80b5484d1ecb0c0eb8e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-sxo/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "1933e960bad2be2f56ce5411974f9e27e5fb21e5119392db1483b1240cd90003",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-sxo/references/page-type-taxonomy.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "489c6bdf108e519b482b1ea7ee295f438c0d31d292d7bf904a7371ca48643dae",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-sxo/references/persona-scoring.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "487955f23af4a089b65b3f89a2df68782e7b8af0c8f14a6b21a6cc3360ee8b34",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-sxo/references/user-story-framework.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "329ecef0cf1194c3f012f314419bef784c8ef2d08a9f0d2fe0616b5f46c68ae8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-sxo/references/wireframe-templates.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "10d9cbe4b0d92346280f5d70dfbf21892a75fefb91ec48db205eb13143690d92",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/quality-gates.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "e678bd245ab620b61e467cc25dff92ef9cee0e01f40caa832776cae46b6468e0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/seo-audit/references/on-page-and-content.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "29b7b3acf21ccf5099b075755b7768dedff3a02646a155b0e128f325c442d202",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/seo-audit/references/title-tags.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c40b3c6af3600ca15670db8eb81000c7ca6fa25265a6550ccc630f53db3fcf51",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "site-architecture": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/site-architecture/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0c71871aea12689012b4d85aaaf24a4752d3f0e985603c4992d5c0bf0fce57ea",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/site-architecture/references/site-type-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3c3cd7ce5e31c502dc071baf82bb58cb30f5edf4a2fd8ca052fbc8f3777db140",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/site-architecture/references/navigation-patterns.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "2efa772709b753e33d5018c007147ca30aaa95a04b04dc0df6227ea5a053078b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/site-architecture/references/mermaid-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "362190c7d3f419d5f445170f1fb17beecc163937d2068922893b7a69eeb25f0f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/site-architecture/references/platforms-and-migration.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "391f12c5994e1e577db75cd6044e038a276f14eda1c2ebc7f6a92293fbc59448",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "seo-international": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-hreflang/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "f0155054e2f589c38600098e9a934349d11dd8ac295ee0a3a4fd4bb3d3fc4ac0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-hreflang/references/content-parity.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "b6691601644bfa06393bfdd5144a44e75b8845cef32ce60f9a84ab1b9250c67e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-hreflang/references/cultural-profiles.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "b9719c15c897af247aa1601dc59b7ef856efd0f5226112f741145091e67166eb",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-hreflang/references/locale-formats.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "f9278680533041a72e3fe7fc29244453a7bf9542e9f25f16da9a5c1590f7b310",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-hreflang/references/machine-translation-qa.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "8cccc6d268f93af80a6d321ce42c28f6ab60cf5117ebb0d93018063f6f881836",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/seo-audit/references/international-seo.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0f5a081ecbf134030ccc0157a66f3dd0474b651c4f0a4422e5739605ddc1d432",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "seo-drift": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-drift/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "01862ec259b24bc96c21d2aa2215d096e0c16af1ad1c689c80860725bcd8916c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-drift/references/comparison-rules.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "5d48cf48a15d119a47d69a98878f98b400a090e5e066b263308fede728deeae8",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "google-data": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "689643911d2a4f7dc20d5387298df8b8b79da06c29aa001c65f3b01caa89d4dc",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/auth-setup.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "ca264129d4e7cf1e03480b3700823c72ca1641ce7a4c7879347ddca2aa796200",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/pagespeed-crux-api.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "70bd5ad30369caa89f559698acf29b689c317d9c2e8d39ce1260510c2793bdd8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/crux-history-api.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "73da146d03fa60e8a7d300698c0949c7f1c7ad48acb809d9dc183f0ac8922966",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/search-console-api.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "85d81675748e7cb22e4d86c5639b8078dff341dcfabe22dc7b7acd8290e380bc",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/ga4-data-api.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "b6c29f9d830df1a406339c5776a7aebd648c5d2fd33eb7a2689106c5b3c7bbb9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/indexing-api.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "ff41387f8c7d6de596ffabec7ce86d6dcfd709341007d8847d85331df24f3100",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/rate-limits-quotas.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "ad1f7d096e229526c8fe9026a98124a05221f53636eb6023f362dfd5fd3c2f96",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/references/dma-consent-mode-v2.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "18ff25a0a9a9679cc5301cc1d76bea25046f6e3991ff2771d7eb2f6419b9aef8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/assets/templates/cwv-audit-report.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "94e81dd051757c8fe588756206eb83cc2d1c3907a76610862f01a1bcd1c2ac5d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/assets/templates/gsc-performance-report.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "6b1d42af50c7cf052ea071466c0c2dbf7bb8e76c0c7a4891c7d5f559607aba9a",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-google/assets/templates/indexation-status-report.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "afc337905d82f83659a229382432876edba9bd9af6e589b3e4de4786974f13b3",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "keyword-research": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-cluster/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "adae504a506b51bd3e8e16d1729798739c4b18cb1dd55de98e19ff67153b6802",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-cluster/references/serp-overlap-methodology.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "fc0552e55534d0ade0d60c4a0bfac86433085bc3a8c6fc77bfbe6acdebee024c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-cluster/references/hub-spoke-architecture.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "5553d9fd80145362073fde96c0c615df4ed9a000bf6f928a71641ec52e85c39b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-cluster/references/execution-workflow.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "7e5e067689a2ebe82d0a949a4b9b9c6568fc283e31a6b6e928fbb7677438f0db",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-plan/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "1ec7919ea2febc31c4fe599d25e37b11a1f5dce5fefee1d71afc08d3cdfef224",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-plan/assets/local-service.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "0d54ada422739cb2a7814770e42e9c7aa27aaa1e9d030c09bbc4772805301c55",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/content-strategy/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "475d3c462eaa7475cba34da991f0ecd4596abb2502309c385cd5fd5deb3ba0c9",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "content-brief": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-content-brief/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "8640dd1f89da82c9bb481ef78bc330b1b1df2a501b25481143a46d1ad475d51e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-content-brief/references/page-type-templates.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "ac638c16ee6ef871d07d8d8172e23a491e11e5e9734f5a5f9ac070631156fd6d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-content-brief/references/keyword-density.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "965607f9e79bb472d789485e312faa694a4ab12bd5506af9a073e00e3e84578d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-content-brief/references/excluded-domains.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "17b3fb0c9f0cd979c949d54a3e88eb7b39b5d3514baaaa0560022b16c3ed32b8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/eeat-framework.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "7d1f45cc9f42e9208c936af9e0d57dbdf29e52e733b5a8bed6eb65fa19475972",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "content-quality": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-content/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "f86e74f68d86ef937c43ad240d70ef3ef1a5d993576bdc18f941848a09dc54c2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/eeat-framework.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "7d1f45cc9f42e9208c936af9e0d57dbdf29e52e733b5a8bed6eb65fa19475972",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/eeat-scoring-guide.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "da90342f0c97af529345d7824147c0a19c1a20de57d1470150c8838f5c445228",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/quality-gates.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "e678bd245ab620b61e467cc25dff92ef9cee0e01f40caa832776cae46b6468e0",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "ai-search": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-geo/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "137834346b714c8eb2fa4e017407545da01483bdfc9a8025c658701326c997b0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-geo/references/google-ai-optimization-guide.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "587dfbe3a298b625341883cffe389441f6acff61fb4e12be7586c7e1cf455348",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-geo/references/llmstxt-evidence.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "6cc60538738ddabdb6da0657d43cd187d63f377140a3d4deed52dac634c344a1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-geo/references/live-visibility-and-entity.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "ad59fae011aba0131002113eaf5a255225e03080c8b96f7f5098aa2f9838ac5e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-agentic/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "080a7b39d439039d8891ba289900f9317613b1b1058394f2a4c458b43740f2d6",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-agentic/references/access-policy.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "9562de12060ee12a41bcc959f3820d8be9d7b7a08304d021995dc5e5bc51e0d7",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-agentic/references/agent-friendly-pages.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "9d776747981aa33ca8a07c330961fbe007463176345d4a22dc11e71765fc095c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-agentic/references/discovery-and-markdown.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "d1ffd51c3487ad0be1d0379117d138a8005181f72083abce74cc666f66f8c157",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d17536c27724cfbd3c945c0e133bd5cbe6f1740f998dcaac5c66db55a4ea1862",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/content-patterns.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "29b02223d199f793ee6a9e6d992f696925e831e495e2f868acfb4e6d8655d19c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/platform-ranking-factors.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "de20fe89ae7a5def26ff644f061823870468eadc5ceae186f7cd747611dd82ef",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/citations-vs-recommendations.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a349feaab6d2decb510c16d88de9268c4cb12a5010b08974cf3da3ed51065479",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/prompt-portfolio.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8891f4e747d4eb17a4a2f1d075a081d4261a6084eaa1e9fdb862ed09ebb505c0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/multilingual-and-commerce.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "5d65db4b85c9c257f4d052a9b3b65bb2f72af140076e2b2dc4cf7dd34d111057",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/answer-accuracy.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4d72463ec0adbde5054350c367e8f3d22a3c941bcf5b5cd822d492813481fd0c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/fact-consistency.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "6f1b18c7e1faa5b25ba448e2d000682c85119380970b861e5c5409176f7983f4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/how-ai-search-works.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "7674fec327479c6e1130408f7306912303d0f08849cf549591ad0366518ce9e4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/aeo-geo-optimizer/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "77adc65c599e9c04dc206df710d507b70dd58d88d289518abb76178e1b50cf32",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/aeo-geo-optimizer/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "e2f5cd181bc407be03b69172e105e59e4c21f65e07651802b02d1c0512af8134",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/llms-txt/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "0ea28bd03ddf2ffab1cbaa9ec799ec16a878f7672dee3735df99e42d783ce5d7",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/llms-txt/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "de25b3987e354582e7404e4e5bfde714b4dfd9c12bd814610fd3e5ce643ae946",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "programmatic-seo": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/programmatic-seo/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/programmatic-seo/references/playbooks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "2b2acd3a0c0e5d60b1fb5b71a173aee7ca28de659a7e8ede3effe8525564eb0e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/programmatic-seo/references/implementation-platforms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "27d86221387e0880768164d4d03513c85a594d11d12c7a6dd93ac17881c131e2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-programmatic/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "e267580f1a2e52dcd21aaebf7692af90643ae62d9f09a73d710acd51523dc04c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/quality-gates.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "e678bd245ab620b61e467cc25dff92ef9cee0e01f40caa832776cae46b6468e0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/programmatic-seo/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "3c7ce2589ac95ff1784ec300e21585b0f555049dee29fd859a4d56b7ba86a9b6",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/programmatic-seo/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "51754fadb06b184b938a71f4da16b343e3f2a9c362a0ef2f2c58e0724c85263d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/programmatic-seo/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "1618af4200b6b7451725e4d57abb38cda3bf7e4cc3f3599d68099673c1bc01b8",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "local-seo": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-local/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "50956d4cbbc84b98ec6dfd17bd402e75c13e8ea78f5227d2a9f747d8a225f52f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-maps/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "e511d8815cb8e4f439849c60106e1b3f0da527c14f9e66857118b7afb9dc12a3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/local-seo-signals.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "a0fd5c9ad9160e076002d8b6d6c904e5e98cae62aa79e6c6b0ecb5c9401f6bae",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/local-search-behavior.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "f7870f17345a7d57e9d42b77ec85834f9aedc5ac5b54da57409e3f77f7fd47ba",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/maps-gbp-checklist.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "9c90a6860af5574e7d3f4b47a19a44b83a60d3bf3252a17c78edc533ed0d934a",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/maps-free-apis.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "9eff85a6b6c0cd897a4896cbda8542c7c93de17425be64aae86ef5d8708a7f1b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/local-schema-types.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "5b7e6f4b789be3d064aa3b6f3fe64a0c9d43fe1b02e2572bd268b07bedda3be5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/directory-submissions/references/directory-list.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "73d9e82a67b9fe091844f828f42af431f2be9f364590ef3b0172b7fd2b3a160b",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "ecommerce-seo": [
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-ecommerce/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "a4ed25a04c45859922ef4800be59e49d3cfc357aef3a7bda786460ce157c04f9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-ecommerce/references/ucp-universal-commerce-protocol.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "ce30046ab217cc3f2de429713d54431607ecafb6f5ffa8e8ab28ac726c57d5cd",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-ecommerce/references/product-comparison-matrix.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "38551e64e09e35d945cae0316f984b0700bcc5fff7902459e17f1c4486f733ff",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-programmatic/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "e267580f1a2e52dcd21aaebf7692af90643ae62d9f09a73d710acd51523dc04c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-shopify/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "bbb42207a986b8bccd12d4695ca3d21be0adbc9614cd43d559a0071e7b2d505f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/shopify/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "f9c67a0b1a0fadf129391eb992db2050bfcd3391fdd3572b33d34cb143a670af",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/shopify/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "2044b9a5514cd098b1452a78923818515b2af997bc4f18b9d92b80f3ec560db3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ai-seo/references/multilingual-and-commerce.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "5d65db4b85c9c257f4d052a9b3b65bb2f72af140076e2b2dc4cf7dd34d111057",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "backlinks": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/link-building/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8db0bc64b35611cfc5de60cdf27cc4441044dcfe4646059758c1109e664d389b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/link-building/references/tactics.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a03af97971dbfcf92000fd4c9c874e9a2af6e035ef135390b0dedfbc620487fc",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/link-building/references/prospecting-and-outreach.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "604a7863938144e496405bc5e92e1622b698a5f1b652f2f3eea816dbfce9813b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/link-building/references/risk-policy.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1633e29dceca29669b462d0cf01952eb303d8eb70622c8f4c487c996209fc67f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/directory-submissions/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a2da66c7c686f85499250476424286cc6c2c4b6c849683feb463181f97825ba8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/directory-submissions/references/directory-list.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "73d9e82a67b9fe091844f828f42af431f2be9f364590ef3b0172b7fd2b3a160b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo-backlinks/SKILL.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "f50b070b7f61a76ae82c77f750efa29a93e1778e9088678de027ff242e4f3146",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/backlink-quality.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "86a39d009b19f4f17a3dc4461afe209111dc2e8df56b6bd3eecedf5b4a03f742",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/free-backlink-sources.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "98dc08f0177901ff65d999ce6f0ced8308fcb3e72d3266ef60074ed4b8355411",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-seo",
+        "path": "skills/seo/references/local-schema-types.md",
+        "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "sha256": "5b7e6f4b789be3d064aa3b6f3fe64a0c9d43fe1b02e2572bd268b07bedda3be5",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "copywriting": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/copywriting/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copywriting/references/ai-tells.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copywriting/references/copy-frameworks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-psychology/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "755efd52954ecbbddc6fd0fe07cfa4999b63544bf716f2b5587a50c6f26228c0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/copywriting-frameworks/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "7dc5fb790eb05a43973f438894263efc53d5dcdefa83fcb5866cb08b26bbd002",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "copy-editing": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/copy-editing/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "253b06371fc4d910c9aded8cece9289543cb1819840a346fb4a7ac56f6b814ee",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copy-editing/references/checklist.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4cf94c922286223681fc53721fcc65ae7299f1e36e797e7397d369d674580c60",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copy-editing/references/plain-english-alternatives.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "df4f820d4c63ae8a517c64a243c101658352cd07d002355bf3c97de0a00f3775",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copy-editing/references/content-refresh.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ba73cdf278fe6b552eee27eb1452494f11f9d17ef67d720657e0982f76fb961b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copywriting/references/ai-tells.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "article-writer": [
+      {
+        "repo": "claude-marketing",
+        "path": "skills/seo-content-writer/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "f22c988dbeaa0cea15066bb0549132325240cbf713c2a777c895098d8ec22945",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/seo-content-writer/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "fa911e2b671011e874b8aaa7b711cc5523fb9e1b513a685da2b51723a0fc39cb",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/content-creator/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "c6e35f2e10037a2174aed3ec908a8a6b564973d40f11ef6408b02bfa9e68bddc",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/content-creator/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "09cf892117b34b4d1881acfc24a2b384db90618b8be4a3881390295ea457aad8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/content-pipeline/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "fc7ec5c81a57b28e4053260174594cd4fe59318688f02f42c56732832d97a403",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/content-pipeline/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "8639a1ce2935c3211e59f30f1d360157392070611263569fa3a6ed0d9b8989a5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copywriting/references/ai-tells.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/copywriting/references/natural-transitions.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "email-marketing": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/emails/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "55ad75cc551d37f1d22e809e4dfb77e85b9888b5ae348baf988ef305a777ef0c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/emails/references/sequence-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "f8f318f10e29abcd009cbee29e2bd178981d96c973099b508d30af6c10ab8d79",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/emails/references/email-types.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a5dd4f0555a7b21d2ff426948d15657825b9d16265652563f5e272d2e1879bfd",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/emails/references/copy-guidelines.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c0295eead3210e7ffb214f545a960ffcc126b211732f1b468776fbb84cf720e5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/emails/references/price-change-sequence.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d8c761814d0664467b9e3332441e8c9a155fcf6030c4148bd0c130cb39562357",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/email-composer/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "b5cc8cb349897e478589a9c9fb5dc82d792dcbd601f09d5279a175cabe2e413e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/email-composer/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "bd9f50ff2b4eaea6ca9e0b4024064daf4c4f5226b42e466f4d99da8825c69251",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "sms-whatsapp": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/sms/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4ba2e90b0dc60a2ad2438db2b5215863a899eb4499a9ad938c0a195ac78146ef",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sms/references/compliance.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "bbfb8f7c359cad650b7b2d27108e2bb12365a6c604e464ba3e94195b3938f149",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sms/references/sequence-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c61e72b00bfbe80e87a771840164a2a487585f202bbd3f010d8c60485339b220",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sms/references/whatsapp.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "359f03cd9528a5ddf19344b1ac156daed77ff3396921ffa31ede0fda4799ce63",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "social-media": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3186ee1abb1f62016555ee04166d04065730826752418621868a7b2a44d88460",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/platforms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "bb8c2f466184518a1290edbea99eef6b7dcad8e1f8091453d4dc5a21831b66b9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/platform-limits.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "6c26997252e973a56c20c72b148172f8bc625198d26416bfe2b2644a3db1105a",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/post-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "9cca4680c95801daedfd8acadf9089d0083784c2567784888807569896f71d9b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/carousel-frameworks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a2b5d2359b5f0a2a14cccb99da7650f6770ba8f592970eac2c67babe14bb78bb",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/chinese-platforms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "71e814cd2af184350f626b547ee852774f74e07e91a68f019ad7b6567770865c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/x-algorithm.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "943b2c5a819aad53ebf62a1652adc47956d6fdf738e18cd98eeb609819a66180",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/listening.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "59db8bc4b2d8520b39698c07cf9561795fe1850fea217e3aa33d7821b56b2211",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/reverse-engineering.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c27bef59d463b3b11331c1770f4a23e9e6bbce7d7c8db1e7f7f4f14ba206243f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/social-media-strategy/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "5bed204c12a8cb9d6430cf77ee119f1966f074452cd58e2d96c5aba0aace31f5",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "influencer-marketing": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/influencer-marketing/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "367e9ee7a88ca9280206858e76d795dc89eaea2a2ddaa6786ece8a089c11e4e5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/influencer-marketing/references/newsletter-sponsorships.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "57b9dc26204957bf9bd53ea3e4f739bafe949b1336c3e227ce3a0b563776e46d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/influencer-marketing/references/telegram-channels.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3a820b156847fe748ae47c1c783e39d6436493c2b55f428cfa19f69d78b5d8d5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/influencer-marketing/references/ugc-creator-program.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8bb429d14c0e6a7f631a79652152de67a19e071c82d9a7b55543fd0cc7ad038b",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "community-marketing": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/community-marketing/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d5b84b418c3010bee36a19bb4ad45b8b39aebcc96d98c65ae8bd68e3b13333c5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/community-marketing/references/community-models.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "6da82069b761bc557803d497b091c60c0798f921fe9c81c45c45bc4d7d7240cd",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "video-content": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/video/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1627111f8143bcd915f79fb55ecea3bbe1411a636e85bdd4443b6d8588cb87ac",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/social/references/short-form-video.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "065366f6280fa9f0102e8a4949cbfd331dce670eb461c48d11f5df4596651142",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/video/references/edit-anatomy.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3d59e1f01d46eb04bcdbf88e2165bbf5aa80f626beb955522432ec4aede3c9fb",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/video/references/ai-video-prompting.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "46b14c35b6d3950ee6f9f6ca4e71860873559663fa08008ec0e13604ccaff2bd",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/remotion-video/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "84fde276d1967b5f245005bcd638f9995b3fb84f046ce87b835d831e970c1bd7",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "marketing-plan": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "36a9ecf77c664c3bcf55be48c83d453c69a99478b1c55925418606ded71cec7a",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/methodology.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0192f1a4794aa830a61f58fefa312aa3bdae10adbe1f65ca4af57aef2ad46513",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/plan-template.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b34a4d11a324e48ddd472ed0e389e8d24d43a2fddb1cb2de3f3da8e3fc321e97",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/current-state-rubric.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c5e56fa2f53ad9e263526c8ef68197da7dbebdb12ec7c49bfc5de7bf75f89a37",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/client-types.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "36f575bb199a55643a6207327d58a2e0456c59048ccbefff6400fa5d02d08d54",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/budget-planning.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1e2c0fab00de430ebeb7f30738ee36af6bd1125ff166fa42ed0cf0c020161fb2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/funding-stage-unlocks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3c6fb3a2894cd5b619548c32f64c163137d07bcaf045f71d4dac32b553c1293b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/aarrr-framework.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "f90529cffbca655c3ed1f36581522d320ceb35aee00f75e1c1a38464bde3c33e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/growth-patterns.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d8ad4b771ddd8a3a8feaa4eb8f2f8b5f1d432c9e14ec9fcb2cf4fddbb7fa27a3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/measurement-framework.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "bc4fc074896f0ff9fb486d0b92e9a6429483f9aa6b2efd7701c9da090888430e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/market-sizing.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1a9e8f351d0f8793ca5be0619fc1bebcc45b6077b3fdcabb5735913ce8efd8c8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/team-and-agency-model.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e02651141fccbb65644da80b1e4a5cb69d8e13122c3fe200d5d6f5bf35a48c48",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/idea-cross-reference.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3b50f92ed1dd52a639f7609f850530665aca43ce6470cfc2c620e9b404b48536",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-plan/references/ops-stack-mapping.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "330864d063b5fe9f681f608d29e56732e83120b90e0832c391a3b0f930bc1ee6",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "marketing-ideas": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-ideas/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-ideas/references/ideas-by-category.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8b6aa55b3255616ea80c0ea45eca8f2bb70e528510ed76f6392e71475dd0c09b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-ideas/references/guerrilla-marketing.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "07b0534b579ce1916a60e79ab426cd936e78b4b261802d6486ad145f7bf552ae",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-loops/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a6733b6908deb4e0095fdf7cecb535f64d8fcf8b322574945ce85ece97897611",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-loops/references/loop-template.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "695fde57b9b0735e49b5fc718b0e8eb726808c08b19bea89056f8913cf1bff26",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-loops/references/loop-guardrails.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a93cdb67d28773d72e789c937a26f3062129c8a0076018ac24269d52e7a31e46",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/marketing-loops/references/loop-catalog.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a5806f0fd20c8a5a9a0692f7076fdf5b2dd1b865b8f61a84b51b18f2b9a231a7",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "competitors": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/competitors/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4dcb8ae5cf614d26c6c47746260d92b06e53a22266202791def619b8b4c9c9c1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/competitors/references/templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "138f4367a45fc9cc775f9fd67324f8a6f1e1f5c3c1a90bd952db4731f080844f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/competitors/references/content-architecture.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "893b0bf30a630753bff02345029a96959ac359a5221467132d553d8e09a2d433",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/competitor-profiling/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ebe96d2a92094b6da24b7b1be489302dcd547f4aabf5b820778605cbb4ef741d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/competitor-profiling/references/templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "710d78cb519012eb7e39f63643e22d7b9026c91c569262b44c45535c10717a91",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/reverse-engineer-marketing/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "94d6c05325429d4de25397c634ba2146652b53e8bf06b22ec982d16462967f33",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/reverse-engineer-marketing/references/data-sources.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "597c3e2cc8198a5e197b5e2a37051d4bd32dab917ac2a9c48dc4fff3dbdfb45a",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/reverse-engineer-marketing/references/playbook-template.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ca7209f49a98f90bbd35d1275414a7b1f57a0c989284ac8e212ba72f230b7627",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/reverse-engineer-marketing/references/industries/local-services.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "13c5240e02d092635a83db4bf0622dd6af3404b7613ad9945da6fd0265d10621",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/competitor-ads-analyst/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "8a1a07b36845245d308d7343d7b98225698ff6408b278acd084b1f7130b78f78",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/competitor-ads-analyst/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "50f869e26b2aaa6c33f9519b45272eac50414771be89a557ae42f8be127c14bc",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "brand-voice": [
+      {
+        "repo": "claude-marketing",
+        "path": "skills/brand-dna/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "64e5de16973c42f972ec5af7825c96a31a8c28d381dd896cfe5a8aef50cf1c1b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/brand-dna/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "952a156097e8d8e592a8d6fe7a3ea6c5d7d0011b3696e93a9e76ec507bebdb86",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/brand-voice-guidelines/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "6f48d4dac5198eae92f3182fc9c29295add46131a1fe34b6cc6122df85c7f6fd",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/brand-voice-guidelines/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "62f2d1e0b80ffe2e7c377277ba2b1d2b8b5c660a2e1fe956eb858fd50d4a4107",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "customer-research": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/customer-research/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b9f9c4bd9fe43e500258be5fac79e3b35a242914526e24dec812042267e40a06",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/customer-research/references/source-guides.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "be2c9760468315851fdccba7dc9c4af5b3eb07686aa9ab2150ee322063f9dd31",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/customer-research/references/interviews-and-surveys.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "56adecdc40af1242464937100349fc1a161627394909551720494bc5ee537076",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/icp-research/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "99bfc748e85d651891fe116aa6123844e68ab5fa67291da39561cfa4dfc28642",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/icp-research/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "ecda448b72cc7992753d73fbaf8feb6adf64a0bd94c986a0db19385924a30d29",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/customer-journey-mapping/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "914bb34851a9d12c712d43b9bdd937bceec0b0f0ced5599aadb57615de14501a",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "public-relations": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e97ecd0ecb73a5f163086482a99cd9674e26162308a0f69e58c44d9c1787e3f9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/story-angles.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "2fc3597707d8eab35dc021e2e0e79af82b56283cb8bc024011e78b995e56db07",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/newsjacking.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "73930fd20a8fcf73f6d47c28d9a1574f241006434267b9043e8ab0461f0f2d42",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/journalist-pitching.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ba0b853771cbf6eb29540694b0dee72a393cd79b46d7fd2d9b70c8bbcf85c663",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/press-platforms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e999335222a30df0954e324e6d35ea269c5d9228c609c0f33bc1d2bb528fb244",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/press-releases.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "7e48263371de121817338c92b9b4a39c42814bf68baecf2e24dbfd9da603a8ad",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/crisis-communications.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "55a00b7d23af710a4fe23b695707c1cc361ac94673bcd93ca76a2be0c0834aea",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/statement-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "65bfd1995ddcacd9dadaaa9174b586c831e857ac163b0f53ec35ff9e4f81fc52",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/podcast-guest-prep.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "cd6dba9a9961a74777a0c7e7df1e7132264aa7e04f93375f092fb826ec720b19",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/public-relations/references/media-outlets.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "49c727db10a86d0d227275b970a131d677961ef7cf16e0fc8ced588688133899",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "launch": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/launch/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "217d9920634cefd4c1bcec9a39ad3bf9a3940563215fed714c21a67d69f312d3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/launch/references/launch-week.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b7377a7f83f01571e64538094db4e142adf9f95b650ed26294b0eb84d091d3a1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/launch/references/site-launch-qa.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "aac0447d0d518468e86e971f4e781b61ee05e81dada402e2edcef709cc6418ab",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/launch/references/shipped-changes.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "873c79d17d3f428147348a9cc2a5e3d6bb8282cf13fc8a143d539840e8abaa96",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "cro": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/cro/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "172309b81967043eb4d3ba8ba6142216e4e1775cee44f508e42d1363845d9115",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cro/references/form.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "7a705eb84c4833dde288d1320e5833ba00a3062cabf5cef555663d199b007762",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cro/references/experiments.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "bbcc356c0af36cfaa4556bf9e929deac30c65cafb37f909d7c51d4777fe254ca",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cro/references/screen-simplification.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8eb578e3a7f00be1081ab57eefc8683c19af0f68973e538945481262da97e3f1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/signup/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "89909e2958b4046ecc069aee8f27091be8cf75d9705d0241e27503dc664eaede",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/popups/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "fbbe47118ac0b9a18b3b07cc72bc6610c6a4f1c4c4817739c1e798bd8710ff64",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cro-auditor/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "0d2b01b861d0409b7e30db3b6a92bb32a63a5568c147a0da0ddaec61ce874032",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cro-auditor/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "6dc980d992857057de901b4cbdaa1d4eddca0a78fb8c8a1beb0906de5f641c5c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/landing-page-optimizer/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "d109fdcb6a384837bd24679ba01a9318e7cea832ee51a8362dd585205f882169",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "ab-testing": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/ab-testing/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3565cf1e080c45df995d6c4dee9b6b778a682bbd4196a225652ce6c4df47019c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ab-testing/references/sample-size-guide.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "53525ddf0e904477262dc3dbc89d4bd4205f2e07d655616de91e22a310f768c4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ab-testing/references/test-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "761a40b9de8d16f18fa7f60b59e77aa749607ac8014af43e0b022f47fa87c812",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/ab-testing-framework/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "a5d59c6e776682faece12f31c12afefc2d5f1fda99ca18a10b4dd44a41faaf34",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/ab-testing-framework/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "7d93f0e7ef8ef4c0eced1f3f41e7184465a2f38c81c7618ae832714d1e6ade7d",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "offers-lead-magnets": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d5de835c90e65c9fc117508760ca6df5d8d0ab546ffe6933beab089c944ba71c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/value-equation.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4610ff358be2be643e7783884e628f01e1e0c56915a7924e5ccb92c096121eff",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/offer-anatomy.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0810080788bedc9b40dc0aba53109991aa816397f4b45e813289985eb8a64cad",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/guarantee-design.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "daa421558b664fe5a335c6cb764d47755799662c79606551a848bba864255c29",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/scarcity-urgency.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4abe51a54188e6c93feb6cface92abc5c8e03212b8ade5bd9366ed159ad3f8f8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/bonus-stacking.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "872abbfd14501fd0b097f5ae62b9931571152d43b6690b57df5e65ab48aedfbd",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/offer-formats.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "32988e0b187e5ef6cf6a8fa86105612852cbc8edc91eebab098d4da50464aadf",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/saas-offers.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1b21638f0fd2e623f638c13f4b82e2d8c8ecb79d1324f0183f8322db5f5ceea3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/offers/references/examples.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "f1033e181845effe8c659800aaf68523686be6bdcb1c5e256c87008e8ea638af",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/lead-magnets/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "858b6c0735e7c79b191416344eb3bb57cfdc2743ddc9d50b4bcbef820a9e98e1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/lead-magnets/references/format-guide.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "401f65d709cefbd7ee2df11273e0b616ec50e37e71d914556c800067fdcdef8e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/lead-magnets/references/benchmarks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "becdf4bcde17e788ead10794c797294548c712ea1074e042336da93433a61187",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/free-tools/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "cf89ce128533b0029bcb99270b2e7c9ed13746e11dfd7abb572f9667b2818040",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/free-tools/references/tool-types.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3869418a784ec94e95528dbe3f39cd2571cff6f7649e5e0be28d675be61d5a3f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/free-tools/references/tool-benchmarks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "7416869dba463a40341e62d3dff70374c0ce6aafee9948ea6d10d44ed4ea82f1",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "referrals": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8ffb62c592ccbbc97bd7537bd91ff8a03b13b3a0cfe691bd220e02f83ec16923",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/references/program-examples.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3ba131b1d6f77c115134a6d56bbf10709fe4822f65b6a3446605cadeebc6b107",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/references/viral-mechanisms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "04224240fae94bcf9bc64c7d8cac507bdd570049144e4df33946ac4ae8a483e4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/references/affiliate-programs.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "58d7e96f288b3ba99f63249f54f174cde1a58cb1261af96cba0b45895325fb86",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/references/affiliate-operations.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "fc045ff9c7eba29b13219d56d28fb15c8240439acf2df7e7a6205836948513a0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/references/review-programs.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b5e3783f12da945bafd88c135e1ccebbf1cfb578715b02c0cf73b50af00aa645",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/references/review-program-operations.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "9ca87ad31a59da14f525c273f2c3df90d47fedec7e38d7689529f6ea8e445192",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/referrals/references/review-platform-rules.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "9c537eaf4be1799d58f1c563fc660f1b4303c89feded6b2eda304c4ff2c0cb01",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/co-marketing/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "906c48e61f49c7c94e4e0c3bfdad9556c31b8c9312b55bb762df393dfa205adc",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/co-marketing/references/partnership-types.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1f9d48e29097149530bdfe7b1c553f4b35f64486be86a2c72ca9165c6c2298c4",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "pricing": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/pricing/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "769d242b8337968c7dfaaae09406eb495669ad9931d37f11daeba9b763e102a0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/pricing/references/pricing-models.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "2cdb900b74f56a796c0331725e73eff4ecd84f8021b42efbb0a5b4903d1d9b16",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/pricing/references/research-methods.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "90337058da40c2fcf858bfee9ee8905ad1dc3a5f90d1878f9a8e9ab79193631b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/pricing/references/tier-structure.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b59910d37cceb74484f28b065963daa60f5c4fb1ffc36a0584d0f3cad11f3e30",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/pricing/references/pricing-page-teardown.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b58a3bffa58ae7c3a475aba33887daaa98e0dc0de57ea948314256b08aa306ad",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/paywalls/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "46edbabdf67b663e59d8fa283b4aeb0f3cbff99b0216ae52aa6fd607477faadf",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/paywalls/references/mobile-subscription-paywalls.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "cd18bc26bba4defc3e66360b330553f81e764443790b2b74ebba152a8b717a13",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/pricing-strategy/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "394d27d447383cdece37c5b65c1c94d9bef5155eb9215c9c9ab359b73759be37",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/pricing-strategy/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "0f25601aae3e88271e7a6ff21de3e6fcd20d5e359887d3d688d3107e3e85af35",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "retention": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/churn-prevention/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/churn-prevention/references/cancel-flow-patterns.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4a69de9a8b989d830948b09eafdc220da9d7ccc09a869707b2bffb2093dae4d9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/churn-prevention/references/dunning-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4738fbc58b81e6e6030e9effd827f13e60af387045d0d02a2a03cedbc54fd2a9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/onboarding/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "6553cd48e4a7c54df9c572163ccf82307f9d8625b5baa08c77cb40dfcf79bed3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/onboarding/references/minimum-path-to-value.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c2b7c71b8436a1456888a26b9c8892c33cd9e1b1bf758f6fd7282c00f87dcdc3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/onboarding/references/activation-models.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e4d396e2dacfc19bfa33b8bfaaf8639e5a2c0b8a252bf52115ecd2561a2f35e4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/retention-churn-prevention/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "01fbfe2f0eb0848e5bd0c627dbaf509cbe97881e7fbe61dad1dfab3d7915821c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/retention-churn-prevention/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "d22b2cde0798f20bb583c7bf9607c4961f04264059e6c90cd392a37d8385b708",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "aso": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/aso/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "6ac626df25669b4072244e067c197eda372635d6352e6206809bc5b135e28a15",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/aso/references/apple-specs.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "92a14c9ddc613466d8a028ffea31dbcd7974e616017b781287b63b0ccba4812d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/aso/references/google-play-specs.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8a47707817aa40684f51ccc16e8b718ca6acaa27e3b1a00d2fdc21dd63b6ad9e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/aso/references/scoring-criteria.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "9792e3c9a93dc6e2dffda0a87e0ed6e592dd778c29f614d52b883df7f9956340",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/aso/references/benchmarks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "64b33412338388f8d6b4cafc12a8547afff9d64ca37646a996cf1baecf54043c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/aso/references/report-template.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "f67c8827c4600cb1e392c8cad05ed5740f9cd01321fd715a9e851e37ec0047b2",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "prospecting": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "aa251d29834c736cc61490910e36faca9d9b8f9f2b42801ea1651e124ba487a4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/compliance.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ef2f869b4f1d43c0f1eb6cd63b069f7a975b732cfe607ad68378fb5353239556",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/local-prospecting.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1dd71471a3413d5b0a9d230b1e42ca95469c617285bf7e2abdfa463428367fc3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/b2b-prospecting.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b7a05da9d1584cc8d21432a43fe1ba802c4f9a6c601e3885d4117cc9d4d52f37",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/saas-prospecting.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "18be53f055f3f8a2ca647dccc8d8d8d177a0df5820193463542f87fa4eeafcf8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/demand-signals.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "489b8fb96a828578b6812bfabfbba8ce86d07545b21716a873501ba4d464f4ee",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/signal-plays.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e7b3e2f03d644e845f45e2f54349829a2650fae1206eae51ecaefbd85027ed9b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/signal-testing.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "bc18b229c8a5de093dd7ca5158cc32e4048d8a640d8b72d7fd0ed7d869378108",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/list-sizing-and-refill.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b96a6957fc1e6f9452e2116dd8a1cf3c412cc69af70ae6bea612db0169e52bd1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/sourcing-and-enrichment.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "df9b7cc3b58eed2e5c0a7ad39e250387af05541ddbab817918d73399a1182c6b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/enrichment-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "dcdb131d83e0a010fdbb572c828b621e9db10f96b6fafd891499683ed9a4a63c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/account-research.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "cf09a7f41b4963d919dcdf96d659fe898a1ade5328ab481864419f6dd1d4bba9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/data-sources.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "95d7b160c6b300411cf9772adf7b1cdcccd1099af2d48692eb5f66970e6f465e",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "sales-enablement": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/sales-enablement/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "7838eddbccf1daa1514a0507c0523399b6d1f95f8634c708fc53d84a4e9e9b2f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sales-enablement/references/deck-frameworks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "265eea6c1b358d10f2dd22fd987789a9d115c14d30bf77a9086734ac60659336",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sales-enablement/references/demo-scripts.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "505616ebf73d30fe84a844540727ab8f3aeae29ebcda8c8ace28a18ada003da3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sales-enablement/references/one-pager-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "2197326faff4ede03fb40e332e9c80a4e084d8efd48c74df8720d70817ac5ded",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sales-enablement/references/objection-library.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e0cdfeffc41afbdbe2c014bcd9b3c024318eac9bd23159e871ec796aba29e0b2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sales-enablement/references/cold-call-scripts.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "cc4e3248070804539f8c1de01fd63918d8e40a6ad858dea2a519d50a060e268f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/sales-enablement/references/win-loss-analysis.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "f6f34c503f4cc506a8f24bfea6e75b260e3eff661da206399e162960141f090a",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "revops": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/revops/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1137132113c60d6fa438a059846d1ad56f3e86b38d7927c07f2b7ac8dc41dd61",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/revops/references/lifecycle-definitions.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "bf67eff377248f3d2239e25ec357e4f2e0b978fab7e8a85e818032a396fc7e6f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/revops/references/scoring-models.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "683653208039ffceef2c72b3c070c86744fe1407ac2c27483e8e3ccdbd4262a9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/revops/references/routing-rules.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "9057c207550ff289e84d6b25ca9d38b436c98a517e0aa4f30c2ff8f09f5d8370",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/revops/references/automation-playbooks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "57ab12a9d111cc557fda52fde1f861ccb44667b3449c71cff9059a391a447adf",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/revops/references/pipeline-math.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1554ead55802ab6389a3db964fcad561c189f946b230d1d7dd52e02a07750847",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/revops/references/inbound-routing.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d177d982745142231b9ad1df715817d91cd5198dac52826902843079403105ff",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "cold-email": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "700e1934e183e0963b910b95904ed3d82d8793ea57cd38d9fe821cec95238404",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/deliverability.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "90aabcae015ea6e1b71f6cc3c729163882a63db7a930ee127e5e08d01419605c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/sending-ops.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c9107f52aba685205b54e1fa936e40e4ed29c36b884a70a9e348074c482535fa",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/experiment-design.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "3746424a94ef807755b0115db87ba06dec01572d6a43beebccdcd6532c3eb55b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/readout-and-sample-size.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "370f9cc4712ce8e9eb30a06933297b62c4acdbad554d73bf51023ada81e60c47",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/reply-handling.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d2c3f63986541abe7b281b1042336d554d2d955b2233099bb4f0c6b70bab4285",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/multichannel-cadence.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "dfbe48000227f63ea3139a3ab916e9f0a4720705c3fe426a84a6e4dbb7c862d2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/outbound-plays.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d48f43c90b811b1124f2cd23447854a62196c9fce45248662eaede722542f44f",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/personalization.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "09b93c925e8fcc6ec3fce146898581c6b0ab6d2e01aba97ec64c15a4155d9f67",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/subject-lines.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0e4418e96d51b8bc395b9a80ee7ef1396774f1d86515f9fddbdfc538ef7dec94",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/follow-up-sequences.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "24bdc2366b9cdeb83d9fd5dd8d221e1be46014bb610ca0681848447f818c0aa1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/benchmarks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "5a9561d70357ad0bfe699f34a1b0397c7e1150245ae62445733b3c00ae7a07c8",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/linkedin-outreach.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c95ba4c785bafccfffd98c6d850c20ea674cac1b18fa817d3f4dce23ed159ba5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/cold-email/references/frameworks.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "15f24de52a2be96fc051fa867ce2a626e79a4433a111a894e68e9f4cf1e9fb3b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/prospecting/references/compliance.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ef2f869b4f1d43c0f1eb6cd63b069f7a975b732cfe607ad68378fb5353239556",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cold-email-outreach/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "5a1fb3762e6d723c8a517f628349cbf1115df53052ce65ad6233ede7002be980",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cold-email-outreach/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "271532a927092d12aa300b99bbd556f35e8b94750c0b5923f530d4454f4f4997",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "klaviyo": [
+      {
+        "repo": "claude-marketing",
+        "path": "skills/klaviyo-analyst/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "43b3e1420fc98aec73d027f57139060286edafb6ea89588990097dac570ac70b",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/klaviyo-analyst/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "cc6fa03a4c4758598e49a56fba7c9f9e77ab70655d3faa87b5ed468a5a3d14ed",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/klaviyo-analyst/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "af48f7c555b5c1c937cd9272c68d9f6e224a7e035b0003cfe026ef331c52acc4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/klaviyo-developer/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "5dc170040c4aa75cfaa29c1ad0d35d9ea369ccf8d377581aaff050d3cb4c292c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/klaviyo-developer/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "12451cc5772f75c21ff31024c0648710a06af048b9dc00dcf4bb14edac92c131",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/klaviyo-developer/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "7c3cd72c8704f2b6f220d1a68c8601a10e72c1278687f309264d2b2ad058fa30",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "braze": [
+      {
+        "repo": "claude-marketing",
+        "path": "skills/braze/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "8b8923722178b80a121c013f0f67677ad85fb94afe89338d99d7f45653219eae",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/braze/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "84fc5d7a3e7bcb5a6bfde63d9b301fdd36d5c01d2c5518ef0f2bb6fb2dab2e9d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/braze/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "70e3c181fada819a5b61ecd91a6f14035e77f64dd3429d0b69905d9efd7eb41f",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "ads-strategy": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/audit-guardrails.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "5373841bb69dc8fa16bd3c4effff2a259712a4beaa32d7b9b745f46f1e83daa0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/operating-check.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "dbbbf9e554e61cf24f86850ce68ba52d2cc56531f8b70bf9345a473ffa3a7bdd",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/payback-period.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "77b0f35b65b35cdee53881105a16498e3e4538b657923a176b99a19b807daba1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/b2b-paid-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "21dc1125905f8d985763996afb24a2bf54539330535b7b2b45c052901c5b2006",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/audience-targeting.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "21ed7c99fb1124ca38635d6f313cc2f3ca49a192f390cd55293b7bd5a028e1b1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/platform-setup-checklists.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "de264906dcecb812f8ff57ad71fc05986bf5667708acb42f2769e845403969a5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/wasted-spend-finder/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "e9b612e0eb1415e72f5ed3f526adab74abb0d3941cd1a58941c0eea19dc09a38",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/wasted-spend-finder/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "c6fde13acabc17be6e9624cd4d6ac76053946e839da5c927c9a69655f15f1517",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/wasted-spend-finder/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "a1b632e0c68e2f76ec605b1647c8b9a72fbc7b045da4930a81d81e50cd949960",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/account-structure-review/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "3531a6beee31f2a7297329277e577017bad92f9ed256ff96bc71d27895807469",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/account-structure-review/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "695f989d42c87503e1ba1031fce698efcdd07a9fe954f06afd05514e96f06ff3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/account-structure-review/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "7ccb77685e3466711ccbcdd464db2d0e778192fff9fc3e7a7482e32652d6b399",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cross-platform-audit/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "2b6dd95d7b9af92c4466f6314eb2e788fb3640852bc970742886a612db1651c0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cross-platform-audit/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "75e5f7f4df4ab8479a916ca11e1ce91e786bbdecb3604085ad34bd38c2d71dc9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cross-platform-audit/SCORING.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "bb52a2f5ae17df348d9424025ff23420e4ef6ee6f814143ab5ea6b146850fca9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cross-platform-audit/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "aa38bdb928ec60d5d13ac3d06941fe1588764dae0fa1ba9a04abad6f1b5025f2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-ads/CHECKS.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "baa97c26c012cbd0abe62b36992fe87732511e4d58f41521be84f75a525fa635",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "google-ads": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/google-search-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8055f63b09e4869f3a936debd403ebae6459d8089c9a48a6380a6f750900f07e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/reading-google-ads-data.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e5bb10f5bd81eabaae63c005a9be8c3f70d63df60e192dcd37faf3718ff0fd09",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/google-ads-audit-checklist.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "9fe5765a07c32824a1fec0dc450f23540971a9c84149cf0859f9e1aa85074be3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/rsa-output-spec.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "285fec5c1671c9cc1a4cdfbcf06d8a54a022cbad52693941457d90e1f2c5f503",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-ads/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "a2d13f4ef652d26b2a94503fdc01e43267d3e78471305e37e8372f11da3fa693",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-ads/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "446a153df8fc4259deabf5f99e0633e5bb1cf3fd74c8d999ee6d6be1cd064881",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-ads/CHECKS.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "baa97c26c012cbd0abe62b36992fe87732511e4d58f41521be84f75a525fa635",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-ads/SCORING.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "bb52a2f5ae17df348d9424025ff23420e4ef6ee6f814143ab5ea6b146850fca9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/microsoft-ads/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "eb0cd8075d5518d05a1192a92f126cd6f1f96aeae6cdf67f985ee310d35d40a9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/microsoft-ads/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "8d8bafb69b8812f24f0c8568f59c40c9adc044700be194c165b35d1ee530ccd1",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/microsoft-ads/CHECKS.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "915f6cf0a83d2c622c6a3e15f62e49e0e2d97e758ee357f283ba884972aed2fb",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "meta-ads": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/meta-decision-system.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "130382166cb1caab91cde47824e599cf0e03326be38755798df84e04c7626201",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/meta-andromeda-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "45ffa037024e0540600b4b92587307cc05f9dc2b0923ebca41f7310d7c8fb305",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/facebook-ads/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "d58a24871704999934aac3a832bb3b53967a36a3220745c218813eafe9f1a2a9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/facebook-ads/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "5198a223551a0dd88c17310db7138460c3a559457f46ddb5cc01a3c2b1d7b512",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/facebook-ads/CHECKS.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "c25d8ed8b23a51be9da31f3e143a69e1b2c322dbc451b811ead4469b57d5a2f0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/facebook-ads/SCORING.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "bb52a2f5ae17df348d9424025ff23420e4ef6ee6f814143ab5ea6b146850fca9",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "linkedin-ads": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/linkedin-b2b-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "8f38aadbf24c1a554fbaa47bf2f24bac0c4773fa16f65d34c1c600e5e3d8a6ee",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/abm-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "acb5c89ced4497674d012d015504a5c8e17c619bd2fc1f0191d833a9957eb44a",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/linkedin-ads/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "d0f44b49cd7ad6791b4bb731b288b58e19ef791f07809340c26d38ea4aca8d24",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/linkedin-ads/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "3f6ab283efc89373cfc153d22d475c85ecf40b2084ec79266a83633aa323327e",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "tiktok-ads": [
+      {
+        "repo": "claude-marketing",
+        "path": "skills/tiktok-ads/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "61f23fd344a6bb0b76ea7b7c2a7837e226e2ff65e71d9639e289d2d62f55791c",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/tiktok-ads/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "70a57c023d51d194565553d8da632f9ee779e3f704a34812403a552dbb0409a3",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "ad-creative": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "2225a25c17ed564b1563e22f491d90e6d211e2bca7699bfb710918e3dbf48d14",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/references/platform-specs.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ee8a065aabbda068b88bf5f39e156a74164f18588d80e946993f136278963086",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/references/hook-system.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "2967ecbf32423bbb70ca9587b0af8d257466c852106fe909f6447bbab9a18002",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/references/awareness-headlines.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0f9b2408e402ad03956ff84bf31e5c594371dd3e2974c5390c42af4e3c60ed4d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/references/static-ad-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0f09a356486c906a0d7f1ea87473e1c782b5f6c50ec44dc6756cd719d4de0217",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/references/meta-creative-formats.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "46f6261b368f720f960367f7c164bf9ac23520504331d3b325215d100edccbdf",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/references/short-form-video-specs.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "1aa1cc498e350ed00ec4783b60d2eddee5bc98f25750761f6086742d0758f953",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ad-creative/references/creative-roadmap.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a0be737841d8a73f0cf02094c9ed1e3f7c050e1c6f867794b1fa8b64dbf3b50e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/ad-copy-templates.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "853ab37e23b75aa3355bdbed9a1357948e635dbdf737be5a1a7aa0126d701206",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "analytics-tracking": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/analytics/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/analytics/references/ga4-implementation.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "a5715de092984fc148b1825f1edc7730813452876f991819c219b477ef03ed6d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/analytics/references/gtm-implementation.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "0b161102de710c978cc2ac52c78c79f32e184bc028aa946eba18e777d7a60d64",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/analytics/references/event-library.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "c60e3e145e6b06258570350b614913ed9150143b4494a71396abaef479502b05",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "fb6764a239a857d4ff0bec27a1dbda10910e6037626c39074f1efc5222cc0175",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/references/conversion-moments.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "827baa68c0fd7f5658db959ab0349012a8012c75d0ab3b2da85ea74ec75f13e6",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/references/discrepancies.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "ad85f70371f2aebf2ab7624969a93a759b0dccc6b4ae046f8c7451e81dca2078",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/references/ecommerce-platforms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b7dca043096fa4c9b502c42e1a74ca00231c6c7948d4b8b925c130998f72d36e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/references/audit-playbook.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "d55c2b781e84973bccb1e6f75860de0df8cd5ef1db6ab69a036ddb99d698c0cb",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/references/google-ads.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "5a73495bd6e4404bf8c440cd2d39b458d02f581f5bb63bfd020259b3a4e2b562",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/references/meta.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "984e85c0c043c56297cc3b0649d0dcd37232f05b75a5ce8127a6b3fe03353741",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/conversion-tracking/references/other-platforms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "158f37efe6b569a0d09ae808705182a5718f8dafce90bebffbf406176d90698a",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-tag-manager/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "c17ec9d1270f6297a1cfec1b96f7d5c7df6f6f575eb620eac7c584e245451398",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-tag-manager/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "2fa3496c6304f2dc916895caec797606f4fb1cf7c5f557e64928a9fe6a5145c6",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-analytics/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "98b1b5f84c65af274b80dc32fab8d764325c095d46224168caf46110fc2efe8e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/google-analytics/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "df511151c947a38919aeeec85711229519a65c3a01a5ae50f974b7229c2fabe8",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "utm-attribution": [
+      {
+        "repo": "marketingskills",
+        "path": "skills/attribution/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "b5614362ac19f5ab3594da1ab85c2ded9601fa932f465b84bb423c1d4a3597a0",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/attribution/references/attribution-models.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "503c61bf2f38d54755398fc5b1bb0d190e989c59494b097407652ae65bf474af",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/attribution/references/measurement-paradigms.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "5efca610abaa3a80a31cd6be5e835e4449d54462c5314e97b055b86413dee5b2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/attribution/references/by-business-type.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "224a937e09842dbd7a8e00fb67f060cd1ac50f58f9f576be8d015a7c800c9de4",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/attribution/references/demo-attribution.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "e5d9b9cdb9b8327cdf1ec7c96a5804e953f854844c2447950fb9b731e30d643d",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/analytics/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/utm-attribution-strategy/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "da80f743a0bb4ad00a5c430ed0482b2bd0d4dcec64bd1f5ae013717c08278874",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/utm-attribution-strategy/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "158ff32fd866cd7fd84faed5e8cd50a2720dd34a25221a0e2ab358fbeb113be5",
+        "recorded": "2026-12-22"
+      }
+    ],
+    "reporting": [
+      {
+        "repo": "claude-marketing",
+        "path": "skills/pro-report-builder/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "8693327b56223aaaa362f7be9e4882f2b7a96903a8157c92323b02db87e0f2f5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/pro-report-builder/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "802ef9206ab8c6dc1479a68e3947a96f49063cf0b297333bb85bc5fb7cfed4d9",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/pro-report-builder/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "3719205db9a1dbd56c6d04954323866e2ac72c4a996c67ec9f9996632c84c552",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/html-report-builder/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "4376e60760cc2b600c61df7e1b4e3e3d6fb4376bf847b28873084796224c99cc",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/html-report-builder/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "1ed5263da47bc421afc7967017b442e752456655c03180bfe03136ae5c60a697",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/data-viz-deck/SKILL.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "2c3a87ebaf187861eb25f391f627b7ad42672620ff629be2e2c173d7802f11e5",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/data-viz-deck/REFERENCE.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "987864b80cbb1c6ed1518b5ab21ea7d2a65824862c297990a7b8c6a7088dcc1e",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "claude-marketing",
+        "path": "skills/cross-platform-audit/EXAMPLES.md",
+        "commit": "eda04b5b19f3631df1660345aa24ff49dd709651",
+        "sha256": "aa38bdb928ec60d5d13ac3d06941fe1588764dae0fa1ba9a04abad6f1b5025f2",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/SKILL.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+        "recorded": "2026-12-22"
+      },
+      {
+        "repo": "marketingskills",
+        "path": "skills/ads/references/operating-check.md",
+        "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+        "sha256": "dbbbf9e554e61cf24f86850ce68ba52d2cc56531f8b70bf9345a473ffa3a7bdd",
+        "recorded": "2026-12-22"
+      }
+    ]
+  }
 }

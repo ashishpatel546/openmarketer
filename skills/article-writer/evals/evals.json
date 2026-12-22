@@ -1,0 +1,41 @@
+{
+  "skill_name": "article-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a blog post for the keyword 'how to choose a running shoe' using the brief we made last week.",
+      "expected_output": "Reads keywords.csv for the keyword's row and cluster, finds the newest matching brief in reports/ or runs/, and follows its angle and outline. Reads brand.md and audience.md. Puts the direct answer in the first 100 words, uses secondary keywords in H2s naturally, cites sources for any statistic, and invents no data or anecdotes. Adds title, meta, slug and internal links from keywords.csv target_urls. Saves the article to reports/, updates the keyword status to drafted, and hands off to schema-markup and social-media.",
+      "assertions": [
+        "Reads keywords.csv and the existing brief before writing",
+        "Title about 50–60 characters and meta description about 140–160 characters",
+        "Includes at least 2 internal links drawn from the workspace",
+        "No invented statistics; any number has a named source",
+        "Updates keywords.csv status and writes reports/YYYY-MM-DD-article-*.md",
+        "Mentions schema-markup and social-media as next steps"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our blog hasn't had anything new in months and customers keep asking us the same question: whether they need a permit to build a backyard deck. Can you put something together we can publish?",
+      "expected_output": "Recognises an article request without the words blog post or keyword. Checks keywords.csv for a matching keyword and, if none, proposes a primary keyword in the customers' language and offers content-brief or a light intent check. Uses region.md or profile.md to make the permit answer local, cites official sources, adds a 'check with your local authority' line, and marks unknown local details as [NEED: ...] instead of guessing rules.",
+      "assertions": [
+        "Treats the request as an article without being told",
+        "Grounds permit rules in the client's region and cites official sources",
+        "Does not invent local regulations; marks unknowns",
+        "Produces title, meta and a publish-ready draft in reports/"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Escreva um artigo para o nosso blog sobre 'como abrir MEI' — somos uma contabilidade em Belo Horizonte.",
+      "expected_output": "Replies and writes in Brazilian Portuguese natively. Uses Brazilian facts (MEI rules, Portal do Empreendedor, DAS) with official gov.br sources and dates, avoids inventing limits or fees, and flags the piece for review by the accountant since it is a regulated/financial topic. Slug and headings use the words Brazilians search. CTA fits an accounting firm (talk to an accountant). Saves the article and updates keywords.csv.",
+      "assertions": [
+        "Written in Brazilian Portuguese, not translated from English",
+        "Cites official Brazilian government sources",
+        "Flags the article for expert review before publishing",
+        "No invented figures such as revenue limits without a source",
+        "Writes the article to reports/ and updates keywords.csv"
+      ]
+    }
+  ]
+}

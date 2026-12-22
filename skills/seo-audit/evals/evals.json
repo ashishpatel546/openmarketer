@@ -1,0 +1,42 @@
+{
+  "skill_name": "seo-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Please do a full SEO audit of https://example-saas.com.",
+      "expected_output": "Reads profile.md, region.md, connectors.json and existing findings first. Fetches the home page, robots.txt and sitemaps once, runs a bounded crawl and saves it under reports/YYYY-MM-DD-audit/raw/. Detects the business type, runs the technical, on-page, content, schema, images, AI search, intent and keyword checklists by referring to the specialist skills (in parallel subagents if available, otherwise sequentially). Merges and deduplicates findings, scores only measured categories, and writes the report, action plan and fix kit with a To-confirm list.",
+      "assertions": [
+        "Reads the workspace before asking questions",
+        "Runs or refers to seo-technical, schema-markup, content-quality and ai-search checklists rather than skipping them",
+        "States the crawl coverage and anything not measured",
+        "Leaves search volume and positions blank when no Search Console or paid tool is connected",
+        "Writes reports/YYYY-MM-DD-audit.md and reports/YYYY-MM-DD-audit-plan.md",
+        "Adds deduplicated findings to findings.md and actions with owners to actions.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our organic visits fell about 40% since early November and I have no idea why. Nothing changed on our side as far as I know.",
+      "expected_output": "Recognises a traffic-drop audit without the word audit. Asks for or reads the website, asks for exact dates and recent changes, and asks about Search Console access (google-data). Checks indexing blockers and drift first, lists confirmed Google updates in that window from the Search Status Dashboard and treats any overlap as a hypothesis. Warns not to compare impressions/CTR/position across 2026-04-27. Produces a prioritised fix list rather than a generic checklist.",
+      "assertions": [
+        "Asks for or establishes the dates of the drop and any site changes",
+        "Checks for indexing blockers (noindex, robots.txt, canonicals) before content advice",
+        "Treats a Google update overlap as a hypothesis, not proof",
+        "Suggests connecting Search Console via google-data or a manual export",
+        "Prioritises findings by severity"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Faça uma auditoria de SEO da nossa loja https://exemplo-cosmeticos.com.br. Vendemos só para o Brasil.",
+      "expected_output": "Replies in Portuguese. Uses region.md (Brazil, Portuguese, BRL). Detects e-commerce and runs the ecommerce-seo checklist in addition to the always-on areas. Checks that titles, descriptions and alt text are in Portuguese and that Product/Offer markup uses BRL. Proposed titles in the fix kit CSV are in Portuguese. Never invents prices or ratings in JSON-LD; lists missing facts under To confirm.",
+      "assertions": [
+        "Answers in Portuguese",
+        "Runs the e-commerce checklist because the site is a store",
+        "Uses BRL / Brazilian Portuguese rather than US defaults",
+        "Puts no invented prices or ratings in the fix kit",
+        "Writes the fix kit with a To confirm list"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "sales-enablement",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make me a battle card against our main competitor for the sales team.",
+      "expected_output": "Reads competitors.md. Since the competitor isn't named, asks in one short question which one (may propose the likely one from competitors.md) and doesn't draft until confirmed. Then builds a one-page card: when you meet them, why buyers like them, where they're strong, where we win with evidence, discovery questions, objections, when to walk away, last verified date. Every competitor fact sourced and dated.",
+      "assertions": [
+        "Asks which competitor before drafting",
+        "Includes where the competitor is strong and when to walk away",
+        "Every competitor claim has a source and date",
+        "No invented win rates or customer names",
+        "Writes the card to reports/ and updates competitors.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "A CFO just told my rep that the other vendor is half our price. He has a call in an hour. What does he say?",
+      "expected_output": "Treats it as a live deal objection. States assumptions, names the likely concern (value or scope, not just price), gives a question to tell readings apart ('what's included in their number?'), one response the rep can say as written ending in a question, and only proof that exists. Does not repeat the competitor price claim as fact. Says when not to fight. Suggests logging it.",
+      "assertions": [
+        "Answers the specific deal, not a generic doc",
+        "Gives one response the rep can say verbatim",
+        "Does not treat the buyer's competitor claim as fact",
+        "Does not invent a stat or customer",
+        "Ends the response with a question"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Prepara una presentación de ventas para hospitales en México. Vendemos software de agendamiento de citas.",
+      "expected_output": "Replies in Spanish. Builds a 10-12 slide outline in Mexican Spanish tailored to the hospital buyer (economic vs technical vs champion), with prices in MXN, local proof marked [verify] if none exists, and no invented outcomes. Notes data-protection expectations for health data as a buyer concern. Writes slide headlines, body and speaker notes.",
+      "assertions": [
+        "Replies in Spanish",
+        "Uses MXN and local context",
+        "Follows the problem-to-next-step deck arc",
+        "Marks unverified claims instead of inventing them",
+        "Writes reports/YYYY-MM-DD-deck-*.md"
+      ]
+    }
+  ]
+}

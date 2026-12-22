@@ -1,0 +1,41 @@
+{
+  "skill_name": "reporting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a monthly report for my client for November. Here are the GA4 export and the Google Ads campaign CSV.",
+      "expected_output": "Reads profile.md goals and KPIs, findings.md, actions.md and history.jsonl. Computes KPIs with period comparison, labels sources, does not sum platform conversions, writes a headline sentence, builds a self-contained HTML report with inline SVG charts and no external requests, plus a Markdown twin, and saves a metrics snapshot.",
+      "assertions": [
+        "Reads the workspace before asking questions",
+        "Every number carries its source and period",
+        "HTML is self-contained with no CDN or external fonts",
+        "Produces both HTML and Markdown in reports/",
+        "Saves a snapshot for next month's comparison"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "My boss wants something she can glance at on Monday to see if our ads are OK. Nothing fancy, one page.",
+      "expected_output": "Recognises a weekly ads readout or executive one-pager. Produces one page with 3 KPIs vs target, a table of campaigns with HOLD, FIX, TEST or INVESTIGATE verdicts and reasons, and next steps, without killing anything on one week of data.",
+      "assertions": [
+        "Keeps it to one page",
+        "Uses HOLD, FIX, TEST or INVESTIGATE verdicts",
+        "Shows results against target",
+        "Avoids drastic calls on a single week",
+        "Saves the report to reports/"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're an agency in Amsterdam. Can you produce the Q4 report for our client Bloem & Co with their branding, and put our agency name in the footer? Write it in Dutch.",
+      "expected_output": "Writes in Dutch with Dutch number and date formats and euros. Reads the client's brand.md for colours and logo (or asks once), applies them as tokens with contrast checks, adds 'Prepared by' with the agency name, keeps the file self-contained, and notes data gaps.",
+      "assertions": [
+        "Writes the report in Dutch with euro and Dutch formatting",
+        "Uses colours and logo from brand.md or asks once",
+        "Adds the agency name in the footer",
+        "Keeps the HTML self-contained",
+        "Lists data gaps instead of estimating"
+      ]
+    }
+  ]
+}

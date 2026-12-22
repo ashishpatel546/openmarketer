@@ -1,0 +1,42 @@
+{
+  "skill_name": "keyword-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Do keyword research for my yoga studio's website and group the keywords into topic clusters.",
+      "expected_output": "Reads profile.md, region.md, audience.md and any existing keywords.csv before asking. Expands seeds with free sources (autocomplete, People Also Ask, related searches, forums, competitor pages, Search Console if connected). Classifies intent and buyer stage, labels volume and difficulty as estimated tiers unless measured, clusters by SERP overlap with the 7/4/2 bands, maps clusters to pages and checks cannibalisation. Merges rows into keywords.csv with the contract columns, writes a dated report, and adds findings, actions and a history line.",
+      "assertions": [
+        "Reads the workspace profile before asking questions",
+        "Uses free sources and does not require a paid tool",
+        "Volume and difficulty are est: tiers unless a measured source is named",
+        "Clusters are based on SERP overlap, or labelled unverified if SERPs could not be collected",
+        "keywords.csv uses keyword,intent,language,volume,difficulty,cluster,target_url,status",
+        "Writes reports/YYYY-MM-DD-keywords.md and appends to history.jsonl"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I've written 20 blog posts for my accounting firm and none of them bring any clients. I don't know what people actually look for before they hire an accountant.",
+      "expected_output": "Recognises a keyword research need without the word keyword. Starts from Search Console if connected (queries, quick wins at positions 5-20), then expands with free sources toward decision-stage and commercial intent. Checks whether the existing posts target informational queries only, flags cannibalisation or posts with no clear target, prioritises decision-stage clusters tied to the goal, and proposes which existing pages to improve before writing new ones.",
+      "assertions": [
+        "Treats the request as keyword research",
+        "Uses Search Console data when connected and labels it as measured",
+        "Prioritises commercial and transactional intent for a lead goal",
+        "Maps clusters to existing posts before proposing new pages",
+        "Adds findings and actions to the workspace"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Mi tienda vende repuestos de motos en Guadalajara, México. Necesito saber qué buscan mis clientes en Google.",
+      "expected_output": "Talks to the user in Spanish. Researches in Mexican Spanish (es-MX) with Mexico as the search country, using local phrasing and autocomplete rather than translated English seeds, and includes Spanglish or English part names where customers use them (for example brand and part names). Checks marketplace autocomplete (Mercado Libre) for product terms and local intent ('cerca de mí', Guadalajara, colonias). Stores the language tag per keyword (es-MX, es+en) in keywords.csv and labels volume as estimates without paid data.",
+      "assertions": [
+        "Replies in Spanish",
+        "Uses es-MX searches with Mexico as the location",
+        "Includes Mercado Libre autocomplete or another local marketplace for product terms",
+        "Stores a language tag for every keyword, including mixed tags where relevant",
+        "Does not present invented search volumes"
+      ]
+    }
+  ]
+}

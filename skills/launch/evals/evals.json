@@ -1,0 +1,41 @@
+{
+  "skill_name": "launch",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're launching our AI meeting-notes app in six weeks. Plan the launch, including Product Hunt.",
+      "expected_output": "Reads profile.md, audience.md and history first. Runs the SLC readiness gate, picks owned, rented and borrowed channels sized to the budget, lays out the phases from early access to full launch with dates and owners, includes Product Hunt preparation (no vote trading), the launch-day checklist with support, rollback and approved social proof, and post-launch follow-up. Writes reports/YYYY-MM-DD-launch-<slug>.md and adds dated actions.",
+      "assertions": [
+        "Runs a readiness check before the promotion plan",
+        "Uses owned, rented and borrowed channels",
+        "Includes a launch-day checklist with support and rollback owners",
+        "Does not suggest buying or trading votes",
+        "Adds dated actions to actions.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I'm opening a second branch of my coaching centre in another part of the city in about two months. How do I make sure students actually show up?",
+      "expected_output": "Recognises a local launch without the word launch. Uses the local launch backbone: map listing and regional platforms for the new branch, a coming-soon sign with opt-in, school and parent partnerships, a trial-class offer, flyers in the customers' languages, local press, review asks. Times the opening to the school or exam calendar from region.md (or asks). Sizes to the budget and hours, and turns the timeline into dated actions.",
+      "assertions": [
+        "Uses a local-business launch plan rather than a software one",
+        "Times the opening to school or exam terms, asking if unknown",
+        "Includes a map listing for the new branch",
+        "Includes an opt-in list or follow-up for interested students",
+        "Writes a dated launch report"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Vamos a lanzar nuestra tienda online de café colombiano para clientes en Chile el próximo mes. ¿Qué plan nos recomiendas?",
+      "expected_output": "Replies in Spanish. Plans for Chilean customers: Chilean marketplaces and payment habits, Spanish content for Chile, launch timing checked against Chilean holidays and seasons (asking or using region.md rather than assuming), owned channels (email or WhatsApp opt-in), local creators and press, site launch QA for the new store, prices in CLP, and post-launch follow-up. Notes any import or labelling rules for the owner to confirm.",
+      "assertions": [
+        "Responds in Spanish",
+        "Plans for Chile specifically, not Colombia or the US",
+        "Checks launch timing against local holidays without assuming dates",
+        "Includes site launch QA for the new store",
+        "Uses CLP for prices or offers"
+      ]
+    }
+  ]
+}

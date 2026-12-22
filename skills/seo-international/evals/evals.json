@@ -1,0 +1,41 @@
+{
+  "skill_name": "seo-international",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you audit the hreflang setup on https://example.com? We have /en/, /fr/ and /de/ versions.",
+      "expected_output": "Reads profile.md and region.md. Maps the three versions, validates self-references, return tags, codes, x-default and canonical alignment on a sample of page sets, and checks that HTML and sitemap annotations agree. Reports each broken pair with URLs rather than declaring everything invalid. Checks translations are complete. Writes a dated report with a validation table, plus findings and actions.",
+      "assertions": [
+        "Checks self-referencing and reciprocal hreflang per page set",
+        "Checks canonicals are self-referencing on translated pages",
+        "Validates language and region codes against ISO 639-1 / ISO 3166-1",
+        "Reports broken pairs individually rather than invalidating the whole set",
+        "Writes reports/YYYY-MM-DD-international.md and findings to findings.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "People in Spain keep landing on our Mexican pages from Google, with the wrong prices in pesos. How do we fix that?",
+      "expected_output": "Recognises an hreflang/geotargeting problem without the keyword. Checks whether es-ES and es-MX versions exist with separate URLs, valid hreflang (not es-LA or es-419), return tags, x-default, and that there is no IP-based redirect. Notes that same-language regional pages need real differences (currency, details) or may be consolidated by Google. Gives ready-to-paste tags.",
+      "assertions": [
+        "Uses es-ES and es-MX style codes and rejects es-LA / es-419",
+        "Checks for IP or Accept-Language redirects",
+        "Explains that near-identical same-language pages may be consolidated",
+        "Checks currency and locale formats on each version",
+        "Provides hreflang tags or a sitemap snippet"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Nous lançons notre site en Suisse en allemand, français et italien, en plus de notre site France. Comment structurer les URL et les balises hreflang ?",
+      "expected_output": "Replies in French. Saves the new Swiss markets and languages to region.md. Proposes one URL per language-region (for example /ch-de/, /ch-fr/, /ch-it/ alongside the French site), hreflang codes de-CH, fr-CH, it-CH and fr-FR with x-default, self-canonicals, and a sitemap method. Flags that fr-CH and fr-FR pages need real local differences (CHF prices, Swiss formats such as 1'234.56) or may be treated as duplicates.",
+      "assertions": [
+        "Answers in French",
+        "Uses de-CH, fr-CH, it-CH and fr-FR codes",
+        "Mentions CHF and the Swiss number format",
+        "Recommends self-referencing canonicals for each version",
+        "Saves the new markets/languages to region.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "utm-attribution",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a UTM naming convention for our team. We run Google, Meta, LinkedIn, a newsletter and some influencer posts.",
+      "expected_output": "Builds a lowercase, hyphenated taxonomy with sources and mediums that map to GA4 default channels, patterns for campaign and content, influencer as creator-<name> source with a default-mapped medium or a custom channel, platform macros, no PII, auto-tagging kept on, and a link-builder table and CSV.",
+      "assertions": [
+        "Uses lowercase hyphenated values",
+        "Uses mediums that map to GA4 default channel groups",
+        "Handles influencer links without breaking channel grouping",
+        "Warns against UTMs on internal links and PII",
+        "Saves reports/YYYY-MM-DD-utm-taxonomy.md and a builder CSV"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Meta says it drove 120 sales, Google says 95, but Shopify only shows 150 orders in total. How do I know what's actually working?",
+      "expected_output": "Picks Shopify as the source of truth, refuses to sum platform claims, normalises time zone, currency and windows, explains each source's bias, uses directional agreement, suggests a post-purchase 'how did you hear about us' question and an incrementality test, and delivers an attribution readout with confidence levels.",
+      "assertions": [
+        "Chooses one source of truth for the count",
+        "Does not add platform-reported conversions together",
+        "Explains attribution window differences",
+        "Recommends self-reported attribution or an incrementality test",
+        "Writes reports/YYYY-MM-DD-attribution-readout.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Saya punya bisnis katering di Jakarta. Kebanyakan pelanggan datang dari grup WhatsApp dan rekomendasi teman, tapi di GA4 semuanya muncul sebagai Direct. Bagaimana cara melacaknya?",
+      "expected_output": "Replies in Indonesian. Explains dark social and Direct, proposes UTM-tagged links for WhatsApp broadcasts and status, a custom GA4 Messaging channel group, a 'dari mana Anda tahu kami?' question at order time, and comparing answers monthly. Avoids promising exact attribution.",
+      "assertions": [
+        "Responds in Indonesian",
+        "Explains why WhatsApp traffic appears as Direct",
+        "Proposes UTM-tagged WhatsApp links and a custom channel group",
+        "Adds a self-reported question at order time",
+        "Does not promise exact attribution"
+      ]
+    }
+  ]
+}

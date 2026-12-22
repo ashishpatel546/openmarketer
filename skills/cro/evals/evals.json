@@ -1,0 +1,40 @@
+{
+  "skill_name": "cro",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here's our SaaS landing page: https://example.com/product. About 5,000 visitors a month from Google Ads, but only 1.2% start a free trial. What's wrong with it?",
+      "expected_output": "Reads profile.md first. Identifies the surface (paid-traffic landing page) and goal (free trial). Loads the landing-page checklist, checks the phone-width first screen and message match with the ads. Analyses value proposition, headline, call to action, hierarchy, trust, objections and friction. Labels benchmark comparisons as rough. Gives quick wins, high-impact changes and test ideas, plus 2-3 headline or button alternatives. Writes a dated report, findings and actions.",
+      "assertions": [
+        "Reads profile.md before asking questions",
+        "Checks message match between the ads and the page",
+        "Checks the phone-width first screen",
+        "Output separates quick wins, high-impact changes and test ideas",
+        "Gives 2-3 headline or button alternatives",
+        "Writes reports/YYYY-MM-DD-cro-*.md and adds findings to findings.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Lots of people visit our clinic's website, the analytics say so, but hardly anyone calls or messages us. The phone number is in the footer and there's a contact form.",
+      "expected_output": "Recognises a conversion problem without the word CRO, for a local business whose conversions are calls and WhatsApp messages. Uses the local contact checklist: tap-to-call and WhatsApp buttons on the first phone screen, hours, directions link, reply time, NAP consistency. Recommends tracking call and WhatsApp clicks (pointing to analytics-tracking). Does not edit the site without asking.",
+      "assertions": [
+        "Treats calls and WhatsApp enquiries as the conversions",
+        "Recommends tap-to-call and a WhatsApp button visible on the first phone screen",
+        "Recommends tracking call and WhatsApp clicks",
+        "Asks before editing any site files"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Minha loja online em São Paulo tem muitos abandonos no checkout. Pode analisar https://exemplo-loja.com.br/checkout?",
+      "expected_output": "Replies in Portuguese. Uses the checkout checklist: maps the funnel step by step, checks that delivery cost and total appear early, guest checkout, CEP auto-fill, and Brazilian payment methods (Pix, card instalments/parcelamento, boleto) shown before the last step. Writes copy alternatives in Brazilian Portuguese with BRL formatting. Does not assume US payment habits.",
+      "assertions": [
+        "Responds in Portuguese",
+        "Checks for Pix, instalments and boleto",
+        "Checks that delivery costs are shown before payment",
+        "Copy alternatives are in Brazilian Portuguese with R$ formatting"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "brand-voice",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Extract our brand voice and style from https://example-studio.com and write it up as a brand guide.",
+      "expected_output": "Reads profile.md and any existing brand.md first; offers to import brand-profile.json if present. Fetches home, about and services pages, extracts colours, fonts, the six voice axes with descriptors, imagery and values, marking unknowns rather than guessing and noting low confidence for sparse or JavaScript-rendered pages. Proposes archetype, 3-5 attributes with we-are/we-are-not, a tone matrix, messaging with proof points (gaps marked 'proof needed'), confirms with the user, then writes brand.md and reports/YYYY-MM-DD-brand-voice.md.",
+      "assertions": [
+        "Fetches more than just the home page unless quick mode is asked",
+        "Uses unknown instead of guessing missing values",
+        "Confirms the summary with the user before saving",
+        "Writes brand.md",
+        "Does not invent proof points"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our Instagram sounds fun and jokey but the website reads like a bank, and my two staff reply to customers on WhatsApp however they like. Can you fix this?",
+      "expected_output": "Recognises a voice consistency problem without the keyword. Reads brand.md if it exists, otherwise runs Create or Extract. Samples posts, site pages and WhatsApp replies, scores them per attribute, identifies the outliers, defines one voice with a tone matrix covering Instagram, website, WhatsApp replies and complaints, gives before-and-after rewrites and a short self-check list for staff. Saves brand.md and logs the inconsistency as a finding with actions.",
+      "assertions": [
+        "Asks for or samples real content from each channel",
+        "Includes WhatsApp replies in the tone matrix",
+        "Gives before-and-after rewrites",
+        "Provides a self-check list for staff",
+        "Adds a finding about the inconsistency"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're a family-run optician in Cairo. Customers talk to us in Egyptian Arabic and some in English. We have no website yet. Help me define how we should sound.",
+      "expected_output": "Uses Create mode through a short conversation (no website). Treats Egyptian Arabic as the main customer language and English as second; writes per-language notes covering register, script and right-to-left layout, whether mixing English is normal, and example lines in Arabic. Checks that suggested fonts support Arabic script. Suggests a native-speaker review if unsure. Does not make medical promises in messaging. Saves brand.md.",
+      "assertions": [
+        "Asks short conversation questions instead of requiring a website",
+        "Writes per-language notes for Arabic and English",
+        "Gives example lines in Arabic",
+        "Checks font support for Arabic script",
+        "Avoids unprovable health claims"
+      ]
+    }
+  ]
+}

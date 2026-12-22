@@ -1,0 +1,41 @@
+{
+  "skill_name": "ecommerce-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Do an e-commerce SEO review of our Shopify store example-candles.com, especially product pages and Product schema.",
+      "expected_output": "Reads profile.md. Maps channels, samples 3-5 product pages and scores them with the checklist (title, meta, images, content, links, technical). Validates Product markup (name, image, Offer, price above zero, priceCurrency) and scores completeness, following the crawler-gated rule. Reviews collection pages and filter URLs for index bloat, checks the Merchant Center feed if available, and lists consistency conflicts. Writes reports/YYYY-MM-DD-ecommerce-seo.md with top fixes and logs findings.",
+      "assertions": [
+        "Samples and scores product pages with the weighted checklist",
+        "Checks required Product fields and Offer vs AggregateOffer",
+        "Addresses faceted navigation or collection duplicates",
+        "Hands schema code to schema-markup",
+        "Writes the dated report and logs findings"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We sell kurtis on Meesho and Flipkart and have a small website. Sales on Flipkart dropped and our products don't show up when people search. What should we fix?",
+      "expected_output": "Recognises marketplace listing SEO for an Indian seller. Prioritises Flipkart and Meesho listings over the website. Reviews titles, keyword fields, images, attributes, category, price, delivery and ratings against top sellers, finds terms shoppers use including Hindi and Hinglish, and tells the user to check current seller guidelines rather than quoting unverified limits. Warns against fake or incentivised reviews. Suggests a feed and Product schema for the website as a secondary step.",
+      "assertions": [
+        "Prioritises marketplace listings over the website",
+        "Covers attributes, category, price, delivery and ratings, not only titles",
+        "Includes Hindi or Hinglish search terms",
+        "Says to check current marketplace guidelines",
+        "Does not recommend fake or incentivised reviews"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Toko kami menjual sepatu lari di Shopee dan Tokopedia, dan juga punya website sendiri. Bagaimana supaya produk kami lebih mudah ditemukan?",
+      "expected_output": "Answers in Indonesian. Maps channels (Shopee, Tokopedia, own site, Google). Reviews marketplace listings with Bahasa Indonesia keywords from marketplace autocomplete and competitors, labelled as estimates. For the website, checks product pages, Product schema with IDR currency, category pages for running shoes, and a Merchant Center feed for Indonesia. Checks price and stock consistency across channels and writes the report.",
+      "assertions": [
+        "Responds in Indonesian",
+        "Covers Shopee and Tokopedia listings",
+        "Uses Bahasa Indonesia keywords labelled as estimates",
+        "Checks Product schema and feed for the website",
+        "Checks consistency of price and stock across channels"
+      ]
+    }
+  ]
+}

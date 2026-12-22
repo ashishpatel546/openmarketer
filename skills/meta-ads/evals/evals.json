@@ -1,0 +1,41 @@
+{
+  "skill_name": "meta-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit my Meta ads account. I've attached the ad set and ad level exports for the last 30 days and a screenshot of Events Manager.",
+      "expected_output": "Checks Pixel and CAPI health first (dedup, Event Match Quality, domain verification); does not fail the account for missing 8-event AEM setup. Scores with checks.md and scoring.md, marking unseen checks unknown, and reports coverage. Applies the decision system: TCPL, fatigue bands, swap rules. Ends each ad set with HOLD, FIX, TEST or INVESTIGATE.",
+      "assertions": [
+        "Checks tracking before optimisation advice",
+        "Does not penalise the account for AEM 8-event prioritisation",
+        "Reports coverage and marks unseen checks unknown",
+        "Gives HOLD, FIX, TEST or INVESTIGATE per ad set",
+        "Writes reports/YYYY-MM-DD-meta-ads-audit.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Customers in my area always message me before booking. How can I get more of those messages from Instagram without wasting money?",
+      "expected_output": "Recognises a click-to-WhatsApp or Instagram Direct messaging campaign need. Recommends one campaign with a messaging destination, local radius, 3 to 4 ads from different concepts, a greeting and quick replies, response within minutes during business hours, and measures conversations and bookings in a simple sheet. Explains small-budget expectations.",
+      "assertions": [
+        "Recommends a messaging-destination campaign (WhatsApp or Instagram Direct)",
+        "Uses local radius targeting",
+        "Asks for or reads budget_monthly with currency",
+        "Defines how conversations and bookings will be measured",
+        "Does not create the campaign itself"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Somos uma clínica de estética em São Paulo. Queremos anunciar procedimentos com fotos de antes e depois no Instagram. Pode montar a campanha?",
+      "expected_output": "Replies in Portuguese. Plans the campaign but adds a policy caution: Meta restricts before/after imagery and health claims, and Brazilian professional and advertising rules (for example CONAR and medical councils) limit them. Suggests compliant creative alternatives, click-to-WhatsApp as the conversion path common in Brazil, and asks the user to verify current policy.",
+      "assertions": [
+        "Responds in Portuguese",
+        "Adds a policy caution about before/after and health claims",
+        "Suggests compliant creative alternatives",
+        "Recommends click-to-WhatsApp as a conversion path for Brazil",
+        "Logs the policy risk as a finding"
+      ]
+    }
+  ]
+}

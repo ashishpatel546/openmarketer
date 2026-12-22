@@ -1,0 +1,39 @@
+{
+  "skill_name": "schema-markup",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you check the structured data on https://example-clinic.in and tell me what's wrong?",
+      "expected_output": "Reads profile.md first. Fetches the page, extracts JSON-LD, Microdata and RDFa. Validates required properties and type status. If nothing is found on a JS-rendered shell, says it may be added by JavaScript instead of declaring it missing. Because it is a clinic, flags any Review or AggregateRating for compliance review and does not generate ratings. Writes a dated report and adds findings and actions.",
+      "assertions": [
+        "Reads profile.md before asking questions",
+        "Reports detection limits for JavaScript-rendered pages",
+        "Does not generate Review or AggregateRating for a healthcare business",
+        "Writes reports/YYYY-MM-DD-schema.md and adds findings to findings.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We just opened a bakery in Indiranagar, Bangalore. Our website goes live next week. What should I add so Google shows our hours and location properly?",
+      "expected_output": "Recognises this as a schema request without the word schema. Uses the Bakery LocalBusiness subtype, Indian address format with PIN code, addressCountry IN, +91 phone, opening hours, areaServed. Omits unknown facts and lists them under To confirm instead of placeholders. Gives placement steps for the site's platform.",
+      "assertions": [
+        "Uses Bakery (or the most specific LocalBusiness subtype)",
+        "Uses addressCountry IN and +91 phone format",
+        "No placeholder brackets inside the generated JSON-LD",
+        "Lists missing facts under To confirm",
+        "Explains where to paste the markup"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Add HowTo and FAQ schema to all our blog posts so we get more rich results.",
+      "expected_output": "Explains that HowTo rich results are deprecated and FAQPage no longer shows as a Google rich result, so neither will produce rich results. Recommends Article/BlogPosting with author, and BreadcrumbList, instead. Does not generate HowTo.",
+      "assertions": [
+        "States HowTo is deprecated",
+        "States FAQ rich results no longer show in Google",
+        "Recommends Article or BlogPosting instead",
+        "Does not output HowTo JSON-LD"
+      ]
+    }
+  ]
+}

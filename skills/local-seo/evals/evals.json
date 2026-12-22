@@ -1,0 +1,42 @@
+{
+  "skill_name": "local-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run a local SEO audit for our dental clinic in Austin: example-dental.com, Google Business Profile link attached.",
+      "expected_output": "Reads profile.md first. Classifies as a storefront health business. Scores the Business Profile with the checklist, marking unseen fields as Unknown. Checks reviews against benchmarks and warns against review gating. Compares NAP across site, profile and US directories (Yelp, Healthgrades, Zocdoc), checks location pages and local schema (handing code to schema-markup), finds local pack competitors, and gives a weighted score with top fixes. Writes reports/YYYY-MM-DD-local-seo.md, findings and actions.",
+      "assertions": [
+        "Classifies the business type",
+        "Uses the profile checklist and marks unknowns instead of guessing",
+        "States that review gating is prohibited",
+        "Checks NAP consistency across site, profile and directories",
+        "Uses the weighted score (profile 25, reviews 20, site 20, NAP 15, schema 10, links 10)",
+        "Writes the dated report and logs findings"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We're an AC repair company in Pune. People call our competitors, not us, when they search on their phones. We don't have a shop, we go to customers' homes.",
+      "expected_output": "Recognises a local SEO problem for a service-area business in India. Advises hiding the address and listing areas served on the Business Profile, checks the primary category, reviews routine (asking via WhatsApp with the direct link, no gating), and NAP consistency. Recommends Indian platforms such as JustDial, Sulekha and Urban Company, verified as live and ranking for 'AC repair [area] Pune', asks before creating listings, and suggests local area content in English, Hindi or Marathi as customers search. Explains proximity limits.",
+      "assertions": [
+        "Identifies a service-area business and the address setting",
+        "Recommends Indian directories like JustDial or Sulekha",
+        "Asks before creating or claiming listings",
+        "Covers a review routine without gating or incentives",
+        "Considers Hindi or Marathi searches"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Tenho uma pizzaria em Curitiba e quero aparecer mais no Google Maps e no iFood. O que fazer?",
+      "expected_output": "Answers in Portuguese. Treats it as a storefront restaurant in Brazil. Checks Business Profile category, hours, menu, photos, reviews and replies, Bing and Apple listings, and Brazilian platforms such as iFood and Reclame Aqui (verified as live). Checks NAP consistency, local schema for a restaurant via schema-markup, and the local pack competitors for 'pizzaria [bairro] Curitiba'. Gives top fixes and writes the report.",
+      "assertions": [
+        "Responds in Portuguese",
+        "Includes Brazilian platforms such as iFood or Reclame Aqui",
+        "Checks Business Profile category, hours and menu",
+        "Covers reviews and replying to them",
+        "Writes reports/YYYY-MM-DD-local-seo.md"
+      ]
+    }
+  ]
+}

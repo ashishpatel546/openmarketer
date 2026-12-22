@@ -1,0 +1,38 @@
+{
+  "skill_name": "ab-testing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our A/B test on the pricing page finished. Control: 412 sign-ups from 15,200 visitors. Variant: 478 from 15,100. Is the variant really better? Can we ship it?",
+      "expected_output": "Computes rates 2.71% and 3.17%, relative lift about +17%, Z about 2.35, p about 0.019, and a 95% confidence interval of roughly +3% to +31% relative. Explains in plain words without calling the p-value the probability that the variant is better. Asks or checks whether the sample size was planned and guardrails held. Recommends shipping if guardrails are fine, noting the low end of the interval. Writes the results report.",
+      "assertions": [
+        "Reports p close to 0.02 and a confidence interval",
+        "Does not describe the p-value as the probability the variant wins",
+        "Checks guardrail metrics or planned sample size",
+        "Writes reports/YYYY-MM-DD-ab-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "My tuition centre website gets maybe 500 visitors a month. I want to try two different headlines and see which brings more enquiries. How should I do it?",
+      "expected_output": "Recognises a test-design request from a low-traffic site. Calculates that a classic A/B test would take many months even for a large effect and says so plainly. Recommends the low-traffic path: ship clear fixes, test a big swing, measure clicks to call or WhatsApp as a proxy, pool pages, careful before/after comparison over equal periods, and quick qualitative checks with real parents or students. Labels any before/after as evidence, not proof.",
+      "assertions": [
+        "Estimates duration and says a standard test is not feasible at this traffic",
+        "Suggests a proxy metric such as call or WhatsApp clicks",
+        "Suggests qualitative research or a careful before/after comparison",
+        "Labels before/after comparisons as not proof"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We run a Dutch webshop (about 40,000 visitors a month, 2.5% conversion). We want to test showing iDEAL first at checkout instead of cards. Kun je een testplan maken? Het is nu december.",
+      "expected_output": "Writes the plan (in Dutch or English as the user prefers, asking if unclear). Calculates sample size and duration from the 2.5% baseline and a stated minimum effect. Warns that December (Sinterklaas, Christmas, end-of-year sales) distorts results and suggests starting after the holiday period or analysing it separately. Defines primary metric (checkout completion), guardrails (average order value, payment failures), full-week duration and a pre-launch checklist.",
+      "assertions": [
+        "Calculates sample size and duration from the given baseline and traffic",
+        "Flags the December holiday period as a confound",
+        "Defines a primary metric and at least one guardrail",
+        "Runs the test in whole weeks"
+      ]
+    }
+  ]
+}

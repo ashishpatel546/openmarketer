@@ -1,0 +1,41 @@
+{
+  "skill_name": "analytics-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Set up GA4 and conversion tracking for our website. We use WordPress with Contact Form 7 and run Google Ads.",
+      "expected_output": "Inspects the page source first, asks whether anything already sends conversions server-side, plans GA4 key events (form submitted, call clicked), finds Contact Form 7's success signal (wpcf7mailsent) rather than the button click, gives GTM Custom Event trigger and Google Ads conversion tag steps with a Conversion Linker, Primary and count One, consent defaults, and a verification checklist.",
+      "assertions": [
+        "Looks at existing tags before asking questions",
+        "Fires on confirmed submission, not the button click",
+        "Uses GA4 key events terminology",
+        "Includes verification steps with expected results",
+        "Writes reports/YYYY-MM-DD-tracking-plan.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Google Ads says we got 48 leads last month but GA4 says 31 and our inbox had 26. Which one is lying?",
+      "expected_output": "Recognises a discrepancy audit. Applies verdict rules: 10 to 30% gaps between GA4 and Google Ads are normal; checks counting (Every vs One), duplicate senders, attempts vs confirmed success, date basis and time zone, before concluding. Labels evidence as observed, reported or inferred and proposes the smallest fix.",
+      "assertions": [
+        "Explains that some gap between GA4 and Google Ads is normal",
+        "Checks for double counting and Every vs One",
+        "Aligns date basis and time zone before comparing",
+        "Labels evidence as observed, reported or inferred",
+        "Proposes a fix and asks before changing anything"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We sell online to customers in Germany and France. Do we need cookie consent for our Google and Meta tags, and how do we set it up?",
+      "expected_output": "Explains GDPR and ePrivacy opt-in for non-essential tags, Consent Mode v2 with the four parameters and denied defaults for the EEA, UK and Switzerland, basic vs advanced mode trade-offs, a certified CMP, gating the Meta Pixel on consent, and checking gcs values. States clearly that it is not legal advice.",
+      "assertions": [
+        "Explains Consent Mode v2 with all four parameters",
+        "Sets denied defaults for EEA visitors before measurement tags",
+        "Notes that Meta Pixel needs its own consent gating",
+        "States that this is not legal advice",
+        "Adds a critical finding if consent is missing"
+      ]
+    }
+  ]
+}

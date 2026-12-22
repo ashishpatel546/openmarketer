@@ -1,0 +1,41 @@
+{
+  "skill_name": "marketing-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a 12-month marketing plan for our B2B invoicing SaaS. We're seed-funded, two founders do marketing, about $3K a month for tools and ads, and we close a Series A in Q3.",
+      "expected_output": "Reads profile.md, findings, actions, keywords and competitors first. Creates runs/<run-id>/state.json and research.md, asks only the missing intake topics. Picks the full 13-section shape. Scores the 17-section rubric marked 'scored from materials'. Tags every move with its AARRR stage and the OpenMarketer skill that runs it. Holds the larger paid layer until the Series A tier and names what it unlocks. Uses Method 1 or 2 for budget and lists CAC as an open decision if unknown. Drafts section by section with approval, then compiles reports/YYYY-MM-DD-marketing-plan.md and adds roadmap moves to actions.md.",
+      "assertions": [
+        "Keeps plan state in runs/<run-id>/state.json, not in ~/marketing-plans",
+        "Uses the full 13-section shape",
+        "Does not assume Series A paid budget before the round closes",
+        "Every 90-day roadmap row has an owner",
+        "Writes reports/YYYY-MM-DD-marketing-plan.md and adds actions to actions.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I run a small physiotherapy clinic and I'm doing all the marketing myself after hours, maybe 3 hours a week. Things are slow and I don't know what to focus on for the next few months.",
+      "expected_output": "Recognises a planning request without the word 'plan'. Reads profile.md (business type, hours, budget, regions). Picks the compact 7-section shape and the resource tiers, applies the hours rule so recurring moves fit 3 h/week, scores the 8-row short rubric, prioritises map listing, reviews and enquiry handling, flags that health advertising and testimonial rules vary by country. Ends with 3-5 'this week' actions under two hours each and adds them to actions.md.",
+      "assertions": [
+        "Chooses the compact shape and says why",
+        "Shows that weekly recurring hours fit within 3 hours",
+        "Includes 3-5 this-week actions, each under two hours",
+        "Flags medical advertising or testimonial restrictions for the owner's check",
+        "Saves state so the plan can be resumed"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Necesito un plan de marketing para mi cafetería en Guadalajara, México. Presupuesto: 4,000 MXN al mes. Quiero más clientes entre semana.",
+      "expected_output": "Replies in Spanish. Keeps the budget in MXN without converting to dollars. Reads region.md for local seasons and holidays (or asks for the 3-5 moments that matter, such as Día de Muertos or the December holidays, and confirms dates locally). Uses the compact shape, focuses on weekday acquisition and repeat visits, plans content in Spanish, sizes paid moves to Tier A, and writes the plan to reports/ with this-week actions.",
+      "assertions": [
+        "Responds in Spanish",
+        "Keeps amounts in MXN",
+        "Puts local seasonal moments in the calendar or asks for them",
+        "Targets weekday traffic specifically",
+        "Writes the plan to reports/YYYY-MM-DD-marketing-plan.md"
+      ]
+    }
+  ]
+}

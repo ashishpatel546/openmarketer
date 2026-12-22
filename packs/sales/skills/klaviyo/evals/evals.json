@@ -1,0 +1,41 @@
+{
+  "skill_name": "klaviyo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit my Klaviyo account and tell me what to fix first. I've connected the Klaviyo MCP.",
+      "expected_output": "Checks the connection is read-only (or asks to use ?read-only=true). Runs the MCP audit sequence: account, metrics, flows and flow reports, campaigns, segments, lists, catalog, events. Applies the four-phase audit, compares flows with the essential checklist, flags config issues (Smart Sending on abandoned cart, missing exclusions, segment-entry triggers), and ranks three-tier recommendations with impact estimated from the account's own baseline. No writes.",
+      "assertions": [
+        "Uses read-only access for the audit",
+        "Compares flows to the essential flows checklist",
+        "Gives Finding / Recommendation / Implementation spec per issue",
+        "Labels impact estimates as estimates based on account data",
+        "Writes reports/YYYY-MM-DD-klaviyo-audit.md and findings"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our developer sends order data to Klaviyo but marketing can't build a segment of people who bought from a product category. Why?",
+      "expected_output": "Diagnoses the nested-property limitation without the user naming it: Items[].Category is nested, so segments and splits can't see it. Recommends flattening to top-level ItemCategories / Categories on Placed Order or syncing purchased_categories to the profile, with a code example, a pinned revision header and unique_id. Gives the diagnosis checklist.",
+      "assertions": [
+        "Identifies nested properties as the cause",
+        "Recommends flattening or syncing to the profile",
+        "Provides an example payload",
+        "Keeps API keys out of code and workspace",
+        "Adds a developer action to actions.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Hum UK aur India dono mein Klaviyo se SMS bhejna chahte hain abandoned cart ke liye. Kya dhyan rakhna hai?",
+      "expected_output": "Replies in the user's language. Covers the abandoned-cart flow timing with Smart Sending off, then country rules: check Klaviyo's supported SMS countries; UK consent under PECR/UK GDPR; India TRAI rules with DLT sender and template registration and DND preferences; quiet hours in local time; opt-out keywords. Says it is not legal advice.",
+      "assertions": [
+        "Answers in the user's language",
+        "Says to check Klaviyo's supported SMS countries",
+        "Mentions India DLT registration",
+        "Mentions UK consent requirement",
+        "Includes a not-legal-advice note"
+      ]
+    }
+  ]
+}

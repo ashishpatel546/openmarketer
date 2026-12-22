@@ -1,0 +1,41 @@
+{
+  "skill_name": "google-data",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Help me connect Google Search Console and PageSpeed so you can use real data.",
+      "expected_output": "Reads connectors.json first. Explains the levels, then walks through the set-up one step at a time: a Cloud project, enabling the APIs, a restricted API key stored in an environment variable, and OAuth sign-in or a service account added to the Search Console property. Never asks for the key or private key in chat. Tests each source with a small call and records status, auth type and the environment variable name or property in connectors.json, without secrets.",
+      "assertions": [
+        "Never asks the user to paste a key, token or private key into the chat",
+        "Recommends restricting the API key to PageSpeed and CrUX",
+        "Explains adding the account or client_email as a user on the Search Console property",
+        "Records status in connectors.json with no secrets",
+        "Mentions the no-set-up export option (Level 0)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Which searches actually bring people to my website, and which of my pages are almost on page one?",
+      "expected_output": "Recognises a Search Console request. Uses the connection if set up, otherwise offers a Search Console export. Pulls query and page data for the last 28 days or 3 months, reports totals from a dimensionless query, lists queries at positions 4-10 / 8-20 with high impressions as quick wins, notes the data lag and the 2025-05-13 to 2026-04-27 impressions caveat if relevant, and adds real queries to keywords.csv without inventing search volume.",
+      "assertions": [
+        "States the date range and data freshness",
+        "Lists striking-distance queries with impressions and position",
+        "Does not sum query rows as site totals",
+        "Does not invent search volume",
+        "Adds queries to keywords.csv and writes a dated report"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Notre trafic organique dans GA4 a baissé depuis qu'on a mis la nouvelle bannière cookies, mais Search Console montre les mêmes clics. Tu peux vérifier ?",
+      "expected_output": "Replies in French. Uses region.md (France, EU). Compares Search Console clicks with GA4 organic sessions for the same dates and country (FRA in Search Console). Reads the DMA / Consent Mode v2 reference and explains that denied-by-default consent makes GA4 counts conservative while Search Console clicks are unaffected, so the drop is likely measurement, not rankings. Suggests checking the consent configuration rather than SEO changes.",
+      "assertions": [
+        "Answers in French",
+        "Filters Search Console by country using the alpha-3 code FRA",
+        "Explains Consent Mode v2 effects on GA4 counts",
+        "Distinguishes a measurement drop from a ranking drop",
+        "Records the analysis in reports/ and history.jsonl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "competitors",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Profile our competitors: https://competitor-one.example and https://competitor-two.example. We sell scheduling software.",
+      "expected_output": "Reads profile.md and the existing competitors.md first. Runs a deep profile for the two named competitors: positioning headline, pricing with an 'as of' date, features, reviews, channels. Labels facts Observed, Inferred or Not found; writes 'not listed (as of date)' instead of 'doesn't have'; marks SEO metrics unavailable if no tool is connected. Builds a landscape summary, updates competitors.md in the documented format, writes a dated report and adds findings and actions.",
+      "assertions": [
+        "Labels findings as observed, inferred or not found",
+        "Puts a check date on prices and other volatile facts",
+        "Does not estimate SEO metrics without a connected tool",
+        "Updates competitors.md",
+        "Writes reports/YYYY-MM-DD-competitors.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "There's a new salon two streets away and since it opened we're losing walk-ins. What are they doing that we aren't?",
+      "expected_output": "Recognises a competitor teardown without the keyword. Asks for the salon's name if unknown. Checks its map listing (rating, review count and velocity, photos, posts), regional platforms, social accounts, offers and opening dates, and active ads in the Meta Ad Library. Builds a gap table against the user's salon and mines its low reviews for weaknesses. Does not make fake bookings. Ends with ranked plays naming the skill for each and one play to start this week; updates competitors.md and findings.",
+      "assertions": [
+        "Asks for or identifies the specific competitor rather than guessing for public use",
+        "Checks map listing and review velocity",
+        "Produces a gap table against the user's business",
+        "Does not make fake enquiries or bookings",
+        "Ends with one play to start this week"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Quiero una página comparativa 'Nosotros vs Competidor X' para nuestra tienda online de cosméticos en Madrid. Competidor X es https://competidor-x.example.",
+      "expected_output": "Replies in Spanish and writes the page in Spanish for customers in Spain. Profiles Competidor X with dated facts first. Uses the You vs Competitor format: TL;DR, comparison by category beyond checkmarks, who each is best for (honest about the competitor's strengths), prices in EUR with an 'as of' date. Flags that comparative advertising in the EU must be objective and verifiable and suggests the owner check it (not legal advice). Does not promise FAQ rich results.",
+      "assertions": [
+        "Responds and writes the page in Spanish",
+        "States who the competitor is best for, honestly",
+        "Puts an 'as of' date on prices in EUR",
+        "Flags EU comparative advertising rules for the owner's check",
+        "Does not claim a competitor lacks a feature without evidence"
+      ]
+    }
+  ]
+}

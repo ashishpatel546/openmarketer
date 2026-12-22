@@ -1,0 +1,42 @@
+{
+  "skill_name": "copywriting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write homepage copy for our accounting software for small agencies. Main differentiator: invoices go out automatically when a project is marked done, and late payers get polite reminders on their own. We have 1,200 paying customers.",
+      "expected_output": "Reads profile.md, brand.md and audience.md before asking anything. States the diagnosis (A: blank brief). Builds the hero with the discomfort-vision-path spine and tests the headline with 'Now you can…'. Drafts headline, subhead, CTA and sections with 2–3 headline and CTA alternatives. Uses the 1,200 customer count as given and invents no other numbers, testimonials or ratings; marks missing proof as [NEED: ...]. Runs the AI-tells self-check. Saves the copy to reports/ and adds actions for missing proof.",
+      "assertions": [
+        "Reads brand.md and audience.md before writing",
+        "States a one-line diagnosis (A, B or C)",
+        "Gives 2–3 headline alternatives with reasons",
+        "No invented statistics or testimonials; gaps marked [NEED: ...]",
+        "No 'It's not X, it's Y' or 'No X, no Y, no Z' patterns",
+        "Writes reports/YYYY-MM-DD-copy-home.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "People land on our clinic's page from Google and then just leave. The page says 'We are a leading multi-speciality healthcare provider committed to excellence.' What should it say instead?",
+      "expected_output": "Treats this as a copy problem without the word copywriting. Diagnoses A (generic company-speak). Rewrites the hero around what a patient searching on Google needs (which treatments, where, how to book) using audience.md wording. Removes 'leading' and 'excellence' unless proof exists, and explains why. Flags healthcare claims for the owner's compliance check and adds no ratings or outcome claims. Suggests cro if the page structure is also a problem.",
+      "assertions": [
+        "Identifies the original line as generic and fails the swap test",
+        "New headline names concrete services or outcomes, not 'leading' or 'excellence'",
+        "Flags healthcare claims for compliance review without giving legal advice",
+        "Does not invent patient numbers, ratings or results",
+        "CTA is a specific action such as booking an appointment"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Necesito el texto para la landing page de mi panadería en Monterrey. Vendemos pan dulce artesanal y hacemos pedidos para fiestas por WhatsApp.",
+      "expected_output": "Replies in Spanish. Writes the landing page natively in Mexican Spanish (not translated from English), with local references and MXN where prices appear. The primary CTA opens a WhatsApp chat (a wa.me link only if the number is known; otherwise it asks for it or leaves a clear note for the owner instead of inventing one). Asks only for missing facts such as delivery area, prices and order lead time. Saves any new voice or language facts to brand.md.",
+      "assertions": [
+        "Talks to the user in Spanish",
+        "Copy is written in Mexican Spanish, culturally adapted rather than translated",
+        "Primary CTA is a WhatsApp order action with no invented phone number",
+        "No invented reviews or sales numbers",
+        "Saves language or voice decisions to brand.md"
+      ]
+    }
+  ]
+}

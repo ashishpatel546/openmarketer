@@ -1,0 +1,41 @@
+{
+  "skill_name": "seo-drift",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Take an SEO baseline of https://example.com and our main service pages before we deploy the new theme tomorrow.",
+      "expected_output": "Reads profile.md and keywords.csv to pick the key pages, confirms the URL list, fetches each once, extracts status, title, description, canonical, robots (meta and header), H1-H3, JSON-LD, Open Graph and hashes, optionally PageSpeed data, and saves one JSON file per URL under snapshots/drift/<url-slug>/ using normalised URLs. Tells the user to run compare after the deploy.",
+      "assertions": [
+        "Saves baselines under snapshots/drift/ in the workspace",
+        "Normalises URLs (removes UTM parameters, sorts query, strips trailing slash)",
+        "Captures canonical, robots, title, H1 and JSON-LD",
+        "Stores null speed values rather than inventing them when speed is skipped",
+        "Appends a line to history.jsonl"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Since the developer pushed changes on Friday our service pages have been vanishing from Google. Can you see what's different from before?",
+      "expected_output": "Recognises a compare request. If a baseline exists, fetches the current state and applies the 17 rules; finds critical changes such as a noindex added or canonicals changed, shows before/after values, asks whether each was intentional, and logs unintended ones as critical findings with developer actions. If no baseline exists, says so, offers a baseline now and points to seo-technical / seo-audit for diagnosis.",
+      "assertions": [
+        "Loads the latest baseline or states that none exists",
+        "Flags noindex added and canonical changes as critical",
+        "Shows before and after values side by side",
+        "Asks whether changes were intentional",
+        "Writes reports/YYYY-MM-DD-drift.md and adds findings for unintended changes"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "先月取ったベースラインと比べて、https://example.co.jp のトップページとカテゴリページで何が変わったか教えてください。",
+      "expected_output": "Replies in Japanese. Compares current pages with last month's baselines, reports Japanese titles and headings exactly as captured (no translation in the before/after values), applies the rules, and notes that a content hash change alone is informational. Writes the report and history line.",
+      "assertions": [
+        "Answers in Japanese",
+        "Keeps before/after values in the page's original language",
+        "Treats a content hash change alone as info, not critical",
+        "Saves the compare file next to the baseline",
+        "Appends a line to history.jsonl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "prospecting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build me a list of 25 prospects for our HR software. We sell to 50-200 person tech companies in Germany and the Netherlands.",
+      "expected_output": "Reads profile.md and audience.md first. Picks the SaaS branch, defines the ICP with a pass/fail checklist, asks which tools the user already has and defaults to free sources. Loads compliance.md and flags that Germany requires prior consent for cold email, so German leads are for LinkedIn or phone, not cold email; Dutch leads need a documented legitimate-interest basis and a note on where the data came from. Sources 2-3x candidates without scraping LinkedIn, scores Hot/Warm/Cold/Skip with source URLs, and writes a CSV report and suppression ledger.",
+      "assertions": [
+        "Reads profile.md before asking questions",
+        "Flags Germany's prior-consent rule for cold email",
+        "Does not scrape LinkedIn or depend on a paid data tool",
+        "Every lead has a source URL and confidence level",
+        "Writes reports/YYYY-MM-DD-prospects-*.csv and updates findings or actions"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We launched an invoice tool two weeks ago and have zero customers. Where do I even find people who would want this?",
+      "expected_output": "Recognises the demand-signal branch without the word prospecting. Writes a product brief, searches recent public posts (forums, Reddit, reviews, GitHub issues) for explicit demand, pain, workaround, switching and timing signals, scores 0-100 on demand fit, and ships an evidence report with a verdict, shortlist, repeated pains and a 7-day manual outreach plan. Excludes personal-distress contexts and never sends anything.",
+      "assertions": [
+        "Uses the demand-signal branch",
+        "Every shortlisted prospect links to a dated public signal",
+        "Labels results as potential customers based on public signals",
+        "Drafts openers but does not send or DM",
+        "Includes a 7-day manual outreach plan and limits"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Mumbai mein dental clinics ki list chahiye jinki website nahi hai, hum website banate hain. 15 leads do.",
+      "expected_output": "Replies in Hinglish/Hindi as the user wrote. Uses the Local SMB branch: Google Maps browsed by hand plus exact-name web searches, classifies website status (no site, social only, weak, has site), checks the business is active, records phone and source. Applies India rules: DPDP Act consent focus, TRAI/DLT rules and the NCPR (DND) register for calls and SMS, published business channels only. No bulk extraction from Maps. Outputs the local table with Best first outreach targets.",
+      "assertions": [
+        "Answers in the user's language",
+        "Classifies website status after an exact-name search",
+        "Mentions DPDP Act and TRAI/NCPR rules for calling or messaging",
+        "Does not bulk-extract Google Maps data",
+        "Outputs a local lead table with top 3 targets"
+      ]
+    }
+  ]
+}

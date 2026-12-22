@@ -1,0 +1,41 @@
+{
+  "skill_name": "braze",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit our Braze workspace. 2 million users, we only really use email and some push.",
+      "expected_output": "Asks what can be shared (Canvas list, exports, event/attribute list) or API access with limited permissions. Runs the 10-step audit: inventory vs essential Canvases, channel reachability vs use, segments, data schema, personalization, performance, deliverability, frequency, integrations. Ranks recommendations by impact and effort with numbers from the workspace, not invented.",
+      "assertions": [
+        "Maps existing Canvases to the essential set",
+        "Shows reachable vs used per channel",
+        "Ranks recommendations by impact and effort",
+        "Does not invent performance figures",
+        "Writes reports/YYYY-MM-DD-braze-audit.md and findings"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Only 28% of our iPhone users allow notifications and we can't reach most of them. How do we get more?",
+      "expected_output": "Recognises a push opt-in problem without naming Braze features up front. Recommends an in-app primer after a value moment, iOS provisional authorization, contextual re-prompts, and measuring opt-in by platform, built as an onboarding Canvas with Action Paths. Benchmarks only from a cited source.",
+      "assertions": [
+        "Recommends a pre-permission primer after a value moment",
+        "Mentions provisional authorization",
+        "Designs it as a Canvas with branching",
+        "Does not cite an unsourced industry median as fact",
+        "Adds actions to actions.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Wir ziehen von Klaviyo zu Braze um, Nutzer in Deutschland und Österreich. Bitte einen Migrationsplan.",
+      "expected_output": "Replies in German. Builds the migration plan: data model and event mapping, Canvases in draft, IP warming by engagement tier, parallel run without duplicate sends, transactional cutover first, rollback criteria. Notes EU data residency (EU instance), GDPR consent and deletion handling, and that German/Austrian email marketing needs prior consent so only consented subscribers migrate into marketing sends.",
+      "assertions": [
+        "Replies in German",
+        "Includes event mapping and parallel-run rules",
+        "Mentions EU instance or data residency",
+        "Keeps only consented users in marketing sends",
+        "Writes reports/YYYY-MM-DD-braze-migration.md"
+      ]
+    }
+  ]
+}

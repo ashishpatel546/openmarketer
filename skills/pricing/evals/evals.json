@@ -1,0 +1,39 @@
+{
+  "skill_name": "pricing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Help me design pricing tiers for our invoicing SaaS. We charge a flat $15/month now, competitors go from free to $40/month.",
+      "expected_output": "Reads profile.md and competitors.md first. Frames value between the next-best alternative and perceived value. Picks a value metric (for example invoices or clients) and model, designs three tiers with a recommended middle plan, decides free plan versus trial, and suggests research or a new-customer test to validate. Includes pricing-page recommendations and a rollout plan for existing customers. Writes the report.",
+      "assertions": [
+        "Reads profile.md before asking questions",
+        "Recommends a value metric and explains why",
+        "Proposes tiers with a recommended plan",
+        "Includes a rollout or grandfathering plan for existing customers",
+        "Writes reports/YYYY-MM-DD-pricing.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I've been running my home-cleaning service for three years and I'm fully booked most weeks. I haven't changed my rates since I started. Am I doing something wrong?",
+      "expected_output": "Recognises an underpricing question without the word pricing. Identifies full bookings and unchanged rates as signs to raise prices. Suggests packages (basic, deep clean, deep clean plus add-ons), a published rate card, off-peak pricing, testing new rates on new customers first, and giving regulars notice with a reason. Uses the local currency from the profile.",
+      "assertions": [
+        "Identifies being fully booked as a sign of underpricing",
+        "Suggests packages or a rate card for a service business",
+        "Suggests testing new prices on new customers first",
+        "Recommends notice for existing customers"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're launching our booking app for yoga studios in Spain. Should we show prices with or without VAT, and what price points make sense?",
+      "expected_output": "Explains that B2B prices are commonly shown excluding VAT if clearly labelled, while consumer prices must include VAT, and asks or determines who the buyer is (studios are businesses). Uses EUR with Spanish formatting (decimal comma), suggests price points such as €29/€49 per month, notes SEPA Direct Debit and cards for payment, and mentions the EU rule on reference prices for announced discounts. Labels it general guidance, not legal advice.",
+      "assertions": [
+        "Distinguishes B2B and consumer VAT display",
+        "Uses EUR with local formatting",
+        "Mentions SEPA or another local payment method",
+        "Says this is not legal advice"
+      ]
+    }
+  ]
+}

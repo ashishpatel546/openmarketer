@@ -1,0 +1,42 @@
+{
+  "skill_name": "backlinks",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Analyse the backlinks for example-invoicing.com and give me a link building plan for our pricing page. Here's our Search Console Links export.",
+      "expected_output": "Reads profile.md and competitors.md. Checks the pricing page is indexed and matches intent before recommending links. Analyses the Search Console export (referring domains, top linked pages, anchors), labels sources and dates, gives a health score only if 4+ of 7 factors are measured (else INSUFFICIENT DATA). Runs a page-level gap vs competitors, picks tactics starting with unlinked mentions, partner pages and broken links, drafts outreach for approval, states the paid-link rule once, and writes the report, findings and actions.",
+      "assertions": [
+        "Checks whether links are the real bottleneck for the target page",
+        "Uses the Search Console export and records sources",
+        "Applies the 4-of-7 rule or reports INSUFFICIENT DATA",
+        "Starts with low-effort tactics such as unlinked mentions and partner pages",
+        "Drafts outreach without sending it",
+        "Writes reports/YYYY-MM-DD-backlinks.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Someone offered me 50 high-authority links for $200. Our competitor ranks above us for 'payroll software small business'. Should I buy them?",
+      "expected_output": "Explains Google's link spam policy once: paid followed links are outside policy, likely ignored or, for obvious patterns, a manual action; sponsored or nofollow paid placements are fine. Flags the cheap bulk package as high risk (likely networks). Checks whether links are the bottleneck by comparing the ranking page vs the competitor's page, and proposes safer tactics (unlinked mentions, partner pages, best-of list inclusion). Does not promise ranking gains.",
+      "assertions": [
+        "States the paid-link rule once without moralising",
+        "Flags the bulk cheap package as risky",
+        "Checks whether links are the real gap at page level",
+        "Offers safer alternative tactics",
+        "Does not promise a ranking lift"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Wir sind eine kleine Softwarefirma in München. Wie bekommen wir mehr gute Backlinks, auch aus deutschen Verzeichnissen?",
+      "expected_output": "Answers in German. Reads the profile. Checks link data from free sources (Search Console, Bing Webmaster). Recommends German and European directories that fit (e.g. Gelbe Seiten, Das Örtliche, EU-Business, relevant software directories), verified as live, with free tiers and user approval before submitting, and verifying the actual anchor after. Suggests German-language outreach to partners, customers and 'beste X' lists, with drafts for approval. Writes the report.",
+      "assertions": [
+        "Responds in German",
+        "Recommends German or European directories and asks to verify they are live",
+        "Requires user approval before submitting or sending outreach",
+        "Mentions checking the actual link and rel after listing",
+        "Uses free backlink data sources first"
+      ]
+    }
+  ]
+}

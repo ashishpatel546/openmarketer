@@ -1,0 +1,40 @@
+{
+  "skill_name": "copy-editing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Please edit this landing page copy: 'We are extremely excited to announce our revolutionary, cutting-edge platform that will totally transform how businesses optimize their workflows! Trusted by thousands. Sign up now!!'",
+      "expected_output": "Reads brand.md and audience.md first. States mode A. Runs the seven sweeps, removes intensifiers, buzzwords and exclamation marks, and replaces vague claims with concrete ones or [NEED: ...] markers. Flags 'Trusted by thousands' as unproven and asks for the real number. Replaces 'Sign up now' with a specific CTA. Gives a reason for each change and saves a report.",
+      "assertions": [
+        "States the edit mode",
+        "Removes 'revolutionary', 'cutting-edge' and the exclamation marks",
+        "Does not invent a customer count; marks it [NEED: ...]",
+        "Each change has a one-line reason",
+        "Writes reports/YYYY-MM-DD-copy-edit-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Just this one line feels off, can you fix it? 'Our solution empowers teams to seamlessly streamline collaboration.' Everything else on the page is fine.",
+      "expected_output": "Recognises a point edit (mode C) and skips the full sweeps. Returns only the rewritten line with a short reason and possibly one alternative, rewritten from what the product actually does (asking for the fact if it's unknown). Does not touch or comment at length on the rest of the page.",
+      "assertions": [
+        "Identifies mode C (point edit)",
+        "Returns only the changed line, not a rewritten page",
+        "Removes 'empowers', 'seamlessly' and 'streamline'",
+        "Does not run or report the seven sweeps"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Kannst du den Text auf unserer Über-uns-Seite überarbeiten? Wir sind eine Schreinerei in Freiburg. Der Text klingt steif und irgendwie übersetzt: 'Wir sind ein führender Anbieter von Holzlösungen mit Leidenschaft für Exzellenz.'",
+      "expected_output": "Replies in German and edits in German, not via English. Identifies stiff, translated-sounding phrasing ('führender Anbieter', 'Leidenschaft für Exzellenz') and rewrites it in natural German with concrete facts about the workshop, asking for any missing facts (founding year, what they build, the region served) instead of inventing them. Checks the formal or informal address (Sie/du) against brand.md and asks if it isn't set. Since this is an edit rather than a review, it writes no findings unless asked for an audit.",
+      "assertions": [
+        "Talks to the user in German and edits natively in German",
+        "Flags 'führender Anbieter' as an unsupported claim",
+        "Asks for or uses real facts; invents no founding year or customer numbers",
+        "Checks Sie or du against brand.md and saves the choice",
+        "Explains each change briefly"
+      ]
+    }
+  ]
+}

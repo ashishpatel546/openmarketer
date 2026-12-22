@@ -1,0 +1,40 @@
+{
+  "skill_name": "influencer-marketing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Find influencers for our protein snack brand and tell me what we should pay them. Budget is $5,000 for a first campaign in the US.",
+      "expected_output": "Reads profile.md and audience.md. Recommends a mix weighted to micro and nano creators, explains how to find and vet them (audience fit, engagement against their own baseline, fake-follower and brand-safety checks), gives rough rate ranges as negotiation anchors, and splits the budget. Covers usage rights, FTC disclosure, a brief that doesn't script creators, and tracking with unique codes and UTMs before launch. Saves the plan to reports/.",
+      "assertions": [
+        "Prioritises audience fit over follower count",
+        "Gives rate ranges as anchors, not fixed prices",
+        "Requires FTC-compliant disclosure in the agreement",
+        "Sets up promo codes or UTMs before content goes live",
+        "Writes reports/YYYY-MM-DD-influencer-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We paid a food blogger to post about our new café last month. Lots of likes but I'm not sure anyone came in because of it. Was it worth it?",
+      "expected_output": "Recognises an influencer measurement problem. Explains why likes and reach don't answer the question, checks whether a code, link or survey existed, estimates what can still be learned (redemptions, branded search, asking customers), and sets up proper tracking for next time. Checks the post carried a clear paid disclosure and logs gaps as findings.",
+      "assertions": [
+        "Does not judge success by likes or reach",
+        "Asks what tracking existed and proposes codes, links and a 'how did you hear' question",
+        "Checks the post was disclosed as paid",
+        "Adds findings and actions"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Queremos trabajar con influencers en Colombia y México para lanzar nuestra app de finanzas personales.",
+      "expected_output": "Replies in Spanish. Recommends creators who speak to each country's audience in local Spanish, on the platforms popular there. Flags that finance is a regulated category, so claims must be modest and reviewed, and requires clear paid disclosure in Spanish (for example 'publicidad' or 'patrocinado') under local rules, pointing to checking each country's regulator. Outreach and brief written in Spanish. Tracks installs per creator.",
+      "assertions": [
+        "Talks to the user in Spanish",
+        "Treats Colombia and Mexico as separate audiences",
+        "Flags finance as a regulated category needing claim review",
+        "Requires disclosure in Spanish and points to local rules without legal advice",
+        "Tracking per creator (codes or links) for installs"
+      ]
+    }
+  ]
+}

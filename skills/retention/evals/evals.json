@@ -1,0 +1,40 @@
+{
+  "skill_name": "retention",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our SaaS has 6% monthly churn. Cancel happens instantly in settings with no questions. Help us reduce churn.",
+      "expected_output": "Reads profile.md first. Computes what 6% monthly means annually and asks or checks the voluntary versus involuntary split. Designs a cancel flow: one-question exit survey, one offer per reason, visible 'continue cancelling', confirmation and post-cancel path. Recommends dunning and retries for failed payments. Notes easy-cancellation rules as general guidance. Writes the report, findings, actions and a snapshot.",
+      "assertions": [
+        "Separates voluntary and involuntary churn",
+        "Designs an exit survey with offers matched to reasons",
+        "Keeps a visible path to complete cancellation",
+        "Includes failed-payment recovery",
+        "Writes reports/YYYY-MM-DD-retention.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "My salon used to see the same faces every month, but lately lots of regulars just don't come back and I don't know why.",
+      "expected_output": "Recognises a repeat-customer retention problem for a local business without the keyword. Suggests measuring repeat rate and the usual visit gap from bookings or a simple sheet, contacting regulars after twice their usual gap (with consent), asking why, a loyalty card with a head start, rebooking before they leave and a next-day follow-up message. Does not propose SaaS cancel flows.",
+      "assertions": [
+        "Measures repeat rate or the usual visit gap",
+        "Suggests a personal message to lapsed regulars with consent",
+        "Suggests at least one repeat lever (loyalty card, rebooking, prepaid pack)",
+        "Does not apply SaaS-only tactics such as cancel flows"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Wir verkaufen ein Kaffee-Abo in Deutschland. Viele Kunden kündigen nach 3 Monaten, und einige Lastschriften platzen. Was sollen wir tun?",
+      "expected_output": "Replies in German. Splits voluntary churn (around month 3) from failed SEPA direct debits. Designs a cancel flow that stays compliant with the German cancellation button requirement (§ 312k BGB) and never hides cancellation, offering a pause or a smaller box. Plans recovery for returned SEPA debits with a payment link and notes the 8-week refund right. Labels legal points as general guidance.",
+      "assertions": [
+        "Responds in German",
+        "Mentions the cancellation button requirement or easy cancellation in Germany",
+        "Handles failed SEPA direct debits with a recovery step",
+        "Offers a pause or smaller plan as a save option",
+        "Says the legal points are not legal advice"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "revops",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Help me define MQL and SQL and set up lead scoring in HubSpot. We sell a $20K/year SaaS, 60-day cycle, about 400 leads a month.",
+      "expected_output": "Reads profile.md. Defines lifecycle stages with entry/exit criteria and owners, an MQL requiring fit and engagement, SLA (contact within 4 business hours, accept/reject in 48), a scoring model with fit, engagement and negative points, built from won/lost deals and tested on a holdout. Gives HubSpot workflow recipes and asks before changing the live CRM.",
+      "assertions": [
+        "MQL requires both fit and engagement",
+        "Includes negative scoring",
+        "Sets an MQL-to-SQL SLA with recycling",
+        "Validates the threshold on historical won/lost data",
+        "Writes a revops report and actions"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our sales team says marketing's leads are junk and half of them never get a call back. What should we fix?",
+      "expected_output": "Recognises a RevOps problem without the keywords: misaligned definitions, no SLA, routing gaps. Asks for a CRM export. Proposes a joint MQL definition, rejection reason codes, a routing rule with a fallback owner, speed-to-lead alerts and escalation, and a dashboard of stage conversion by cohort. Logs findings.",
+      "assertions": [
+        "Identifies missing shared definitions and SLA",
+        "Proposes routing with a fallback owner",
+        "Recommends measuring by cohort, not period ratios",
+        "Asks for data before claiming rates",
+        "Adds findings and actions to the workspace"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We need ₹6 crore new revenue next year. Average deal is ₹4 lakh, win rate 20%. How much pipeline and how many leads do we need?",
+      "expected_output": "Uses INR and Indian number units. Plans backward: 150 wins, 750 opportunities, pipeline ₹30 crore (5x coverage = 1 ÷ 0.20), then asks for SQL, MQL and lead conversion rates from matured cohorts before computing leads, or shows the chain with clearly labelled assumptions. Shifts by cycle length and splits by segment if deal sizes differ.",
+      "assertions": [
+        "Computes 150 wins and 750 opportunities",
+        "States coverage needed is 1 ÷ win rate (5x)",
+        "Keeps amounts in INR (lakh/crore)",
+        "Labels any assumed conversion rate as an assumption",
+        "Writes the pipeline-math table to reports/"
+      ]
+    }
+  ]
+}

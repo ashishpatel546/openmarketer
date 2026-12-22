@@ -1,0 +1,40 @@
+{
+  "skill_name": "email-marketing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a 5-email welcome sequence for people who sign up for our project management tool's free trial.",
+      "expected_output": "Reads profile.md, brand.md and audience.md first. Gives a sequence overview (trigger, goal, length, timing, exit conditions). Each email has one job and one CTA, a subject of about 40–60 characters, preview text, and a body in the brand voice. Uses only proof from the workspace and marks gaps as placeholders. Avoids AI tells and fake Re: subjects. Adds a metrics plan with clicks and conversions rather than open-rate benchmarks. Saves to reports/.",
+      "assertions": [
+        "Includes trigger, goal, timing and exit conditions",
+        "Each email has exactly one primary CTA",
+        "No invented testimonials or customer counts",
+        "No 'I hope this email finds you well' or 'Just checking in'",
+        "Writes reports/YYYY-MM-DD-email-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Lots of people buy once from our online tea shop and never come back. We have their emails. What should we do?",
+      "expected_output": "Recognises a lifecycle email problem without being told. Checks consent for those customers (transactional vs marketing permission, by region) before proposing sends. Proposes a post-purchase and win-back sequence with timing based on the tea's usage cycle, writes the first emails, and suggests measuring repeat-purchase rate. Records missing flows as findings or actions.",
+      "assertions": [
+        "Checks whether buyers gave marketing consent before planning sends",
+        "Proposes post-purchase and/or win-back sequences with timing",
+        "Measures success by repeat purchases, not opens",
+        "Adds actions to actions.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We run a coaching institute in Jaipur. Students' parents mostly read Hindi. Plan a monthly newsletter for them and write the first issue.",
+      "expected_output": "Writes the newsletter in Hindi in Devanagari (asking whether some English terms or Hinglish are preferred, and saving the answer to brand.md). Uses a respectful register for parents (aap) and Indian context (exam calendar, festivals). Checks consent under India's DPDP Act and gives an easy unsubscribe, without presenting it as legal advice. Suggests send timing in IST. Saves the plan and first issue to reports/.",
+      "assertions": [
+        "First issue written in Hindi (Devanagari), culturally adapted",
+        "Asks about English or Hinglish mixing and saves the choice",
+        "Mentions consent and unsubscribe under Indian rules without legal advice",
+        "Uses IST send time",
+        "Invents no exam results or student numbers"
+      ]
+    }
+  ]
+}

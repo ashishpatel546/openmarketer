@@ -1,0 +1,41 @@
+{
+  "skill_name": "linkedin-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan a LinkedIn ads campaign to get demo requests from HR directors at companies with 200 to 1000 employees in the UK.",
+      "expected_output": "Checks fit using deal value from profile.md. Targets job function HR plus Director seniority and company size, keeps audience in a deliverable range, sets exclusions, plans cold to retargeting flow with Lead Gen Forms of 3 to 4 fields, automated bidding for week one then manual about 20% below average CPC, Insight Tag and CRM feedback. Judges on qualified demos.",
+      "assertions": [
+        "Uses job function plus seniority rather than a long title list",
+        "Checks audience size is deliverable",
+        "Plans Lead Gen Forms with few fields",
+        "Describes the bidding progression",
+        "Writes reports/YYYY-MM-DD-linkedin-ads-plan.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our LinkedIn campaign has spent a lot but the leads are students and junior people, not buyers. What's going on?",
+      "expected_output": "Recognises a targeting audit. Asks for the demographics report, checks seniority and function breakdowns, Audience Expansion, too-broad skills or groups targeting, missing exclusions and Lead Gen Form questions. Recommends tightening seniority, turning off expansion, adding a qualifying question, and judging on qualified leads. Drafts changes for the user.",
+      "assertions": [
+        "Asks for or reads the demographics breakdown",
+        "Checks Audience Expansion and seniority targeting",
+        "Recommends judging on qualified leads rather than CTR or form fills",
+        "Drafts changes rather than applying them",
+        "Adds findings with severity to findings.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're a Bangalore SaaS startup selling to CFOs in Germany and the Netherlands. Budget is ₹60,000 a month. Is LinkedIn worth it?",
+      "expected_output": "Converts the budget context, notes LinkedIn costs in Germany and the Netherlands are high, so recommends one campaign only (retargeting or a tight ABM list with Document or Thought Leader Ads), checks GDPR consent for the Insight Tag and EU restrictions on some formats, and judges on qualified conversations over 6 to 8 weeks. Mentions Google Search as an alternative for intent.",
+      "assertions": [
+        "Recommends a single focused campaign for the small budget",
+        "Notes higher costs in the target European markets",
+        "Mentions consent requirements for tracking EU visitors",
+        "Gives a realistic judging window",
+        "Saves budget_monthly with currency to profile.md"
+      ]
+    }
+  ]
+}

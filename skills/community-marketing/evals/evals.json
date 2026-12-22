@@ -1,0 +1,40 @@
+{
+  "skill_name": "community-marketing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We want to start a community for users of our design plugin. Should it be Discord or Slack, and how do we launch it?",
+      "expected_output": "Reads profile.md and audience.md. Defines the member identity and value, picks a model (likely founder-led moving to education or product-development), compares Discord and Slack for this audience and recommends one with reasons. Gives a launch plan: 20–50 hand-picked founding members, guidelines, seeded posts, a weekly core action, and health metrics. Saves a strategy doc to reports/.",
+      "assertions": [
+        "Defines member identity and value before tactics",
+        "Recommends one platform with reasons tied to the audience",
+        "Launch plan starts with hand-recruited founding members",
+        "Includes health metrics such as new-member post rate",
+        "Writes reports/YYYY-MM-DD-community-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We have a customer group with 600 people but only the same three or four people ever say anything. The rest are silent. How do we fix it?",
+      "expected_output": "Recognises a community health problem. Diagnoses where members drop off, proposes a new-member journey, rituals, recognition of member wins and power-user roles, and sets weekly metrics. Records the problems as findings with actions.",
+      "assertions": [
+        "Identifies the concentration of activity as a warning sign",
+        "Proposes onboarding and recurring rituals",
+        "Proposes measurable weekly metrics",
+        "Adds findings and actions to the workspace"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Wir sind ein Fahrradladen in Utrecht, aber viele unserer Kunden sprechen Englisch oder Niederländisch. Wir wollen eine Community für Radfahrer aufbauen.",
+      "expected_output": "Replies in German. Recommends a platform people in the Netherlands use (for example a WhatsApp Community with announcement and topic groups, or Facebook Groups/Strava clubs where relevant) and sets a language norm for Dutch and English members, possibly separate groups. Stresses consent before adding anyone under GDPR, without legal advice. Proposes local rituals (group rides, repair evenings) and metrics.",
+      "assertions": [
+        "Talks to the user in German",
+        "Handles the Dutch and English language mix explicitly",
+        "Requires consent before adding members, citing GDPR without legal advice",
+        "Suggests local, offline-linked rituals",
+        "Saves the plan to reports/"
+      ]
+    }
+  ]
+}

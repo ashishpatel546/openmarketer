@@ -1,0 +1,41 @@
+{
+  "skill_name": "ads-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell project management software to agencies. Can you audit our paid ads? I've attached the Google Ads and Meta campaign exports for the last 90 days.",
+      "expected_output": "Reads profile.md (budget_monthly, goal) first. Loads audit guardrails: every check is pass, fail, unknown or N/A with evidence coverage. Checks tracking first. Produces a budget-weighted cross-platform view, flags attribution overlap instead of summing Google 30-day and Meta 7-day conversions, treats a 3x CPA campaign as a review flag, and drafts changes with rollback without touching the accounts.",
+      "assertions": [
+        "Reads profile.md before asking questions",
+        "Reports evidence coverage and marks missing data as unknown, not failing",
+        "Does not add Google and Meta conversions into one total",
+        "Treats high CPA as a review flag, not an automatic pause",
+        "Writes reports/YYYY-MM-DD-ads-audit.md and adds findings and actions"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I run a small physiotherapy clinic in Lyon. A friend says I'm wasting money if I don't advertise online. I can spare maybe 300 euros a month. Where do I even start?",
+      "expected_output": "Recognises a channel and budget planning request. Saves budget_monthly as 300 EUR. Chooses one platform and one campaign: Google Search with call and location assets around Lyon (or Meta call/WhatsApp ads if search demand is thin), explains realistic results and a 4 to 8 week judging window. Adds a caution note for health advertising and French/EU consent. Recommends call tracking and the Google Business Profile first.",
+      "assertions": [
+        "Recommends a single platform and a single campaign for the small budget",
+        "Includes the local path with call and location assets",
+        "States realistic expectations rather than promising results",
+        "Adds a health-category policy caution",
+        "Does not create or change any ad account itself"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Tenemos una tienda online de ropa en Ciudad de México y gastamos 40,000 MXN al mes entre Meta y Google. ¿Estamos desperdiciando dinero?",
+      "expected_output": "Answers in Spanish. Runs the wasted-spend workflow: threshold equals average CPA times multiplier, minimum clicks, theme categories adapted to Mexican Spanish (gratis, empleo, segunda mano), placements and audiences on Meta, false positives. Asks for search term and placement exports if missing instead of inventing negatives. Gives savings as estimates with confidence levels and draft CSVs for the user to upload.",
+      "assertions": [
+        "Responds in Spanish and uses MXN",
+        "Uses the CPA-multiplier threshold with minimum clicks",
+        "Does not invent negative keywords without a search terms report",
+        "Labels savings as estimates with confidence levels",
+        "Outputs draft exclusion CSVs in reports/ for the user to apply"
+      ]
+    }
+  ]
+}

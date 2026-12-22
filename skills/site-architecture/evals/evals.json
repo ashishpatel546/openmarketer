@@ -1,0 +1,41 @@
+{
+  "skill_name": "site-architecture",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan the site architecture for our new SaaS website: page hierarchy, URLs and navigation.",
+      "expected_output": "Reads profile.md, audience.md and keywords.csv before asking only the missing questions. Starts from the SaaS template but adapts it. Produces an ASCII tree with URLs, a Mermaid sitemap, a URL map table, a header with 4-7 items and a CTA, footer columns, breadcrumbs and an internal-linking plan with hubs and spokes. Writes the report and adds planned pages to keywords.csv.",
+      "assertions": [
+        "Gives an ASCII tree with URLs at each node",
+        "Includes a Mermaid diagram",
+        "Keeps important pages within 3 clicks",
+        "Header navigation has 4-7 items with the CTA rightmost",
+        "Writes reports/YYYY-MM-DD-site-architecture.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We're moving our shop from WooCommerce to Shopify next month and the product URLs will all change. How do we avoid losing our Google traffic?",
+      "expected_output": "Recognises a migration-architecture request. Crawls or asks for the current URL list, pulls the top pages from Search Console if available, explains that Shopify's URL patterns differ, builds a one-to-one 301 redirect map (never all to the home page), lists what the import does not carry (metadata, redirects, structured data), and gives before/at/after launch checks. Writes a redirect-map CSV and suggests a seo-drift baseline before launch.",
+      "assertions": [
+        "Builds a one-to-one redirect map rather than redirecting everything to the home page",
+        "Writes reports/YYYY-MM-DD-redirect-map.csv with old_url,new_url columns",
+        "Lists metadata, redirects and structured data as things to rebuild",
+        "Includes post-launch monitoring for 404s",
+        "Suggests a baseline before launch (seo-drift)"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I run a cleaning company in Dubai and Abu Dhabi. Customers speak Arabic and English. What pages and menu should the new website have?",
+      "expected_output": "Uses region.md (UAE; Arabic and English). Uses the small business / local template, a page per service, location pages only for the two cities with real service and unique content, and a locale folder per language (for example /en/ and /ar/) mirroring the same tree, handing hreflang and right-to-left details to seo-international. Puts a call or WhatsApp CTA in the header if region.md indicates it. Writes the report and actions.",
+      "assertions": [
+        "Proposes one folder per language mirroring the same structure",
+        "Refers hreflang to seo-international",
+        "Creates location pages only for real service areas",
+        "Keeps the structure flat (1-2 levels) for a small local business",
+        "Does not assume a US audience or English only"
+      ]
+    }
+  ]
+}

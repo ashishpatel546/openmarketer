@@ -1,0 +1,41 @@
+{
+  "skill_name": "google-ads",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Set up a Google Ads campaign for my plumbing business in Manchester. Budget is £600 a month.",
+      "expected_output": "Reads profile.md and saves budget_monthly 600 GBP. Plans one Search campaign with tight Manchester targeting by presence, exact and phrase keywords, starter negatives, call and location assets, ad schedule, and Maximize Clicks with a cap or manual CPC until conversions build. Notes that new Call-only campaigns are no longer available and uses call assets. Requires call conversion tracking. RSAs follow the RSA output spec limits.",
+      "assertions": [
+        "Plans a single Search campaign suited to the budget",
+        "Uses call and location assets for a local business",
+        "Bids by conversion volume rather than starting on Target CPA",
+        "RSA headlines within 30 characters and descriptions within 90",
+        "Writes reports/YYYY-MM-DD-google-ads-plan.md with draft keywords and negatives"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We're paying almost 3 dollars a click and most of the clicks seem to come from people looking for jobs at our company. Here's the export.",
+      "expected_output": "Recognises a search-terms and negatives audit. Reads the search terms report, states disclosed vs total clicks, computes break-even conversion rate before calling spend wasted, proposes job and career negatives with match types, checks location and network settings, and drafts changes with rollback for the user to apply. Does not apply changes.",
+      "assertions": [
+        "Works from the provided search terms report",
+        "States that search terms are a sample (disclosed vs total clicks)",
+        "Proposes job and career themed negatives with match types",
+        "Drafts changes for the user rather than applying them",
+        "Adds a high-severity finding to findings.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Ek coaching institute hai Jaipur mein. Google Ads chalana hai, budget ₹10,000 mahina. Hindi mein bhi log search karte hain.",
+      "expected_output": "Replies in Hinglish. Saves budget_monthly 10000 INR. Plans one Search campaign around Jaipur with English, Hindi and Hinglish keywords (for example 'coaching near me', 'coaching kendra'), call assets and lead form tracking, and warns against guaranteed-result claims (education policy caution). Explains realistic lead volume for the budget.",
+      "assertions": [
+        "Responds in Hinglish or Hindi as the user wrote",
+        "Uses INR and keeps to one campaign for the budget",
+        "Includes Hindi or Hinglish keyword ideas",
+        "Warns against guaranteed-result claims in ads",
+        "Does not launch or edit the account"
+      ]
+    }
+  ]
+}

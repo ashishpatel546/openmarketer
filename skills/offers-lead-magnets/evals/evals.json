@@ -1,0 +1,39 @@
+{
+  "skill_name": "offers-lead-magnets",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Help me improve my offer. I sell a 6-week online bookkeeping course for freelancers at $497. Sales are slow.",
+      "expected_output": "Reads profile.md first. Writes the current offer down, scores the four value-equation levers and audits the six parts. Picks the lowest lever and drafts one change (for example named proof, a conditional guarantee, a real cohort date, instalments). Projects a modest, multiplied lift and suggests confirming it. Avoids fake scarcity and inflated bonus values. Writes the report, findings and actions.",
+      "assertions": [
+        "Scores the value equation levers",
+        "Audits the six offer components",
+        "Uses only real scarcity (no fake timers or invented seat counts)",
+        "Gives an honest, modest lift estimate rather than a multiple",
+        "Writes reports/YYYY-MM-DD-offer-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "People visit our pest control website, read the blog, then leave. We get almost no contact details from them. What could we give people so they leave their number?",
+      "expected_output": "Recognises a lead-magnet request without the keyword. Suggests a specific, quick lead magnet for a local service (seasonal pest checklist, free inspection with a named scope, WhatsApp price list) matched to blog topics as content upgrades. Asks for the minimum contact detail suited to follow-up (phone or WhatsApp) with consent. Plans the thank-you step and the follow-up, pointing to sms-whatsapp or email-marketing.",
+      "assertions": [
+        "Proposes a specific lead magnet suited to a local service business",
+        "Recommends asking for the minimum contact detail, with consent",
+        "Links lead magnets to existing blog content (content upgrades)",
+        "Plans the follow-up or thank-you next step"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Tengo una tienda de muebles en Guadalajara. Quiero una oferta fuerte para el Buen Fin. ¿Qué me recomiendas?",
+      "expected_output": "Replies in Spanish. Builds a Buen Fin offer in MXN with local price conventions and payment structure (meses sin intereses, OXXO or SPEI). Uses honest urgency tied to the real Buen Fin dates and real stock. Notes that discounts must show real prior prices and clear conditions (PROFECO), as general guidance, not legal advice.",
+      "assertions": [
+        "Responds in Spanish",
+        "Uses MXN and mentions meses sin intereses or another local payment option",
+        "Urgency is tied to the real Buen Fin dates or real stock",
+        "Flags price-display or promotion rules as something to confirm, not legal advice"
+      ]
+    }
+  ]
+}

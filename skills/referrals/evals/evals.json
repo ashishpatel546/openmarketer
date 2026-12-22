@@ -1,0 +1,39 @@
+{
+  "skill_name": "referrals",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design a referral program for our project-management SaaS. $40/month per team, about 70% gross margin, customers stay around 18 months on average.",
+      "expected_output": "Reads profile.md first. Checks viral potential (collaboration tool, natural loops such as invites). Designs the loop: trigger after a milestone, personal link, double-sided product credit. Sizes the reward from a stated target acquisition cost minus other costs, showing the maths and assumptions. Adds fraud rules, terms, tracking, launch checklist and metrics including referral rate and cost per referred customer. Writes the report and actions.",
+      "assertions": [
+        "Checks product-embedded virality before rewards",
+        "Shows the reward-budget calculation with labelled assumptions",
+        "Times the reward after the referred customer pays or activates",
+        "Includes fraud prevention rules",
+        "Writes reports/YYYY-MM-DD-referrals-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Most of our new customers at the bakery come because someone told them about us, but we never know who. Can we get more of that?",
+      "expected_output": "Recognises a referral programme for a local, offline business without the keyword. Suggests asking 'who referred you?', a simple log, referral cards or a WhatsApp share message, and a small double-sided reward such as a free pastry on the next visit. Asks at the moment of a good experience. Keeps tracking free (a sheet) and avoids rewards for reviews.",
+      "assertions": [
+        "Proposes an offline mechanism (referral card, code or WhatsApp message)",
+        "Proposes a free way to track referrals such as asking and logging",
+        "Suggests a reward suited to a small shop",
+        "Does not suggest rewarding customers for reviews"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Mera Pune mein ek salon hai. Diwali se pehle refer-a-friend offer chalana hai WhatsApp pe. Kaise karein?",
+      "expected_output": "Replies in Hinglish or Hindi as the user writes. Designs a double-sided offer in INR tied to Diwali bookings with real dates, a pre-written WhatsApp message the customer forwards themselves, codes or a counter log for tracking. Notes consent before messaging referred friends, WhatsApp Business opt-in rules, and no rewards for Google reviews, as general guidance.",
+      "assertions": [
+        "Responds in the user's language (Hindi or Hinglish)",
+        "Uses INR and real Diwali-period dates for the offer",
+        "Has the customer forward the message rather than the salon messaging friends without consent",
+        "Mentions not rewarding reviews or the need for opt-in"
+      ]
+    }
+  ]
+}

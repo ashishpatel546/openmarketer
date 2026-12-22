@@ -1,0 +1,39 @@
+{
+  "skill_name": "social-media",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write me three LinkedIn posts about why our HR software cut onboarding time for our customers. We're a B2B SaaS in Austin.",
+      "expected_output": "Reads profile.md, brand.md, audience.md first. Writes three LinkedIn posts with strong first-line hooks under about 210 characters, written as paragraphs (not broetry), using only facts from the workspace and marking missing proof as [NEED: ...]. No contrast reveals, em dashes, emoji bullets or engagement bait. Links go in comments or are noted. Saves posts to reports/.",
+      "assertions": [
+        "Each post's hook fits before LinkedIn's 'see more' cut-off",
+        "No 'It's not X, it's Y', em dashes or 'Agree?' closers",
+        "No invented customer results; gaps marked [NEED: ...]",
+        "Writes reports/YYYY-MM-DD-social-*.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We opened a bakery six months ago and our Instagram has 200 followers. Posting every day isn't getting us any customers. What are we doing wrong?",
+      "expected_output": "Recognises a social strategy and review problem. Checks the region for the right platforms, reviews the content mix (likely too promotional or not local), proposes 3–4 pillars with a sustainable cadence, a daily engagement routine with local accounts, and metrics tied to visits or orders rather than followers. Writes a few example posts. Records review problems as findings with actions.",
+      "assertions": [
+        "Recommends platforms based on the client's region",
+        "Proposes content pillars with a realistic cadence",
+        "Measures success by enquiries or orders, not follower count",
+        "Adds findings and actions for the problems found"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We sell organic skincare in India, mostly to women in tier-2 cities. Plan our social media and write the first week's posts. Should we be on TikTok?",
+      "expected_output": "States that TikTok is banned in India and recommends Instagram Reels, YouTube Shorts, WhatsApp and possibly ShareChat or Moj for regional-language audiences. Asks or reads which languages customers use, and writes captions in those languages (offering Hinglish if relevant) with Indian cultural context. Gives pillars and a week of posts, avoiding unproven skincare claims. Saves platform choices to region.md.",
+      "assertions": [
+        "Says TikTok is not available in India",
+        "Recommends Instagram Reels and YouTube Shorts (and regional apps where relevant)",
+        "Captions in the customers' languages, culturally adapted",
+        "No unsupported skincare or health claims",
+        "Saves platform choice to region.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "seo-technical",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run a technical SEO check on https://example-store.com: robots, sitemap, canonicals, speed, the lot.",
+      "expected_output": "Reads profile.md and connectors.json first. Fetches robots.txt, discovers sitemaps from robots.txt and the common paths before calling one missing, samples URLs per template, checks canonicals, redirects, HTTPS and headers, mobile parity and JavaScript rendering. Gets Core Web Vitals from PageSpeed Insights (mobile first), labels lab vs field data, and marks anything it could not check as not measured. Writes a dated report and adds findings and actions with owners.",
+      "assertions": [
+        "Checks robots.txt Sitemap lines and common sitemap paths before reporting a sitemap missing",
+        "Uses INP, never FID, and rates LCP/INP/CLS against 2.5 s / 200 ms / 0.1",
+        "Labels Lighthouse results as lab data when no field data exists",
+        "Reports unmeasured categories as 'not measured', not as a score",
+        "Writes reports/YYYY-MM-DD-technical.md and adds findings to findings.md with severities"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We moved our website to a new theme two weeks ago and since then hardly any of our pages show up on Google. The home page is there but the service pages are gone.",
+      "expected_output": "Recognises an indexing problem without the word 'technical'. Checks for a leftover noindex or Disallow from staging, canonicals pointing to the home page, broken redirects from old URLs, 404s on sub-pages (a broken permalink or rewrite setting), and whether content is only rendered by JavaScript. Asks about Search Console access or suggests google-data for URL Inspection. Prioritises any indexing blocker as critical and gives the platform-specific fix.",
+      "assertions": [
+        "Checks meta robots/X-Robots-Tag noindex and robots.txt Disallow",
+        "Checks canonical tags on the service pages",
+        "Samples sub-page status codes and redirects from old URLs",
+        "Compares raw HTML with rendered content or says the comparison was not possible",
+        "Rates an indexing blocker as critical"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Unser Online-Shop (https://beispiel-moebel.de) ist auf dem Handy sehr langsam. Kannst du das technisch prüfen?",
+      "expected_output": "Replies in German. Reads region.md (Germany, German). Runs PageSpeed Insights with strategy=mobile first, reports field data if available, otherwise labelled lab data, and uses LCP sub-parts to name the slow phase. Checks the hero image is not lazy-loaded, served image formats and sizes (by served type, not extension), and render-blocking scripts. Mentions back-button hijacking only if observed. Fixes are given for the shop's platform. Writes the report and findings.",
+      "assertions": [
+        "Answers in German",
+        "Tests mobile first",
+        "Judges image format by the served Content-Type, not the URL extension",
+        "Flags a lazy-loaded hero/LCP image if present",
+        "Does not assume a US audience or US search engines"
+      ]
+    }
+  ]
+}

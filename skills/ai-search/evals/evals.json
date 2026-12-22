@@ -1,0 +1,41 @@
+{
+  "skill_name": "ai-search",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Check our AI search visibility for https://example-crm.io. Do ChatGPT and Perplexity cite us? Also, should we add llms.txt?",
+      "expected_output": "Reads the workspace first. Writes 10-20 revenue-relevant prompts, asks the user to paste answers from their own assistant accounts or labels a web-search-only run as a WebSearch Proxy. Logs appeared, cited, competitors and errors with sample sizes and no invented scores. Checks robots.txt per token, separating OAI-SearchBot from GPTBot. Says Google Search ignores llms.txt and gives it no weight, but drafts one with the banner if wanted since it can help developer-tool sites. Writes the dated report, findings, actions and a 30-day recheck date.",
+      "assertions": [
+        "Labels the visibility check as a snapshot or a WebSearch Proxy",
+        "Does not produce invented numeric visibility scores",
+        "Reports OAI-SearchBot and GPTBot separately",
+        "States Google Search ignores llms.txt",
+        "Sets a recheck date and writes reports/YYYY-MM-DD-ai-search.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "A customer told me ChatGPT said our gym closes at 8pm and doesn't have a pool. Both are wrong. How do we fix that?",
+      "expected_output": "Recognises an AI answer accuracy problem. Logs the claims in a claim ledger with verdicts, traces likely sources (Google Business Profile, Bing Places, old directory listings, outdated pages), and fixes sources first: states hours and facilities plainly in HTML text on the owning page, updates structured data and listings consistently. Checks Bing indexing because ChatGPT search uses a Bing-based index. Does not promise the answer will change; sets a retest window. Logs a critical or high finding.",
+      "assertions": [
+        "Builds a claim ledger with the wrong claims",
+        "Fixes the sources (site, profiles, listings) before anything else",
+        "Mentions Bing Places or Bing indexing for ChatGPT",
+        "Does not promise the AI answer will change",
+        "Adds a high or critical finding and actions"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Nous sommes un cabinet d'avocats à Lyon. Est-ce que Gemini et les AI Overviews nous citent pour 'avocat droit du travail Lyon' ?",
+      "expected_output": "Replies in French. Builds native French prompts for France (not translated English), runs or asks for answers per engine, and classifies cited sources (Pages Jaunes, legal directories, own site, press). Treats legal content as YMYL needing named lawyers with credentials. Notes that AI Overviews and AI Mode come from Google's index and the Search Console generative AI report. Checks entity consistency on Google Business Profile and French directories. Logs results with sample sizes and a recheck date.",
+      "assertions": [
+        "Replies in French and writes prompts in French for France",
+        "Classifies cited sources including French directories",
+        "Treats legal content as YMYL",
+        "Reports per engine with sample sizes, no invented scores",
+        "Writes findings and a dated report"
+      ]
+    }
+  ]
+}

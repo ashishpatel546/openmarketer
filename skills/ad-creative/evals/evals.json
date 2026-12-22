@@ -1,0 +1,41 @@
+{
+  "skill_name": "ad-creative",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write Google search ads for our accounting software for freelancers.",
+      "expected_output": "Reads profile.md and brand.md, sets 3 to 5 angles, writes headlines within 30 characters and descriptions within 90 with counts, uses the exact product name and approved CTA, avoids invented stats, follows the RSA output spec and outputs a Google Ads Editor CSV.",
+      "assertions": [
+        "Defines distinct angles before writing lines",
+        "All headlines within 30 characters and descriptions within 90",
+        "No invented statistics or testimonials",
+        "Avoids AI-tell phrasing such as 'Unlock the power of'",
+        "Saves copy and a CSV in reports/"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our Facebook ads have been running for two months and nobody clicks anymore. Here's the ad report. Can you give us something fresh?",
+      "expected_output": "Recognises Mode 2 iteration. Asks which metric matters, analyses winners and losers from the report, uses the hook-system funnel to find where ads die, writes new variations that extend winning themes plus 1 to 2 new angles, each with a falsifiable hypothesis, and logs the iteration.",
+      "assertions": [
+        "Analyses winners and losers from the data provided",
+        "Diagnoses where in the funnel ads fail",
+        "Each new concept has a hypothesis that can lose",
+        "Grounds concepts in the business's real facts or customer language",
+        "Includes an iteration log in the report"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Haz anuncios para Instagram de nuestra panadería en Madrid. Tenemos reseñas de Google muy buenas, te pego algunas.",
+      "expected_output": "Writes in Spain Spanish (not Latin American variants), grounds hooks and copy in the pasted reviews verbatim with sources cited, respects Meta character guidance and Reels safe zones, and asks permission considerations for using reviews. Produces static and Reels concepts.",
+      "assertions": [
+        "Writes in Spanish suited to Spain",
+        "Uses phrases from the pasted reviews and cites them",
+        "Does not invent claims beyond the reviews and profile",
+        "Notes permission or disclosure for using customer reviews",
+        "Saves concepts to reports/YYYY-MM-DD-ad-creative-meta.md"
+      ]
+    }
+  ]
+}

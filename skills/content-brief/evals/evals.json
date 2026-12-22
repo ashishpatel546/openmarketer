@@ -1,0 +1,41 @@
+{
+  "skill_name": "content-brief",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a content brief for 'emergency plumber manchester' for our plumbing company site.",
+      "expected_output": "Reads keywords.csv, profile.md and brand.md first. Fetches the site and sitemap to apply the relevance rule. Analyses the top 5 real competitors after excluding directories such as Yell, Checkatrade and Trustpilot, scores them out of 40, and lists topic, depth and quality gaps. Uses the service or location page template, gives an annotated H2/H3 outline with word counts and FS targets, a 50-60 character title and 130-150 character meta description, an information-gain paragraph, trust signals, and 3-5 real internal links. Saves reports/YYYY-MM-DD-brief-<slug>.md, sets the keyword status to briefed and adds an action.",
+      "assertions": [
+        "Reads keywords.csv and profile.md before asking",
+        "Excludes directories and aggregators from the competitor table",
+        "Outline includes word counts per section",
+        "Title is 50-60 characters and meta description 130-150 characters",
+        "Includes a specific information-gain paragraph",
+        "Sets status briefed in keywords.csv and writes a dated brief report"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our page about home loans for self-employed people gets visits but nobody fills the form. Can you tell my writer exactly what the page should cover? Here it is: https://example-finance.in/self-employed-home-loan",
+      "expected_output": "Recognises an improve-mode brief without the word brief. Fetches the existing page, marks sections as keep, strengthen or add, and does not recommend a full rewrite unless needed. Treats it as YMYL (finance), so trust signals are mandatory: named reviewer with credentials, dated rates and eligibility facts, disclaimers. Checks intent against what ranks and adds decision-stage sections (documents needed, eligibility, rates, process, objections) with a clear call to action. Logs the main gaps as findings and adds an action for the writer.",
+      "assertions": [
+        "Uses improve mode and marks existing sections keep/strengthen/add",
+        "Flags the topic as YMYL and makes trust signals mandatory",
+        "Adds decision-stage sections that address objections",
+        "Writes findings for the page's gaps and an action for the writer"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "keywords.csv has 'kothrud mein best dentist' (hi-Latn+en). Make a brief for that page for Sharma Dental.",
+      "expected_output": "Reads the keyword row and its language tag hi-Latn+en. Searches with India as the country. Writes the H1, headings, FAQ questions and meta tags in natural Hinglish as patients phrase them, with notes to the writer in the user's language, and says how mixed the page should be with an example sentence. Uses the location page template with Kothrud-specific details. Excludes Practo and JustDial from competitor scoring. Suggests hreflang notes if Marathi or English versions exist.",
+      "assertions": [
+        "Uses the language tag from keywords.csv",
+        "Headings and meta tags are written in Hinglish",
+        "Excludes Practo and JustDial as non-competitors",
+        "Uses the location page template with local details",
+        "Saves the brief and sets status briefed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "skill_name": "marketing-ideas",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Give me some marketing ideas for our project-management SaaS. We have about $500 a month and one marketer.",
+      "expected_output": "Reads profile.md and actions.md first. Uses the 139-idea library for a saas-app, filters by the $500 budget and one person's hours, and gives 3-5 ideas with idea numbers, why each fits, first steps, success metric, needs and the skill that runs it. Mixes a quick win with a compounding idea, lists deliberate skips, writes the report and adds chosen ideas to actions.md.",
+      "assertions": [
+        "Gives 3 to 5 ideas, each with why it fits and first steps",
+        "References idea numbers from the library",
+        "Respects the $500 budget (no ideas needing much more)",
+        "Lists at least one deliberate skip with a reason",
+        "Adds chosen ideas to actions.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "My bakery has been open two years and it's always the same regulars. Weekdays are dead. I don't have money for ads.",
+      "expected_output": "Recognises an ideas request without the keyword. Uses the small-business L-ideas, free only, filtered to local-retail and the owner's hours. Suggests things like map listing posts, local partner swaps, a first-visit offer or weekday-specific offer, review asks and an opt-in list, each with a this-week first step. Offers to turn a repeatable idea (for example the review loop) into a weekly loop with approval before sending.",
+      "assertions": [
+        "Uses free ideas only",
+        "Draws on the small and local business ideas (L-numbers)",
+        "Targets weekday traffic",
+        "Each idea has a first step doable this week",
+        "Does not suggest paid ads as a main idea"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Ich betreibe ein kleines Yogastudio in Leipzig. Welche Marketing-Ideen passen zu mir? Budget etwa 150 Euro im Monat.",
+      "expected_output": "Replies in German. Keeps the budget in euros. Filters for a local-service in Germany: uses local equivalents for platforms, applies EU consent rules (opt-in for email or messaging lists under GDPR) and notes local law may be stricter. Suggests 3-5 fitting ideas such as membership packages, trial class, local partner swaps, review asks and seasonal hooks (for example New Year resolutions), written for German-speaking customers.",
+      "assertions": [
+        "Responds in German",
+        "Keeps amounts in euros",
+        "Mentions consent or GDPR for any list-building idea",
+        "Does not assume US-specific platforms or rules",
+        "Gives 3 to 5 ideas fitting a local studio"
+      ]
+    }
+  ]
+}

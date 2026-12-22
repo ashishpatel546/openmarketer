@@ -1,0 +1,42 @@
+{
+  "skill_name": "content-quality",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run a content quality and E-E-A-T check on https://example-physio.co.uk/blog and tell me which posts to fix.",
+      "expected_output": "Reads profile.md and keywords.csv first. Fetches the sitemap, samples blog posts and says how many it reviewed. Applies the Who/How/Why test, scores E-E-A-T with Trust weighted highest (20/25/25/30) and says the scores are heuristics. Flags health content as YMYL needing author credentials and sources. Treats word counts as coverage floors, not targets. Sorts posts into improve/refresh/merge/remove/keep, writes the dated report, findings and actions.",
+      "assertions": [
+        "Applies the Who/How/Why test per page",
+        "Uses Trust 30, Expertise 25, Authoritativeness 25, Experience 20",
+        "States scores are heuristics, not Google signals",
+        "Flags missing author credentials on health pages as YMYL",
+        "Sorts pages into improve, refresh, merge, remove or keep",
+        "Writes reports/YYYY-MM-DD-content-quality.md and findings"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We published 300 city pages last spring using ChatGPT and our traffic has been sliding since. What's going on?",
+      "expected_output": "Recognises a content quality problem without the keywords. Checks for near-duplicate city pages that differ only by the city name, applies the 30/50 location page thresholds, and names Google's scaled content abuse policy. Does not claim AI authorship itself is the problem; points to missing unique value. Lists confirmed Google updates in the window from the Search Status Dashboard as a hypothesis, not proof. Recommends merging, improving with real local content or noindexing, and hands the template rework to programmatic-seo.",
+      "assertions": [
+        "Identifies near-duplicate or doorway-like pages",
+        "Mentions scaled content abuse",
+        "Says AI-assisted content is acceptable when it adds value",
+        "Treats update timing as a hypothesis, not proof",
+        "Recommends merge, improve or noindex and logs high-severity findings"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Kannst du die Qualität unserer Ratgeber-Artikel prüfen? https://beispiel-steuerberater.de/ratgeber",
+      "expected_output": "Replies in German. Reviews the German articles in German, judges readability for German readers without applying the English Flesch formula as the main measure, and treats tax advice as YMYL requiring a named Steuerberater author, credentials and dated legal sources. Flags outdated tax figures as refresh items. Writes the report and findings.",
+      "assertions": [
+        "Replies in German",
+        "Does not rely on the English Flesch score for German text",
+        "Treats tax content as YMYL with author and source requirements",
+        "Flags outdated facts for refresh",
+        "Writes findings and actions to the workspace"
+      ]
+    }
+  ]
+}

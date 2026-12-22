@@ -1,0 +1,41 @@
+{
+  "skill_name": "seo-page",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you do a deep SEO check of https://example-agency.com/services/web-design for the keyword 'web design agency'?",
+      "expected_output": "Reads profile.md, region.md and keywords.csv first. Fetches the page, runs the mechanical checks with measured values (title, description, H1, canonical, robots, images, links, schema presence). Searches the keyword in the customer's country and language, classifies the top results, states the dominant page type and whether the service page is aligned. Gives user stories, persona scores and a separate SXO gap score. Writes a dated page report, findings and actions.",
+      "assertions": [
+        "Reports measured values (for example title length) rather than estimates",
+        "Says length limits are display heuristics, not Google rules",
+        "Classifies at least 5 search results by page type and states the consensus",
+        "Reports the SXO gap score separately from the SEO score",
+        "Writes reports/YYYY-MM-DD-page-<slug>.md and adds findings to findings.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I wrote a really long, detailed article about the best accounting software for freelancers, but it's stuck on page 3 while some thin-looking pages are above me. What am I doing wrong?",
+      "expected_output": "Recognises an intent / page-type question without the word SXO. Looks at the search results for the article's keyword, checks whether Google rewards comparison or listicle pages with tables, and compares the article's format, freshness and internal links. If the page type differs, makes that the first fix; otherwise looks at title, links and freshness. Does not recommend FAQ or HowTo schema for rich results.",
+      "assertions": [
+        "Analyses the search results before rewriting anything",
+        "Gives an intent-fit verdict (aligned or mismatch with severity)",
+        "Cites specific result-page signals as evidence for user stories",
+        "Does not recommend FAQPage or HowTo for rich results",
+        "Suggests changing one thing at a time and measuring"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Revisa esta página por favor: https://ejemplo-dental.mx/implantes-dentales — queremos aparecer para 'implantes dentales cdmx'.",
+      "expected_output": "Replies in Spanish. Uses region.md (Mexico, Spanish). Searches with Mexican Spanish settings or says the search could not be localised. Notices local intent (local pack) and checks local signals, linking to local-seo. Proposed title and description are in Spanish. Hands any JSON-LD work to schema-markup.",
+      "assertions": [
+        "Answers and writes proposed titles in Spanish",
+        "Searches for Mexico (gl=MX or equivalent) or states the limitation",
+        "Notes the local pack and hands local signals to local-seo",
+        "Does not assume a US audience",
+        "Records the keyword-URL pair in keywords.csv if missing"
+      ]
+    }
+  ]
+}

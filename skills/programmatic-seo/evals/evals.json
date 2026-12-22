@@ -1,0 +1,41 @@
+{
+  "skill_name": "programmatic-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan programmatic SEO pages for our HR software: one page per integration (we have 120) and one per industry.",
+      "expected_output": "Reads profile.md and keywords.csv. Checks demand on a sample with free sources and labels estimates. Picks the integrations and personas playbooks, judges the data per integration (real setup steps, use cases), designs a template with static, dynamic and conditional blocks, plans hub and spoke links, applies the thin-content gates (100+ pages needs review, under 40% unique is thin), and recommends a first batch of 20-50 pages with human review. Writes the report, adds sample keywords to keywords.csv and actions.",
+      "assertions": [
+        "Checks demand on a sample and labels estimates",
+        "Uses the integrations and personas playbooks",
+        "Template separates static, dynamic and conditional blocks",
+        "Applies the 40% uniqueness and 100/500 page gates",
+        "Recommends a small first batch with human review",
+        "Writes reports/YYYY-MM-DD-programmatic-seo.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I want a page for every town within 100 km of our roofing business, maybe 400 pages, using the same text with the town name changed. Can you set that up?",
+      "expected_output": "Recognises a doorway-page risk. Explains the swap test and the location page gates (warning at 30+, hard stop at 50+) and Google's scaled content and doorway concerns. Does not build 400 swapped pages; asks for justification and proposes a smaller set of real location pages for areas with genuine presence, jobs, reviews and local details, plus service-area information on main pages. Logs a high finding if similar pages already exist.",
+      "assertions": [
+        "Identifies the plan as doorway pages",
+        "Applies the 30/50 location page gates and asks for justification",
+        "Does not generate pages that only swap the town name",
+        "Proposes a smaller set with real local content"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We run a coaching institute in Jaipur and want pages like 'NEET coaching in [city]' for 25 Rajasthan cities, in Hindi and English.",
+      "expected_output": "Checks demand per city and language with free sources (Hindi in Devanagari, Hinglish and English), and flags that a page needs real presence or service in each city (centres, online batches, results from that city) to avoid doorway pages. Treats Hindi versions as real localisation with native review, not machine translation, and hands hreflang to seo-international. Stays under the 30-page warning or explains it, designs the template and a first batch, and stores language tags in keywords.csv.",
+      "assertions": [
+        "Researches demand in Hindi, Hinglish and English",
+        "Requires real local presence or value per city",
+        "Requires native review of Hindi pages, not raw machine translation",
+        "Mentions hreflang via seo-international",
+        "Stores language tags for added keywords"
+      ]
+    }
+  ]
+}

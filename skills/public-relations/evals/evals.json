@@ -1,0 +1,41 @@
+{
+  "skill_name": "public-relations",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a press pitch about our new survey data: 62% of freelancers we surveyed get paid late. We're an invoicing app.",
+      "expected_output": "Reads profile.md, brand.md and audience.md first. Treats it as a data story with method stated, picks an angle (Have an Enemy: the late-payment system, not a competitor), builds a scored list of journalists who cover freelancing and small business, and drafts a pitch under 150 words with a headline-predicting subject line and a clear ask. Checks the pitch quality bar, does not send anything itself, and writes the plan and media list to reports/.",
+      "assertions": [
+        "Pitch is under 150 words",
+        "States the survey method or sample with the data",
+        "Avoids banned hype words",
+        "Does not send the pitch without approval",
+        "Writes reports/media-list.md or a dated PR report"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our family sweet shop turns 50 next year and Diwali is coming up. Nobody outside our street knows us. How do we get people talking about us?",
+      "expected_output": "Recognises an earned-media request without the word PR. Finds the story (50 years, three generations, a Diwali rush) and uses the local and regional press method: city editions, regional-language dailies in the customers' languages, local radio and hyperlocal pages. Times pitches 3-6 weeks before Diwali (checking the date for the year rather than assuming it), drafts pitches natively in the relevant languages, offers real photos, and suggests a simple press page. Logs actions with dates.",
+      "assertions": [
+        "Identifies the anniversary as the core story",
+        "Targets local and regional-language outlets",
+        "Times outreach weeks ahead of Diwali",
+        "Does not assume the festival date without checking",
+        "Adds dated actions to actions.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "A customer posted a video on TikTok saying our restaurant in Warsaw made her sick and it has 200,000 views. What do we do right now?",
+      "expected_output": "Handles a crisis: assigns a severity tier, runs the first-60-minutes checklist (confirm facts, one spokesperson, holding statement, next update time), drafts a calm holding statement and a reply in Polish, avoids admitting fault or blaming the customer before facts are confirmed, recommends involving legal counsel and checking food-safety obligations with the local authority (not legal advice), and moves the conversation to a private channel without revealing customer details.",
+      "assertions": [
+        "Drafts the public reply and statement in Polish",
+        "Includes a holding statement with no unconfirmed claims",
+        "Recommends legal counsel for a health-related claim",
+        "Does not reveal customer details or attack the customer",
+        "Names one spokesperson and a next update time"
+      ]
+    }
+  ]
+}
