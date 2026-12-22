@@ -1,0 +1,44 @@
+{
+  "skill_name": "whatsapp-business",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Set up WhatsApp Business for my coaching institute in Lucknow. We teach NEET and JEE batches, parents and students mostly message in Hindi. मुझे greeting message और quick replies भी चाहिए।",
+      "expected_output": "Reads profile.md first and asks only for missing facts (hours, fees, batches, address). Recommends the free WhatsApp Business app unless a Platform trigger applies, and says why. Gives a set-up checklist with a truthful display name (no keywords), category, description, hours and address. Writes the greeting, away message and quick replies in Hindi (Devanagari, asking about Hinglish), with real facts only and unknown fees under To confirm. Proposes a label pipeline for admissions (New enquiry, Demo class booked, Fees shared, Admitted, Lost) and entry points: wa.me links with source codes, QR on the notice board and pamphlets, Google Business Profile chat link. Advises a Channel or broadcast list only for parents who opted in, and groups only for enrolled batches with consent. Saves reports/YYYY-MM-DD-whatsapp-setup.md and adds findings and actions.",
+      "assertions": [
+        "Recommends the WhatsApp Business app (not the Platform) for this size, with a reason",
+        "Greeting, away message and quick replies are written in Hindi",
+        "No invented fees or timings; unknowns are listed under To confirm",
+        "Includes a label pipeline with stages for admissions",
+        "Gives at least one correctly formatted wa.me link (digits only, starting 91) with URL-encoded prefilled text",
+        "Writes reports/YYYY-MM-DD-whatsapp-setup.md and appends to findings.md, actions.md and history.jsonl"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Somos uma loja de móveis em São Paulo. Os clientes mandam mensagem no WhatsApp, mas a gente perde o controle das conversas e responde tarde. Três vendedores usam o mesmo celular.",
+      "expected_output": "Recognises a WhatsApp operations problem without the words 'set up'. Replies in Portuguese. Diagnoses: one shared phone, no labels, no away message, no reply-time target. Short-term: linked devices, labels as a sales pipeline (Novo contato, Orçamento enviado, Follow-up, Fechado, Entregue, Perdido) with a daily routine, quick replies for frete, prazo de entrega, formas de pagamento (Pix, cartão), catalog with collections, greeting and away messages in Portuguese. Explains when to move to the Platform with a shared team inbox through a provider (three sellers is a trigger), using selection criteria instead of naming a vendor, and mentions coexistence and migration notes. Notes the Business app order tools removal from November 2026. Sets a reply-time target and how to measure it. Points to sms-whatsapp for campaign copy and LGPD consent.",
+      "assertions": [
+        "Responds in Portuguese",
+        "Proposes labels as a pipeline with a daily follow-up routine",
+        "Sets a response-time target and a way to measure it",
+        "Discusses moving to a shared team inbox on the Platform with neutral selection criteria, without promoting a vendor",
+        "Writes ready greeting, away and quick-reply text in Portuguese",
+        "Points to sms-whatsapp for campaign messages and consent"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're an e-commerce skincare brand in Indonesia. Should we move to the WhatsApp API? We send about 20k messages a month from the Business app right now.",
+      "expected_output": "Asks what the 20,000 messages are (promotions, order updates, replies) and how the contacts opted in. Explains that the Platform charges per delivered message by category and recipient country (since 1 July 2025), that utility in the service window and service messages beyond 1,000 per number a month are charged since 1 October 2026, and that click-to-WhatsApp ad chats open a free entry point window. Gives the monthly cost formula split by category and tells the user to fill in Indonesia's current rates from Meta's rate card (noting rate changes scheduled for 1 January 2027), without stating prices as current fact. Covers opt-in (no marketing templates to contacts without recorded consent), template categories and the recategorisation rule, messaging limits starting at 250 and the path to 2,000 via business verification, quality rating, warm-up, and the policy that general-purpose AI chatbots are not allowed while business AI agents are. Gives criteria for choosing a provider. Writes the report with a template list.",
+      "assertions": [
+        "Asks for or assumes an explicit split of the 20,000 messages by category before estimating cost",
+        "Does not hardcode current prices; directs the user to Meta's rate card for Indonesia with a date",
+        "Mentions the 1,000 free service messages per number per month and that in-window utility messages are charged from 1 October 2026",
+        "States opt-in is required and flags contacts without recorded consent",
+        "Explains messaging limits (250 start, 2,000 after verification or scaling) and the quality rating",
+        "Produces a template list with a category for each template"
+      ]
+    }
+  ]
+}

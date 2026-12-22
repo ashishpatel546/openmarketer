@@ -1,0 +1,54 @@
+{
+  "skill_name": "social-batch",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make me a month of posts for January. We're a dental clinic in Kothrud, Pune. Patients speak Marathi and English. We use Instagram, our Google Business Profile and WhatsApp Status. I have about 3 hours a week for this.",
+      "expected_output": "Reads profile.md, brand.md and region.md first. Sizes the batch to 3 hours a week (about 3 Instagram posts, 1 GBP post and 2-3 Status posts a week) and says why. Uses pillars from an existing social-media strategy or a clinic default, saved to brand.md. Places Makar Sankranti and Republic Day from region.md (or checked dates with a source, noting Sankranti may be 14 or 15 January), with respectful greetings, no flag on offers and festival-relevant dental tips. Writes captions in Marathi (Devanagari) and English per brand.md. GBP posts carry no phone numbers in the text, use a Call or Book button and include holiday hours. Because the client is a dental clinic in India, reads the professional advertising rules in region.md first and keeps every post educational or informational: no patient testimonials or reviews, no before/after images, no discounts, offers or free camps (including festival deals), and no 'best', 'painless' or guaranteed-result claims. No invented results or prices. Frames this as general guidance, not legal advice. Writes reports/YYYY-MM-DD-social-batch.md and a .csv with the documented header row, plus a batch-day checklist. Does not schedule anything without a yes.",
+      "assertions": [
+        "Reads profile.md and region.md before asking questions",
+        "Posts per week are justified by the 3 hours a week",
+        "Only Instagram, GBP and WhatsApp Status rows appear",
+        "Captions are in Marathi and English",
+        "Makar Sankranti and Republic Day are handled with sensitivity notes",
+        "No phone number in GBP post text",
+        "Writes reports/YYYY-MM-DD-social-batch.md and reports/YYYY-MM-DD-social-batch.csv with the documented columns",
+        "Includes a batch-day checklist",
+        "Reads the professional advertising rules in region.md before planning",
+        "No patient testimonials or review posts",
+        "No before/after images",
+        "No discounts, offers or free check-up camps, including on festivals",
+        "No 'best', 'No. 1', 'painless' or guaranteed-result claims",
+        "Posts are educational or informational (myth vs fact, prevention, process, timings)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Tengo una panadería en Guadalajara y nunca sé qué publicar en Instagram y Facebook. Siempre lo dejo para después y paso semanas sin subir nada. ¿Me ayudas?",
+      "expected_output": "Recognises a batch request without the keywords and replies in Spanish. Asks only for what is missing (hours a week, start date, what they already have) after reading the workspace, or runs the short onboarding if there is no profile. Proposes a small, sustainable batch (for example two weeks to start) with bakery pillars (what's fresh today, how it's made, the people, regulars, seasonal specials). Uses Mexican dates from region.md or checked sources, such as Día de Reyes and Rosca de Reyes in early January or Día de Muertos and pan de muerto in season, with respectful tone. Writes captions in Mexican Spanish, a visual brief per post that the owner can shoot on a phone in the bakery, and a batch-day plan. Exports the CSV and explains that Meta Business Suite CSV import could not be verified, so the CSV doubles as a checklist.",
+      "assertions": [
+        "Responds in Spanish and writes captions in Mexican Spanish",
+        "Sizes the batch to the owner's available time and starts small",
+        "Uses bakery-relevant pillars and evergreen fillers",
+        "Includes Mexican seasonal or festival moments relevant to a bakery, with dates sourced",
+        "Every post has a visual brief that can be shot on a phone",
+        "Includes a batch-day checklist",
+        "Does not claim a verified Meta Business Suite CSV format"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Turn our latest article run into two weeks of LinkedIn and X posts. We're a B2B SaaS in Manchester selling rota software to care homes. The run is in runs/20261215-0930-content-engine/ and we use Buffer.",
+      "expected_output": "Reads the article and summary from the named run, profile.md, brand.md and any UTM taxonomy in reports/. Breaks the article into content atoms (tips, a point of view, a sourced number, a question) spread over two weeks, each standing alone, in British English. LinkedIn posts follow social-media's formats and limits with 3-5 hashtags at the end; X posts within 280 characters with 0-2 hashtags; no AI tells. Links to the article with UTM tags following the taxonomy (or the documented default, stated). Skips calendar moments that don't matter to care-home buyers. Writes the report and the CSV, and a Buffer-ready mapping: one CSV per channel, Text with link appended, Posting Time as YYYY-MM-DD HH:mm, text and single-image posts only, with the 100-post paid and 10-post free limits mentioned, and advises checking Buffer's current template.",
+      "assertions": [
+        "Reads the article from the named run instead of asking for it",
+        "Every post stands on its own without the article",
+        "Uses British English",
+        "X posts are within 280 characters",
+        "Links carry UTM tags following the taxonomy or the stated default",
+        "Gives the Buffer mapping with Posting Time format YYYY-MM-DD HH:mm and one CSV per channel",
+        "Writes reports/YYYY-MM-DD-social-batch.md and reports/YYYY-MM-DD-social-batch.csv"
+      ]
+    }
+  ]
+}

@@ -23,7 +23,7 @@ Set these up with the **analytics-tracking** skill. Without tracking, say so and
 ### First phone screen
 - [ ] Business name, what you do and where ("Dental clinic in Kothrud, Pune")
 - [ ] A tap-to-call button (`<a href="tel:+9198XXXXXXXX">`) in international format
-- [ ] A WhatsApp button where customers use WhatsApp: `https://wa.me/<number in international format, digits only>?text=<URL-encoded message>`
+- [ ] A WhatsApp button where customers use WhatsApp: `https://wa.me/<number in international format, digits only>?text=<URL-encoded message>` (prefilled source codes per page or QR: see the whatsapp-business skill)
 - [ ] Open now / today's hours
 - [ ] One proof point (rating and number of reviews, years in business)
 

@@ -1,7 +1,7 @@
 <!-- Adapted from coreyhaines31/marketingskills (MIT), skills/social/references/platform-limits.md. See CREDITS.md. -->
 # Platform Limits Reference
 
-Quick reference for hashtag limits, character counts, and visible text thresholds on each major social platform.
+Quick reference for hashtag limits, character counts, and visible text thresholds on each major social platform. For Google Business Profile posts, WhatsApp Status and Channels, and Telegram, see the `social-batch` skill's `references/gbp-and-whatsapp-posts.md`.
 
 ## Contents
 - [Instagram](#instagram)

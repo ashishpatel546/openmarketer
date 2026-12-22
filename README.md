@@ -4,7 +4,7 @@
 
 OpenMarketer is a set of skills and pipelines for Claude Code, Codex, Cursor, Gemini CLI and other agents that support the Agent Skills format. Your agent does the thinking on your existing subscription. OpenMarketer gives it the playbooks, the tools and a shared memory of your business.
 
-> **Status: early development (v0.1).** 51 core skills, an optional 6-skill sales pack and 4 pipelines are in place. Region playbooks, more gap skills and free data scripts are next. See the [plan](docs/gap-analysis.md).
+> **Status: early development (v0.1).** 56 core skills (including an India region playbook, multilingual content, post batches, short-video scripts and WhatsApp Business), an optional 6-skill sales pack and 4 pipelines are in place. Free data scripts are next. See the [plan](docs/gap-analysis.md).
 
 ## Why another marketing pack?
 

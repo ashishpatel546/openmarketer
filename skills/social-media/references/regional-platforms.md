@@ -4,7 +4,7 @@ Which platforms matter depends on where the customers are. Use this as a startin
 
 | Region | Usually matters most | Notes |
 |---|---|---|
-| **India** | Instagram (Reels), YouTube (Shorts and long-form), WhatsApp (Channels, Status, groups), Facebook (especially smaller towns and older audiences), LinkedIn (B2B), ShareChat and Moj (regional-language users), Josh, X (news, politics, tech) | **TikTok has been banned since 2020.** Reels and Shorts carry short video. Regional-language content (Hindi, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam…) often outperforms English outside the metros. Hinglish is common in captions |
+| **India** | Instagram (Reels), YouTube (Shorts and long-form), WhatsApp (Channels, Status, groups), Facebook (especially smaller towns and older audiences), LinkedIn (B2B), ShareChat and Moj (regional-language users), Josh, X (news, politics, tech) | **TikTok has been banned since 2020** (no unblocking as of 2026), and Koo shut down in 2024. Reels and Shorts carry short video. Regional-language content (Hindi, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam…) often outperforms English outside the metros. Hinglish is common in captions |
 | **United States, Canada** | Instagram, Facebook, YouTube, TikTok, LinkedIn, X, Pinterest, Reddit, Threads, Nextdoor (local) | TikTok's legal status has been contested; check its current state before relying on it |
 | **United Kingdom, Ireland** | Instagram, Facebook, TikTok, LinkedIn, YouTube, X, Reddit | |
 | **Western Europe** | Instagram, Facebook, TikTok, YouTube, LinkedIn; Pinterest (France, Germany); Xing (German-speaking B2B, declining) | Write in the local language; formal vs informal address matters (Sie/du, vous/tu) |

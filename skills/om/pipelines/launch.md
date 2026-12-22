@@ -49,9 +49,9 @@ stages:
     gate: optional
     when: The business has an email or WhatsApp list.
   - id: social
-    skill: social-media
-    goal: Write the launch posts for each platform in the plan (teaser, launch day, proof and reminder posts) using the tagged links.
-    outputs: ["runs/{run}/social.md"]
+    skill: social-batch
+    goal: Write the dated launch posts for each platform in the plan (teaser, launch day, proof and reminder posts) using the tagged links, as a calendar and scheduler CSV.
+    outputs: ["runs/{run}/social.md", "runs/{run}/social.csv"]
     gate: approve
   - id: press
     skill: public-relations
@@ -76,6 +76,7 @@ stages:
 ## Before stage 1
 
 - Ask for the launch date. If it is less than 7 days away, say so plainly and run a **fast path**: skip `research`, `rivals` and `press` unless the user insists, and make the plan cover launch day and the 2 weeks after.
+- If `profile.md` has a `regulated` entry, the offer, page, posts and press stages follow the advertising rules in `region.md` (no discounts, testimonials or superlatives where they're banned).
 - Check the regional calendar in `region.md` (festivals, holidays, exam seasons, shopping events) for clashes or good moments near the date, and mention them in the plan stage.
 
 ## Stage notes

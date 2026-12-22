@@ -210,7 +210,7 @@ If you send across US + EU + Canada simultaneously:
 
 ### Commercial SMS: TRAI's TCCCPR 2018 and the DLT system
 
-- **Register on a DLT platform first.** Every business sending commercial SMS must register as a Principal Entity on one operator's DLT (Distributed Ledger Technology) portal (Jio, Airtel, Vi, BSNL and others share the ledger). Registration covers the business, its **headers** (sender IDs), **content templates** and **consent templates**. Unregistered messages, and messages that don't match an approved template, are blocked by the operators.
+- **Register on a DLT platform first.** Every business sending commercial SMS must register as a Principal Entity on one operator's DLT (Distributed Ledger Technology) portal (Jio, Airtel, Vi, BSNL and others share the ledger). Registration covers the business, its **headers** (sender IDs), **content templates** and **consent templates**. Unregistered messages, and messages that don't match an approved template, are blocked by the operators. For voice calls, TRAI's February 2025 TCCCPR amendment puts promotional calls on the 140 number series and service or transactional calls on 1600.
 - **Message categories:** *transactional* (OTPs for banking-type use), *service implicit* (order, delivery and account updates the customer expects), *service explicit* (needs recorded consent), and *promotional* (marketing). Pick the category honestly; operators and TRAI check it.
 - **Promotional SMS** go only to numbers not registered on the National Customer Preference Register (DND, set by texting or calling 1909), unless the person gave explicit consent through a registered consent template, and only between **10:00 and 21:00**.
 - **Links and numbers in templates must be whitelisted.** Since late 2024, TRAI requires URLs, APKs and call-back numbers in templates to be whitelisted on DLT; messages with unlisted links are blocked. Use your own branded domain.
@@ -221,7 +221,7 @@ If you send across US + EU + Canada simultaneously:
 
 - The Digital Personal Data Protection Act needs consent that is **free, specific, informed, unconditional and unambiguous**, given by a clear affirmative action, after a notice in clear language (available in English and the languages listed in the Constitution's Eighth Schedule if the person wants).
 - Withdrawing consent must be as easy as giving it. Keep a record of when and how consent was given.
-- The DPDP Rules were notified in November 2025 and phase in over the following months. **Check which obligations are already in force** before you launch, and don't present this summary as legal advice.
+- The DPDP Rules were notified on 13–14 November 2025. Most obligations (consent notices, withdrawal, breach reporting) apply from about 13 May 2027, 18 months later; reports in 2026 suggested some dates may be brought forward, so check. **Check which obligations are already in force** before you launch, and don't present this summary as legal advice.
 - WhatsApp: Meta's own opt-in rules apply on top (see [whatsapp.md](whatsapp.md)). A number in your CRM is not WhatsApp consent.
 
 ### Practical India checklist

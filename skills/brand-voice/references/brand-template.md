@@ -58,6 +58,9 @@ One paragraph in plain words: what we do, for whom, and what makes us different.
 ## Per-language notes
 For each customer language: register (formal or informal address), whether mixing with English is normal, script, number and date formats, and words that change meaning or feel between languages. Write content natively in each language; don't translate word for word.
 
+## Glossary
+Maintained by `multilingual-content`: terms never translated (brand and product names), preferred term per language, and fixed romanised spellings. Leave the heading here even when empty.
+
 ## Visual style
 Colours, fonts, imagery style, photo subjects, mood, what to avoid.
 

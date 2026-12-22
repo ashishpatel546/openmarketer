@@ -33,11 +33,23 @@ stages:
     outputs: ["runs/{run}/page-briefs.md"]
     gate: optional
     when: The keyword map shows services or areas with no page.
+  - id: whatsapp
+    skill: whatsapp-business
+    goal: Set up or tidy WhatsApp as the booking channel (profile, greeting and away messages, quick replies, labels, wa.me links and QR codes with source codes).
+    outputs: ["runs/{run}/whatsapp.md"]
+    gate: optional
+    when: Customers contact the business on WhatsApp, or the region playbook says they expect to.
   - id: messages
     skill: sms-whatsapp
     goal: Write the review-request, appointment-reminder and come-back messages for the business's channels, with opt-in wording and the region's sending rules.
     outputs: ["runs/{run}/messages.md"]
     gate: approve
+  - id: posts
+    skill: social-batch
+    goal: Plan 30 days of Google Business Profile posts, WhatsApp Status and the business's social channels, sized to the owner's hours, with local festival moments from region.md.
+    outputs: ["runs/{run}/posts.md", "runs/{run}/posts.csv"]
+    gate: optional
+    when: The owner can spend at least 1 hour a week on posting.
   - id: repeat
     skill: retention
     goal: Design a simple repeat-visit system for a local business (visit gap, reminder timing, loyalty card or offer) that fits the budget.
@@ -60,10 +72,11 @@ stages:
 
 **Use it when** the business serves customers in a place: a clinic, salon, restaurant, shop, coaching centre, repair or home service, or a branch of a chain. Triggers: "show up on Google Maps", "more calls", "more walk-ins", "get reviews", "near me".
 
-**The user gets:** a ranked fix list for the maps listing, a local keyword map, contact-page fixes with ready copy, schema code, review and reminder messages, a tracking plan for calls and WhatsApp, and five ideas to try this week. The whole run fits a business with no website: stages marked "when the business has a website" are skipped, and the listing becomes the main "website".
+**The user gets:** a ranked fix list for the maps listing, a local keyword map, contact-page fixes with ready copy, schema code, review and reminder messages, WhatsApp set-up, a month of posts, a tracking plan for calls and WhatsApp, and five ideas to try this week. The whole run fits a business with no website: stages marked "when the business has a website" are skipped, and the listing becomes the main "website".
 
 ## Before stage 1
 
+- **Regulated professions:** clinics, doctors, dentists, lawyers and similar often may not use testimonials, before/after photos, discounts or "best" claims, and some limit how they ask for reviews. If `profile.md` has a `regulated` entry, read the rules in `region.md` first (run `region-playbook` if they're missing) and keep every stage within them.
 - Confirm from `profile.md`: exact business name as shown on signage, address, phone, service area or radius, opening hours, categories, and the customers' languages. Ask only for what's missing; these must match everywhere, so get them right once.
 - If there are several branches, ask whether to run for one branch or all. One run handles one location; for more, run once per branch, then compare.
 
@@ -71,6 +84,7 @@ stages:
 
 - **listing:** the user usually has to make these edits themselves in their Business Profile. Give click-by-click steps, not just the fix. Never suggest fake reviews, keyword-stuffed business names or virtual-office addresses; they risk suspension.
 - **keywords → contact / pages:** pass the keyword-to-page map in `notes.local_map`.
+- **whatsapp → messages:** set up the channel before writing messages for it.
 - **messages:** review requests go to real customers only, never in exchange for a reward where the platform forbids it (Google does). Check the opt-in and sending rules in the region notes of `sms-whatsapp`.
 - **tracking:** the free baseline is the Business Profile performance report (calls, directions, website clicks) plus GA4 events for tap-to-call and WhatsApp clicks. Save the starting numbers to `snapshots/YYYY-MM-DD-local-baseline.json` so the next `monthly-loop` can compare.
 

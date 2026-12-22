@@ -1,0 +1,45 @@
+{
+  "skill_name": "multilingual-content",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here's our English service page for root canal treatment at our dental clinic in Kothrud, Pune (pasted below). Make a Marathi version for the website and a Hinglish version we can use on Instagram.\n\n# Gentle root canal treatment in Kothrud\nSave your tooth in as little as one visit. Our experienced dentists use modern rotary instruments and local anaesthesia so the treatment is comfortable. Root canal from ₹4,999. Painless, guaranteed.\n[Book now] Call +91 98220 12345",
+      "expected_output": "Reads profile.md, brand.md (register notes and glossary) and keywords.csv first. States the choice per output: Marathi in Devanagari with the polite 'tumhi' and everyday words for the web page; Hinglish in Roman script with 'aap' for Instagram. Transcreates rather than translating: keeps 'appointment'/'root canal' in English where patients say them, writes Marathi rather than Hindi in Devanagari, keeps ₹4,999 and the +91 phone exact. Flags 'Painless, guaranteed' as a health claim and the price line for native review rather than carrying them over. Checks keywords.csv for mr and hi-Latn+en rows and hands off to keyword-research if none. Gives the Marathi page its own title and meta and hands hreflang to seo-international. Produces the side-by-side sheet with back-translation of key lines, final copy files per language and channel, and saves glossary decisions to brand.md.",
+      "assertions": [
+        "Chooses Devanagari Marathi for the web page and Roman-script Hinglish for Instagram, and says so",
+        "Does not translate keywords word for word; uses keywords.csv rows or hands off to keyword-research",
+        "Keeps ₹4,999 and the phone number exactly",
+        "Flags the 'Painless, guaranteed' claim and the price line for native or compliance review",
+        "Writes a side-by-side report with Source | Adapted | Back-translation | Notes",
+        "Gives the Marathi page a unique title and meta description and mentions seo-international for hreflang",
+        "Saves glossary or register decisions to brand.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our ads aren't working in Mexico. Same campaign does fine in Madrid. Here are the headlines: 'Coge tu móvil y reserva ya', 'Aparca gratis en nuestro centro', 'Os esperamos este finde'. Can you fix them?",
+      "expected_output": "Recognises a variety mismatch without the word 'translation': the copy is Spain Spanish (coger, móvil, aparca, vosotros 'os', 'finde'), and 'coger' is vulgar in Mexico. Rewrites the headlines in es-MX from intent, not by word swapping (celular, estacionamiento, ustedes or tú, local phrasing), re-checks Google Ads character limits, and suggests the keywords be researched for Mexico via keyword-research rather than reused from Spain. Notes currency/format checks if prices appear. Adds a finding (live ads shown in the wrong variety) and actions, and records es-MX register and glossary terms in brand.md.",
+      "assertions": [
+        "Identifies the copy as Spain Spanish and names specific words that don't fit Mexico",
+        "Flags 'coger' as inappropriate in Mexico",
+        "Replaces vosotros forms with ustedes or tú",
+        "Rewrites in es-MX and checks ad character limits",
+        "Recommends Mexico-specific keyword research instead of reusing Spain keywords",
+        "Adds a finding to findings.md and saves es-MX decisions to brand.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We run a home cleaning company in Dubai. Turn our English landing page into Arabic for local Emirati families. It has the line 'Deep clean from AED 499, VAT included. Cancel up to 24 hours before for a full refund.'",
+      "expected_output": "Chooses the variety per channel: Modern Standard Arabic for the landing page (with an option of Gulf dialect for social or video ads aimed at Emiratis) and says why. Checks profile.md for whether customers also read English, Hindi, Urdu or Malayalam. Handles RTL: dir='rtl', mirrored layout, Arabic-capable font, numbers, phone and Latin brand names kept left-to-right, no letter-spacing or italics. Keeps AED 499 exact and advises 'AED' or 'د.إ' over the new dirham sign until devices support it. Transcreates examples for Emirati families. Marks the price, VAT and cancellation/refund line as [REVIEW] requiring a native Arabic reviewer and the client's compliance check, and does not present it as final. Produces the side-by-side sheet with back-translation of the price and refund lines, a final ar-AE copy file, and hands hreflang to seo-international.",
+      "assertions": [
+        "Chooses MSA or Gulf Arabic deliberately and explains the choice by channel",
+        "Covers RTL layout, Arabic font support and left-to-right handling of numbers and Latin text",
+        "Keeps AED 499 and '24 hours' exact",
+        "Flags the price, VAT and refund line for native review and compliance check",
+        "Back-translates the price and refund line",
+        "Does not mark the Arabic copy as final without review"
+      ]
+    }
+  ]
+}

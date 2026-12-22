@@ -32,4 +32,4 @@ Join mixed languages with `+`, main language first. Add `-Latn` (or another scri
 
 ## Writing content for these keywords
 
-Pass the language tag to `content-brief`. A Hinglish keyword usually needs a page written in natural Hinglish or Hindi, not an English page with the phrase pasted in. A Devanagari keyword needs Devanagari text on the page. Use `multilingual-content` (when installed) for the writing itself and `seo-international` for hreflang when there are several language versions.
+Pass the language tag to `content-brief`. A Hinglish keyword usually needs a page written in natural Hinglish or Hindi, not an English page with the phrase pasted in. A Devanagari keyword needs Devanagari text on the page. Use `multilingual-content` for the writing itself and `seo-international` for hreflang when there are several language versions.

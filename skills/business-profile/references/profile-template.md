@@ -9,6 +9,7 @@ slug: sharma-dental
 website: https://sharmadental.in
 business_type: local-service
 industry: dental clinic
+regulated: [IN: Dentists (Code of Ethics) Regulations 2014]   # professional advertising rules, or [] if none
 regions:
   - country: IN
     areas: [Pune - Kothrud, Pune - Karve Nagar]
@@ -36,7 +37,7 @@ Families and working professionals within 8 km. Many search in Marathi or Hingli
 30 more new-patient appointments a month within 90 days.
 
 ## Constraints
-No discount offers (the owner's choice). Site changes go through a freelance developer.
+No testimonials, before/after photos, discount offers or "best" claims (dental advertising rules in India; see region.md). Site changes go through a freelance developer.
 
 ## Notes
 Anything else useful that doesn't fit above.

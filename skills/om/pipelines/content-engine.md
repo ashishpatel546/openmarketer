@@ -30,6 +30,12 @@ stages:
     goal: Score the edited draft against the brief (helpfulness, E-E-A-T, originality, readability in its language) and fix anything that would fail before the user reads it.
     outputs: ["runs/{run}/article.md", "runs/{run}/quality.md"]
     gate: approve
+  - id: languages
+    skill: multilingual-content
+    goal: Adapt the approved article (title, meta, body, CTAs) into the client's other customer languages or varieties by transcreation, with language-specific keywords and native-review flags.
+    outputs: ["runs/{run}/languages/"]
+    gate: optional
+    when: profile.md lists more than one customer language and the user wants other versions of this article.
   - id: schema
     skill: schema-markup
     goal: Write JSON-LD for the article (Article or BlogPosting, BreadcrumbList, plus any type the content truly supports).
@@ -64,7 +70,7 @@ stages:
 
 - **Input `next`:** take the highest-priority row in `keywords.csv` whose status is `planned` or empty and whose `target_url` is blank. If there is none, run the research stage on the business's main service instead.
 - **Cannibalisation check:** if `keywords.csv` already maps the main keyword (or a close variant) to a live URL, say so and offer to **refresh that page** instead. A refresh skips `research`, starts at `brief` with the existing page as input, and the `quality` stage compares old and new.
-- **Language:** write in the customers' language from `profile.md`. If there are several, ask which one this article is for; one run makes one language version.
+- **Language:** write in the customers' language from `profile.md`. If there are several, ask which one this article is for. The run writes that version first; the optional `languages` stage then adapts it into the others (and `seo-international` handles hreflang).
 
 ## Stage notes
 

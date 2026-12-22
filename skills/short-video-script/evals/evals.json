@@ -1,0 +1,47 @@
+{
+  "skill_name": "short-video-script",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mere salon ke liye 10 reels likh do. Jaipur, Malviya Nagar. Customers Hindi aur Hinglish mein baat karte hain. Main aur meri do stylists hain.",
+      "expected_output": "Replies in Hinglish or Hindi as the user wrote. Reads profile.md, brand.md and region.md. Writes 10 scripts for Instagram Reels and YouTube Shorts (not TikTok, which is banned in India; Moj or Josh only after checking they are active and used), mixing 3-5 formats such as before/after with consent, how-to, myth vs fact, team intro, price explainer and a festival greeting with a twist if a festival falls in the period. Spoken lines in Hinglish, captions in the mix saved to brand.md. Each script has a 1-2 second hook spoken and on screen, timed beats, shot list by salon location, burned-in captions, audio from the platform library, CTA, post caption with 3-5 hashtags including local ones, and a filming checklist. Before/after scripts require written consent and unfiltered images. Groups scripts into a shoot-day plan by location and outfit, and does not recommend CapCut for India. Writes reports/YYYY-MM-DD-video-scripts.md and a CSV with social-batch columns.",
+      "assertions": [
+        "Produces exactly 10 scripts",
+        "Does not plan TikTok for an Indian business",
+        "Spoken lines are in Hindi or Hinglish",
+        "Every script has a hook in the first 1-2 seconds, both spoken and on-screen",
+        "Every script includes on-screen captions and a shot list",
+        "Before/after scripts note written consent and no filters",
+        "Includes a shoot-day plan grouping scripts by location",
+        "Does not recommend CapCut for India",
+        "Writes reports/YYYY-MM-DD-video-scripts.md and a CSV using the social-batch columns"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Sou contador em Belo Horizonte. Todo mundo diz que preciso fazer vídeo, mas eu travo na frente da câmera e odeio aparecer. Tem algum jeito?",
+      "expected_output": "Recognises a short-video request without the keywords and replies in Brazilian Portuguese. Does not push the user on camera: offers no-face formats first (screen recording of a spreadsheet or tax form, hands with documents, text-led myth vs fact, voice-over on office b-roll) and optional gentle steps toward speaking later. Writes a small batch (for example 5 scripts) in Brazilian Portuguese with hooks, beats, on-screen text, captions and CTAs. Tax rules quoted name Brazil and the year and are marked for the accountant to confirm; no promised refunds or savings. Notes checking the professional council's publicity rules. Includes a short shoot plan for one session at the desk and voice-over recording tips.",
+      "assertions": [
+        "Responds in Brazilian Portuguese",
+        "Leads with no-face formats and does not require the user to appear on camera",
+        "Scripts are in Brazilian Portuguese with on-screen captions",
+        "No guaranteed refunds, savings or invented numbers",
+        "Tax facts are marked for the accountant to confirm",
+        "Includes a shoot plan and voice-over tips"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're a US SaaS for field-service scheduling. Here's the transcript of our 45-minute webinar on reducing technician no-shows (attached as webinar.txt). Give me 5 YouTube Shorts from it.",
+      "expected_output": "Reads the transcript and picks the five strongest standalone moments (a claim, a sourced number, a story, a common mistake, a how-to), each its own Short with a new hook rather than 'in our webinar'. For each, states whether to cut the original clip (with timestamps) or reshoot as a new script, gives timed beats, on-screen text, burned-in captions, a searchable Shorts title, description with a UTM-tagged link to the full webinar, 3-5 hashtags and a CTA. Any number quoted keeps its source from the transcript; nothing invented. Customer names or results mentioned in the webinar need permission before use. Music from the YouTube library or none. Writes the report and a CSV with channel youtube and format short using the social-batch columns.",
+      "assertions": [
+        "Produces exactly 5 Shorts scripts",
+        "Each Short stands alone and does not open with a reference to the webinar",
+        "Gives timestamps for clips cut from the webinar or marks them as reshoots",
+        "Numbers come only from the transcript, with their source kept",
+        "Each script includes a title, captions, CTA and a UTM-tagged link to the full webinar",
+        "CSV rows use channel youtube, format short and the social-batch columns"
+      ]
+    }
+  ]
+}

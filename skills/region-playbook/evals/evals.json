@@ -1,0 +1,43 @@
+{
+  "skill_name": "region-playbook",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Set up the region playbook for our dental clinic in Kothrud, Pune. Patients talk to us in Marathi and Hindi, some English.",
+      "expected_output": "Reads profile.md and any existing region.md first. Uses the shipped India playbook and copies only what fits: Maharashtra and Pune entries, Marathi (Devanagari, but not Hindi copy), Hindi and Hinglish/romanised search habits, voice search, Google Business Profile, Practo, JustDial, WhatsApp as storefront, UPI. Drops marketplaces and quick commerce with a one-line note. Calendar for the next 12 months includes Gudi Padwa (7 Apr 2027), Ganesh Chaturthi (4 Sep 2027), Diwali (29 Oct 2027) and national dates, each with prep start, source and Last checked. Keeps the general rules (DPDP, TRAI DLT, CCPA, ASCI) and the dentist and doctor advertising limits (Dentists Code of Ethics 2014, NMC ethical advertising guidelines: no testimonials, before/after photos, discounts or superlatives) as pointers marked general guidance, not legal advice. Writes region.md, summarises the 5 key facts and next-90-day moments, and adds actions.",
+      "assertions": [
+        "Reads profile.md before asking questions",
+        "Writes region.md filtered to Pune/Maharashtra, Marathi and Hindi, and a clinic",
+        "Calendar rows carry a 2027 date, a source and a Last checked date",
+        "Includes dental/medical council advertising limits (no testimonials, offers or before/after photos)",
+        "Labels the rules section as general guidance, not legal advice",
+        "Does not copy irrelevant sections such as marketplaces or quick commerce"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "We sell handmade leather bags from Jaipur and we're starting to ship to customers in Nairobi and Dubai. What do I need to know about those markets before I start marketing there?",
+      "expected_output": "Recognises a region-playbook task without the words. Sees there is no shipped playbook for Kenya or the UAE, asks the short question list, then researches each template section on the web, preferring government and regulator sources (for example the Kenya Data Protection Act and ODPC, UAE PDPL, official public-holiday announcements), then platform docs and reputable press. Every fact has a URL and a Last checked date; anything unconfirmed is marked 'unverified — check' and listed under To confirm. Eid dates are marked as subject to moon sighting. Mobile money (M-Pesa) and cash on delivery are researched, not assumed. Adds separate '## Market: Kenya (KE)' and '## Market: United Arab Emirates (AE)' sections alongside the existing India section. Does not invent facts or fill gaps from memory.",
+      "assertions": [
+        "Does not claim a shipped playbook for Kenya or the UAE",
+        "Every fact in the new sections has a source URL and a date",
+        "Unconfirmed items are marked 'unverified — check' and listed under To confirm",
+        "Creates one market section per country, separate from India",
+        "Moon-sighted holiday dates are marked as expected, not fixed",
+        "Legal items are pointers marked general guidance, not legal advice"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Can you check our region.md is still right? We're planning next year's campaigns. (region.md contains a festival table for 2026, e.g. 'Diwali 2026-11-08, Last checked: 2025-11-30', and a DPDP section last checked 2025-12-01.)",
+      "expected_output": "Runs the refresh step. Finds calendar entries whose dates have passed and entries older than 12 months, and the rule section older than 6 months. Looks up 2027 dates from a current source instead of shifting 2026 dates by a year (Diwali 29 Oct 2027, Holi 23 Mar 2027, Eid al-Fitr expected 10 Mar 2027 subject to moon sighting). Re-checks the DPDP Rules phase-in and marks the uncertain timeline as 'unverified — check'. Updates entries in place with new sources and Last checked dates, logs what changed under ## Changes, and lists the moments in the next 90 days with prep start dates.",
+      "assertions": [
+        "Identifies stale entries using the Last checked dates (older than 12 months, or past dates)",
+        "Does not copy 2026 dates forward; gives 2027 dates with a source",
+        "Diwali 2027 is given as 29 October 2027",
+        "Updates Last checked dates and adds a dated ## Changes entry",
+        "Re-checks the rule sections and flags anything unconfirmed"
+      ]
+    }
+  ]
+}

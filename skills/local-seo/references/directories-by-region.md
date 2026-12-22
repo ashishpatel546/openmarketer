@@ -35,7 +35,7 @@ Yell, Thomson Local, FreeIndex, Scoot, Cylex, Checkatrade, TrustATrader, MyBuild
 
 ## India
 
-JustDial, Sulekha, IndiaMART and TradeIndia (B2B and suppliers), Google Maps (dominant), Practo and Lybrate (doctors and clinics), Zomato and Swiggy (restaurants), Urban Company (home services), MagicBricks, 99acres and Housing.com (property), Shiksha and CollegeDunia (education).
+JustDial, Sulekha, IndiaMART and TradeIndia (B2B and suppliers), Google Maps (dominant), Practo and Lybrate (doctors and clinics; NMC's October 2026 advertising guidelines bar doctors from paying for ranking on such platforms), Zomato and Swiggy (restaurants), Urban Company (home services), MagicBricks, 99acres and Housing.com (property), Shiksha and CollegeDunia (education).
 Many Indian searchers use Hindi, regional languages or Hinglish; keep the name and address consistent across scripts, and note that JustDial and Sulekha often rank for "[service] in [area]" queries.
 
 ## Canada
